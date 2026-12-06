@@ -111,16 +111,36 @@ def smartrecruiters(c):
             return out
 
 
+def india_country_facet(facets: list) -> dict:
+    """Find Workday's country facet value for India, top-level or nested in a group."""
+    stack = list(facets)
+    while stack:
+        f = stack.pop()
+        param = f.get("facetParameter", "")
+        for v in f.get("values") or []:
+            if "values" in v:
+                stack.append(v)
+            elif "country" in param.lower() and v.get("descriptor", "").strip().lower() == "india":
+                return {param: [v["id"]]}
+    return {}
+
+
 def workday(c):
     host, tenant, site = c["host"], c["tenant"], c["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
-    jobs, offset = [], 0
-    while offset < 400:  # shortcut: searchText "intern" keeps result sets small; raise if boards truncate
-        page = http_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "intern"})
-        jobs += page.get("jobPostings") or []
-        offset += 20
-        if offset >= page.get("total", 0) or not page.get("jobPostings"):
+    search = lambda facets, offset: http_json(
+        f"{base}/jobs", {"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": "intern"})
+    page = search({}, 0)
+    facets = india_country_facet(page.get("facets") or [])
+    if facets:  # big boards bury India results past any page cap; filter server-side
+        page = search(facets, 0)
+    total, jobs, offset = page.get("total", 0), list(page.get("jobPostings") or []), 20
+    while offset < min(total, 2000):  # Workday stops serving results past 2000
+        more = search(facets, offset).get("jobPostings") or []
+        if not more:
             break
+        jobs += more
+        offset += 20
     out = []
     for j in jobs:
         if not j.get("externalPath") or not is_intern(j.get("title", "")):
@@ -134,7 +154,53 @@ def workday(c):
     return out
 
 
-FETCHERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby,
+def oracle_hcm(c):
+    host, site = c["host"], c["site"]
+
+    def query(extra, offset):
+        finder = (f'findReqs;siteNumber={site},{extra}keyword="intern",limit=25,offset={offset},'
+                  "sortBy=POSTING_DATES_DESC")
+        qs = urllib.parse.urlencode({"onlyData": "true", "expand": "requisitionList.secondaryLocations",
+                                     "finder": finder})
+        return http_json(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?{qs}")["items"][0]
+
+    first = query("facetsList=LOCATIONS,", 0)
+    india = next((str(v["Id"]) for v in first.get("locationsFacet") or []
+                  if str(v.get("Name", "")).strip().lower() == "india"), None)
+    extra = f"selectedLocationsFacet={india}," if india else ""
+    if india:
+        first = query(extra, 0)
+    reqs, offset = list(first.get("requisitionList") or []), 25
+    while offset < min(first.get("TotalJobsCount", 0), 1000):
+        more = query(extra, offset).get("requisitionList") or []
+        if not more:
+            break
+        reqs += more
+        offset += 25
+    link = (f"https://{c['public_host']}/en/sites/{site}/job/" if c.get("public_host")
+            else f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/")
+    return [{"id": j["Id"], "title": j["Title"],
+             "locations": [j.get("PrimaryLocation", "")] + [s.get("Name", "") for s in j.get("secondaryLocations") or []],
+             "url": f"{link}{j['Id']}", "posted": (j.get("PostedDate") or "")[:10] or None} for j in reqs]
+
+
+def eightfold(c):
+    host, out, start = c["host"], [], 0
+    while start < 500:
+        qs = urllib.parse.urlencode({"domain": c["domain"], "query": "intern", "location": "India",
+                                     "start": start, "sort_by": "timestamp"})
+        data = http_json(f"https://{host}/api/pcsx/search?{qs}")["data"]
+        for j in data["positions"]:
+            out.append({"id": j["id"], "title": j["name"], "locations": j.get("locations") or [],
+                        "url": f"https://{c.get('public_host', host)}{j.get('positionUrl') or '/careers/job/' + str(j['id'])}",
+                        "posted": ms_date(j["postedTs"] * 1000) if j.get("postedTs") else None})
+        start += len(data["positions"])
+        if not data["positions"] or start >= data.get("count", 0):
+            return out
+    return out
+
+
+FETCHERS = {"oracle_hcm": oracle_hcm, "eightfold": eightfold, "greenhouse": greenhouse, "lever": lever, "ashby": ashby,
             "smartrecruiters": smartrecruiters, "workday": workday}
 
 
@@ -151,6 +217,106 @@ def fetch_company(company):
 
 
 # ---------- merge ----------
+
+# ---------- job details: description -> summary, skills, stipend ----------
+
+def html_text(s: str) -> str:
+    import html
+    s = re.sub(r"<(br|/p|/li|/h\d|/div)[^>]*>", "\n", s or "", flags=re.I)
+    s = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(s)))  # greenhouse double-escapes
+    return re.sub(r"[ \t\xa0]+", " ", s).strip()
+
+
+def description(company, job_id: str, url: str) -> str:
+    """Full job description text for one posting, via the platform's detail API."""
+    c, ats = company["config"], company["ats"]
+    if ats == "greenhouse":
+        return html_text(http_json(f"https://boards-api.greenhouse.io/v1/boards/{c['board_token']}/jobs/{job_id}")["content"])
+    if ats == "lever":
+        d = http_json(f"https://api.lever.co/v0/postings/{c['site']}/{job_id}")
+        return "\n".join([d.get("descriptionPlain", "")] + [
+            f"{l['text']}:\n" + html_text(l.get("content", "")) for l in d.get("lists") or []])
+    if ats == "ashby":
+        d = http_json(f"https://api.ashbyhq.com/posting-api/job-board/{c['site']}?includeCompensation=true")
+        j = next((j for j in d["jobs"] if j["id"] == job_id), {})
+        return "\n".join(filter(None, [j.get("descriptionPlain", ""),
+                                       (j.get("compensation") or {}).get("compensationTierSummary", "")]))
+    if ats == "smartrecruiters":
+        d = http_json(f"https://api.smartrecruiters.com/v1/companies/{c['company_id']}/postings/{job_id}")
+        return "\n".join(html_text(s.get("text", "")) for s in (d.get("jobAd") or {}).get("sections", {}).values())
+    if ats == "workday":
+        path = url.split(f"/{c['site']}", 1)[1]
+        d = http_json(f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}{path}")
+        return html_text(d["jobPostingInfo"].get("jobDescription", ""))
+    if ats == "oracle_hcm":
+        qs = urllib.parse.urlencode({"onlyData": "true", "expand": "all",
+                                     "finder": f'ById;Id="{job_id}",siteNumber={c["site"]}'})
+        d = http_json(f"https://{c['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?{qs}")["items"][0]
+        return html_text(" ".join(d.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr",
+                                                           "ExternalQualificationsStr")))
+    if ats == "eightfold":
+        qs = urllib.parse.urlencode({"position_id": job_id, "domain": c["domain"], "hl": "en"})
+        d = http_json(f"https://{c['host']}/api/pcsx/position_details?{qs}")["data"]
+        return html_text(d.get("jobDescription", ""))
+    return ""
+
+
+SKILLS = ["Python", "Java", "C++", "C#", "C", "JavaScript", "TypeScript", "Go", "Golang", "Rust", "Kotlin", "Swift",
+          "Scala", "R", "MATLAB", "SQL", "NoSQL", "MongoDB", "PostgreSQL", "MySQL", "Redis", "Kafka", "Spark",
+          "Hadoop", "React", "Angular", "Vue", "Node.js", "Django", "Flask", "Spring", "HTML", "CSS", "REST",
+          "GraphQL", "AWS", "Azure", "GCP", "Docker", "Kubernetes", "Linux", "Git", "CI/CD", "Terraform",
+          "Machine Learning", "Deep Learning", "NLP", "Computer Vision", "LLM", "Generative AI", "PyTorch",
+          "TensorFlow", "Pandas", "NumPy", "Scikit-learn", "Data Structures", "Algorithms", "DSA", "OOP",
+          "Excel", "Power BI", "Tableau", "Statistics", "Figma", "Verilog", "VHDL", "SystemVerilog", "RTL",
+          "Embedded", "Microcontrollers", "Android", "iOS", "Flutter", "Selenium", "Networking", "Security",
+          "Salesforce", "SAP", "Blockchain", "Communication"]
+SKILL_RE = [(s, re.compile(rf"(?<![A-Za-z0-9+#]){re.escape(s)}(?![A-Za-z0-9+#])", 0 if len(s) <= 2 else re.I))
+            for s in SKILLS]
+MONEY = r"(?:₹|INR|Rs\.?|USD|\$)\s?\d[\d,.]*(?:\s?[kK])?(?:\s?(?:-|–|to)\s?(?:₹|INR|Rs\.?)?\s?\d[\d,.]*(?:\s?[kK])?)?"
+STIPEND_RE = re.compile(rf"{MONEY}(?:\s?(?:/|per)\s?(?:month|mo|annum|year|yr)|\s?(?:LPA|lpa|p\.?m\.?))?")
+HEADINGS = re.compile(r"^\s*(what you.ll do|responsibilities|about the role|role overview|the role|job description"
+                      r"|your role|what you will do|position summary|job summary)\s*:?", re.I | re.M)
+
+
+def summarize(text: str) -> dict:
+    """Short description, skills and stipend from a description. Plain rules, no AI:
+    shortcut: keyword lists miss unusual skills; swap in an LLM call if quality matters more than cost."""
+    skills = [s for s, rx in SKILL_RE if rx.search(text)]
+    if "Golang" in skills and "Go" in skills:
+        skills.remove("Go")
+    stipend = "Not mentioned"
+    for line in re.split(r"[\n.]", text):
+        if re.search(r"stipend|salary|compensation|pay|ctc|per month", line, re.I) and (m := STIPEND_RE.search(line)):
+            stipend = m.group(0).strip()
+            break
+    m = HEADINGS.search(text)
+    body = text[m.end():] if m else text
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+|\n+", body) if len(s.strip()) > 30]
+    short = ""
+    for s in sentences:
+        if len(short) + len(s) > 260:
+            break
+        short = f"{short} {s}".strip()
+    short = short or (sentences[0][:257] + "…" if sentences else "")
+    return {"summary": short, "skills": skills[:8], "stipend": stipend}
+
+
+def enrich(listings: dict, companies: list, limit: int = 40) -> None:
+    """Fill summary/skills/stipend for open listings that lack them (newest first, capped per run)."""
+    by_name = {c["name"]: c for c in companies}
+    todo = sorted(((k, r) for k, r in listings.items() if not r["closed"] and "skills" not in r
+                   and r["company"] in by_name), key=lambda kr: kr[1]["first_seen"], reverse=True)[:limit]
+
+    def one(kr):
+        key, row = kr
+        try:
+            row.update(summarize(description(by_name[row["company"]], key.split(":", 2)[2], row["url"])))
+        except Exception as e:  # leave it for the next run
+            print(f"details failed: {row['company']}: {type(e).__name__}: {e}"[:160], file=sys.stderr)
+
+    with ThreadPoolExecutor(6) as pool:
+        list(pool.map(one, todo))
+
 
 def merge(old: dict, company, found: list[dict]) -> list[dict]:
     """Update `old` (key -> listing) in place for one company; return newly opened listings."""
@@ -220,12 +386,18 @@ def notify(new: list[dict]) -> None:
     if not (token and chat) or not new:
         return
     for r in new[:30]:  # cap so a first run doesn't flood the chat
-        text = f"🆕 {r['company']}: {r['title']}\n📍 {r['locations']}\n{r['url']}"
+        text = (f"🏢 {r['company']}\n💼 {r['title']}\n"
+                + (f"📝 {r['summary']}\n" if r.get("summary") else "")
+                + (f"🛠 Skills: {', '.join(r['skills'])}\n" if r.get("skills") else "")
+                + f"💰 Stipend: {r.get('stipend') or 'Not mentioned'}\n📍 {r['locations'] or 'India'}\n"
+                + f"🔗 Apply: {r['url']}")
         body = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
         try:
             urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", body, timeout=20)
         except Exception as e:
             print("telegram failed:", e, file=sys.stderr)
+            return False
+    return True
 
 
 # ---------- main ----------
@@ -258,6 +430,7 @@ def main():
             h["open"] = sum(1 for r in listings.values() if r["company"] == company["name"] and not r["closed"])
             print(f"{company['name']:<30} {err or f'{len(found)} intern(s)'}")
     prune(listings)
+    enrich(listings, companies)  # before saving/alerting, so both carry the details
     save(DATA, listings)
     save(HEALTH, health)
     write_pages(listings, health)
@@ -279,8 +452,69 @@ def self_test():
     merge(old, c, [p])  # reopened: not announced again, but open
     assert old["lever:Acme:1"]["closed"] is None
     assert "\\|" in cell("a|b")
+    facets = [{"facetParameter": "Location_Region", "values": [{"descriptor": "Indiana", "id": "x"}]},
+              {"facetParameter": "locationMainGroup", "values": [
+                  {"facetParameter": "locationCountry", "values": [{"descriptor": "India", "id": "in"}]}]}]
+    assert india_country_facet(facets) == {"locationCountry": ["in"]}
+    s = summarize("About us\nWe are big.\nWhat you'll do:\nBuild REST APIs in Python and Go for our payments platform. "
+                  "Work with C++ teams.\nStipend: ₹40,000 per month")
+    assert s["skills"] == ["Python", "C++", "Go", "REST"] and s["stipend"] == "₹40,000 per month", s
+    assert s["summary"].startswith("Build REST APIs"), s
+    assert summarize("No money talk here, great culture and learning.")["stipend"] == "Not mentioned"
     print("self-test ok")
 
 
+def telegram_test():
+    if not (os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
+        sys.exit("Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID first.")
+    open_rows = [r for r in load(DATA, {}).values() if not r["closed"]]
+    ok = notify(sorted(open_rows, key=lambda r: r["posted"], reverse=True)[:1] or
+                [{"company": "Test", "title": "Telegram alerts work", "locations": "India", "url": "https://github.com"}])
+    if not ok:  # 404 = wrong token, 400 = wrong chat id or you never pressed Start in the bot
+        sys.exit("Test alert NOT sent. 404 = token wrong, 400 = chat ID wrong / press Start in your bot.")
+    print("sent one test alert (check Telegram)")
+
+
+def telegram_setup():
+    """Ask for the bot token (hidden), find the chat ID from the bot's messages, send a test."""
+    import getpass
+    token = getpass.getpass("Paste your bot token and press Enter (it stays hidden): ").strip()
+    try:
+        me = http_json(f"https://api.telegram.org/bot{token}/getMe")["result"]["username"]
+    except Exception:
+        sys.exit("That token does not work. Copy it again from @BotFather (use /token or /revoke).")
+    input(f"Now open @{me} in Telegram, press Start and send 'hi'. Then press Enter here...")
+    updates = http_json(f"https://api.telegram.org/bot{token}/getUpdates").get("result", [])
+    chats = [u["message"]["chat"]["id"] for u in updates if "message" in u]
+    if not chats:
+        sys.exit(f"No message found. Send 'hi' to @{me} first, then run this again.")
+    os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"] = token, str(chats[-1])
+    with open(".env", "w", encoding="utf-8") as f:  # local only; .gitignore keeps it off GitHub
+        f.write(f"TELEGRAM_BOT_TOKEN={token}\nTELEGRAM_CHAT_ID={chats[-1]}\n")
+    telegram_test()
+    print(f"Saved to .env for local runs. For GitHub, add secret TELEGRAM_CHAT_ID = {chats[-1]} "
+          "and TELEGRAM_BOT_TOKEN = your token.")
+
+
+def load_env():
+    try:
+        with open(".env", encoding="utf-8") as f:
+            for line in f:
+                k, _, v = line.strip().partition("=")
+                if k and v:
+                    os.environ.setdefault(k, v)
+    except FileNotFoundError:
+        pass
+
+
 if __name__ == "__main__":
-    self_test() if "--test" in sys.argv else main()
+    load_env()
+    if "--telegram-setup" in sys.argv:
+        telegram_setup()
+        sys.exit()
+    if "--test" in sys.argv:
+        self_test()
+    elif "--telegram-test" in sys.argv:
+        telegram_test()
+    else:
+        main()

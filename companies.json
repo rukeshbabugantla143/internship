@@ -1202,5 +1202,201 @@
    "tenant": "cigna",
    "site": "cignacareers"
   }
+ },
+ {
+  "name": "Microsoft",
+  "tag": "Big Tech",
+  "ats": "eightfold",
+  "config": {
+   "host": "microsoft.eightfold.ai",
+   "domain": "microsoft.com",
+   "public_host": "apply.careers.microsoft.com"
+  }
+ },
+ {
+  "name": "Uber",
+  "tag": "Big Tech",
+  "ats": "oracle_hcm",
+  "config": {
+   "host": "iaziqy.fa.ocs.oraclecloud.com",
+   "site": "UberCareers"
+  }
+ },
+ {
+  "name": "Oracle",
+  "tag": "Big Tech",
+  "ats": "oracle_hcm",
+  "config": {
+   "host": "eeho.fa.us2.oraclecloud.com",
+   "site": "CX_45001"
+  }
+ },
+ {
+  "name": "Qualcomm",
+  "tag": "Semiconductor",
+  "ats": "eightfold",
+  "config": {
+   "host": "qualcomm.eightfold.ai",
+   "domain": "qualcomm.com",
+   "public_host": "careers.qualcomm.com"
+  }
+ },
+ {
+  "name": "Texas Instruments",
+  "tag": "Semiconductor",
+  "ats": "oracle_hcm",
+  "config": {
+   "host": "edbz.fa.us2.oraclecloud.com",
+   "site": "CX"
+  }
+ },
+ {
+  "name": "PayPal",
+  "tag": "Fintech",
+  "ats": "eightfold",
+  "config": {
+   "host": "paypal.eightfold.ai",
+   "domain": "paypal.com"
+  }
+ },
+ {
+  "name": "American Express",
+  "tag": "Fintech",
+  "ats": "oracle_hcm",
+  "config": {
+   "host": "egug.fa.us2.oraclecloud.com",
+   "site": "CX_1",
+   "public_host": "careers.americanexpress.com"
+  }
+ },
+ {
+  "name": "JPMorgan Chase",
+  "tag": "Bank",
+  "ats": "oracle_hcm",
+  "config": {
+   "host": "jpmc.fa.oraclecloud.com",
+   "site": "CX_1001"
+  }
+ },
+ {
+  "name": "Morgan Stanley",
+  "tag": "Bank",
+  "ats": "eightfold",
+  "config": {
+   "host": "morganstanley.eightfold.ai",
+   "domain": "morganstanley.com"
+  }
+ },
+ {
+  "name": "Citi",
+  "tag": "Bank",
+  "ats": "eightfold",
+  "config": {
+   "host": "citi.eightfold.ai",
+   "domain": "citi.com"
+  }
+ },
+ {
+  "name": "Eaton",
+  "tag": "Industrial",
+  "ats": "eightfold",
+  "config": {
+   "host": "eaton.eightfold.ai",
+   "domain": "eaton.com"
+  }
+ },
+ {
+  "name": "Cummins",
+  "tag": "Industrial",
+  "ats": "oracle_hcm",
+  "config": {
+   "host": "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1"
+  }
+ },
+ {
+  "name": "Ericsson",
+  "tag": "Big Tech",
+  "ats": "eightfold",
+  "config": {
+   "host": "jobs.ericsson.com",
+   "domain": "ericsson.com"
+  }
+ },
+ {
+  "name": "Nokia",
+  "tag": "Big Tech",
+  "ats": "oracle_hcm",
+  "config": {
+   "host": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1"
+  }
+ },
+ {
+  "name": "onsemi",
+  "tag": "Semiconductor",
+  "ats": "oracle_hcm",
+  "config": {
+   "host": "hctz.fa.us2.oraclecloud.com",
+   "site": "CX_1001"
+  }
+ },
+ {
+  "name": "Thoughtworks",
+  "tag": "IT Services",
+  "ats": "ashby",
+  "config": {
+   "site": "thoughtworks"
+  }
+ },
+ {
+  "name": "Adobe",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "adobe.wd5.myworkdayjobs.com",
+   "tenant": "adobe",
+   "site": "external_experienced"
+  }
+ },
+ {
+  "name": "Autodesk",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "autodesk.wd1.myworkdayjobs.com",
+   "tenant": "autodesk",
+   "site": "Ext"
+  }
+ },
+ {
+  "name": "Accenture",
+  "tag": "IT Services",
+  "ats": "workday",
+  "config": {
+   "host": "accenture.wd103.myworkdayjobs.com",
+   "tenant": "accenture",
+   "site": "AccentureCareers"
+  }
+ },
+ {
+  "name": "BMC Software",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "bmc.wd1.myworkdayjobs.com",
+   "tenant": "bmc",
+   "site": "Bmc"
+  }
+ },
+ {
+  "name": "Temenos",
+  "tag": "Fintech",
+  "ats": "workday",
+  "config": {
+   "host": "temenos.wd103.myworkdayjobs.com",
+   "tenant": "temenos",
+   "site": "TemenosCareers"
+  }
  }
 ]

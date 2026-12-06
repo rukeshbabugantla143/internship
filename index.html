@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Internship Tracker</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1a1d23; --muted:#667085; --line:#e4e7ec; --accent:#2f6fed; --new:#12b76a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#181b21; --ink:#e8eaee; --muted:#98a2b3; --line:#2a2f38; --accent:#6c9cff; --new:#32d583; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:1100px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { margin:0 0 4px; font-size:26px; }
+  .sub { color:var(--muted); margin:0 0 22px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:20px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .stat b { display:block; font-size:26px; }
+  .stat span { color:var(--muted); font-size:13px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:14px; }
+  input, select { font:inherit; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:9px 12px; }
+  input[type=search] { flex:1 1 260px; }
+  .tabs button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--ink); padding:9px 14px; border-radius:10px; cursor:pointer; }
+  .tabs button[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .list { display:grid; gap:10px; }
+  .job { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; display:flex; gap:14px; align-items:center; }
+  .job .info { flex:1; min-width:0; }
+  .job h3 { margin:0; font-size:16px; }
+  .meta { color:var(--muted); font-size:13px; margin-top:3px; overflow-wrap:anywhere; }
+  .tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); margin-left:6px; }
+  .desc { margin:8px 0 6px; font-size:14px; }
+  .skills { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .skill { font-size:12px; padding:2px 9px; border-radius:999px; background:color-mix(in srgb, var(--accent) 14%, transparent); color:var(--accent); }
+  .badge { background:var(--new); color:#fff; border-color:var(--new); }
+  a.apply { flex:none; text-decoration:none; background:var(--accent); color:#fff; padding:8px 14px; border-radius:9px; font-weight:600; }
+  a.apply:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  .closed a.apply { background:var(--muted); }
+  .empty { text-align:center; color:var(--muted); padding:40px; }
+  footer { margin-top:26px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tech internships in India</h1>
+  <p class="sub">Pulled straight from company career pages. <span id="updated"></span></p>
+
+  <section class="stats" aria-label="Summary">
+    <div class="stat"><b id="s-open">–</b><span>Open now</span></div>
+    <div class="stat"><b id="s-week">–</b><span>New in last 7 days</span></div>
+    <div class="stat"><b id="s-cos">–</b><span>Companies hiring</span></div>
+    <div class="stat"><b id="s-closed">–</b><span>Closed (90 days)</span></div>
+  </section>
+
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search role, company or city…" aria-label="Search">
+    <select id="company" aria-label="Company"><option value="">All companies</option></select>
+    <select id="tag" aria-label="Sector"><option value="">All sectors</option></select>
+    <div class="tabs" role="group" aria-label="Status">
+      <button data-v="open" aria-pressed="true">Open</button>
+      <button data-v="closed" aria-pressed="false">Closed</button>
+      <button data-v="watch" aria-pressed="false">Watchlist</button>
+    </div>
+  </div>
+
+  <div class="list" id="list" aria-live="polite"></div>
+  <footer>Status of each company: <a href="STATUS.md">STATUS.md</a></footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let rows = [], view = "open";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const daysAgo = d => Math.floor((Date.now() - new Date(d)) / 864e5);
+const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";  // links come from third-party APIs
+
+function fill(sel, values) {
+  [...new Set(values)].filter(Boolean).sort().forEach(v => sel.add(new Option(v, v)));
+}
+
+let watch = [], tracked = [];
+const wordIn = (needle, hay) => new RegExp(`(^|\\W)${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(\\W|$)`, "i").test(hay);
+
+function renderWatch(q) {
+  const shown = watch.filter(w => !q || `${w.name} ${w.city}`.toLowerCase().includes(q));
+  $("list").innerHTML = `<div class="empty" style="padding:6px 0 4px;text-align:left">
+      ${watch.length} companies from your list. Most have no public job API, so check their careers page yourself.
+      <span class="tag badge">Auto-tracked</span> means their internships already show in the Open tab.</div>` +
+    (shown.length ? shown.map(w => {
+      const auto = tracked.some(t => wordIn(t, w.name));
+      const site = w.website ? `https://${w.website.replace(/^https?:\/\//, "")}` : "";
+      return `<article class="job">
+        <div class="info">
+          <h3>${esc(w.name)}${auto ? '<span class="tag badge">Auto-tracked</span>' : ""}</h3>
+          <div class="meta">📍 ${esc(w.city || "India")}${w.website ? ` · ${esc(w.website)}` : ""}</div>
+        </div>
+        ${site ? `<a class="apply" href="${esc(safeUrl(site))}" target="_blank" rel="noopener">Website</a>` : ""}
+      </article>`;
+    }).join("") : `<div class="empty">No companies match.</div>`);
+}
+
+function render() {
+  const q = $("q").value.trim().toLowerCase(), co = $("company").value, tag = $("tag").value;
+  if (view === "watch") return renderWatch(q);
+  const shown = rows
+    .filter(r => (view === "open") === !r.closed)
+    .filter(r => !co || r.company === co)
+    .filter(r => !tag || r.tag === tag)
+    .filter(r => !q || `${r.title} ${r.company} ${r.locations} ${(r.skills || []).join(" ")}`.toLowerCase().includes(q))
+    .sort((a, b) => (view === "open" ? b.posted.localeCompare(a.posted) : b.closed.localeCompare(a.closed)));
+  $("list").innerHTML = shown.length ? shown.map(r => `
+    <article class="job ${r.closed ? "closed" : ""}">
+      <div class="info">
+        <h3>${esc(r.title)}${!r.closed && daysAgo(r.first_seen) <= 2 ? '<span class="tag badge">New</span>' : ""}</h3>
+        <div class="meta"><strong>${esc(r.company)}</strong>${r.tag ? `<span class="tag">${esc(r.tag)}</span>` : ""}
+          · 📍 ${esc(r.locations || "India")} · Posted ${esc(r.posted)}${r.closed ? ` · Closed ${esc(r.closed)}` : ""}</div>
+        ${r.summary ? `<p class="desc">${esc(r.summary)}</p>` : ""}
+        <div class="meta">💰 Stipend: <strong>${esc(r.stipend || "Not mentioned")}</strong></div>
+        ${r.skills && r.skills.length ? `<div class="skills">${r.skills.map(s => `<span class="skill">${esc(s)}</span>`).join("")}</div>` : ""}
+      </div>
+      <a class="apply" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${r.closed ? "View" : "Apply"}</a>
+    </article>`).join("") : `<div class="empty">No internships match these filters.</div>`;
+}
+
+fetch("listings.json", {cache: "no-store"}).then(r => r.json()).then(data => {
+  rows = Object.values(data);
+  const open = rows.filter(r => !r.closed);
+  $("s-open").textContent = open.length;
+  $("s-week").textContent = open.filter(r => daysAgo(r.first_seen) <= 7).length;
+  $("s-cos").textContent = new Set(open.map(r => r.company)).size;
+  $("s-closed").textContent = rows.length - open.length;
+  const latest = rows.map(r => r.closed || r.first_seen).sort().pop();
+  if (latest) $("updated").textContent = `Last change: ${latest}.`;
+  fill($("company"), rows.map(r => r.company));
+  fill($("tag"), rows.map(r => r.tag));
+  render();
+}).catch(() => { $("list").innerHTML = '<div class="empty">Could not load listings.json.</div>'; });
+
+// watchlist.tsv: name<TAB>city<TAB>website, first line is the header
+Promise.all([
+  fetch("watchlist.tsv", {cache: "no-store"}).then(r => r.ok ? r.text() : ""),
+  fetch("companies.json", {cache: "no-store"}).then(r => r.ok ? r.json() : []),
+]).then(([tsv, cos]) => {
+  watch = tsv.trim().split(/\r?\n/).slice(1).map(l => { const [name, city, website] = l.split("\t"); return {name, city, website}; })
+    .filter(w => w.name);
+  tracked = cos.map(c => c.name);
+  if (view === "watch") render();
+}).catch(() => {});
+
+["q", "company", "tag"].forEach(id => $(id).addEventListener("input", render));
+document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => {
+  view = b.dataset.v;
+  document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  render();
+}));
+</script>
+</body>
+</html>

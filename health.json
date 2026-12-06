@@ -7,9 +7,21 @@
  },
  "Abbott": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
+ },
+ "Accenture": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Adobe": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
  },
  "Agoda": {
   "ats": "greenhouse",
@@ -27,13 +39,19 @@
   "ats": "workday",
   "error": null,
   "last_ok": "2026-12-06",
-  "open": 0
+  "open": 5
  },
  "AlphaGrep": {
   "ats": "greenhouse",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
+ },
+ "American Express": {
+  "ats": "oracle_hcm",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 6
  },
  "Ameriprise Financial": {
   "ats": "workday",
@@ -49,8 +67,8 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
  },
  "Anthropic": {
@@ -67,12 +85,24 @@
  },
  "Applied Materials": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
  },
  "Atlan": {
   "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Autodesk": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "BMC Software": {
+  "ats": "workday",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
@@ -127,8 +157,8 @@
  },
  "Caterpillar": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
  },
  "Ciena": {
@@ -139,14 +169,20 @@
  },
  "Cigna": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
  },
  "Cisco": {
   "ats": "workday",
   "error": "blocked (429)",
-  "last_ok": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Citi": {
+  "ats": "eightfold",
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
  },
  "Cockroach Labs": {
@@ -185,6 +221,12 @@
   "last_ok": "2026-12-06",
   "open": 0
  },
+ "Cummins": {
+  "ats": "oracle_hcm",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
  "Databricks": {
   "ats": "greenhouse",
   "error": null,
@@ -201,7 +243,7 @@
   "ats": "workday",
   "error": null,
   "last_ok": "2026-12-06",
-  "open": 3
+  "open": 10
  },
  "Druva": {
   "ats": "greenhouse",
@@ -215,6 +257,12 @@
   "last_ok": "2026-12-06",
   "open": 0
  },
+ "Eaton": {
+  "ats": "eightfold",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 5
+ },
  "Elastic": {
   "ats": "greenhouse",
   "error": null,
@@ -223,6 +271,12 @@
  },
  "Equifax": {
   "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Ericsson": {
+  "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
@@ -261,13 +315,13 @@
   "ats": "workday",
   "error": null,
   "last_ok": "2026-12-06",
-  "open": 1
+  "open": 2
  },
  "GE Vernova": {
   "ats": "workday",
   "error": null,
   "last_ok": "2026-12-06",
-  "open": 1
+  "open": 2
  },
  "GitLab": {
   "ats": "greenhouse",
@@ -307,9 +361,9 @@
  },
  "HP": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
-  "open": 0
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 2
  },
  "Hevo Data": {
   "ats": "lever",
@@ -320,8 +374,8 @@
  "Hewlett Packard Enterprise": {
   "ats": "workday",
   "error": "blocked (429)",
-  "last_ok": null,
-  "open": 0
+  "last_ok": "2026-12-06",
+  "open": 2
  },
  "HighRadius": {
   "ats": "greenhouse",
@@ -343,8 +397,8 @@
  },
  "Intel": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
  },
  "Invesco": {
@@ -361,6 +415,12 @@
  },
  "JFrog": {
   "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "JPMorgan Chase": {
+  "ats": "oracle_hcm",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
@@ -399,7 +459,7 @@
   "ats": "workday",
   "error": null,
   "last_ok": "2026-12-06",
-  "open": 0
+  "open": 5
  },
  "Mastercard": {
   "ats": "workday",
@@ -419,6 +479,12 @@
   "last_ok": "2026-12-06",
   "open": 0
  },
+ "Microsoft": {
+  "ats": "eightfold",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 3
+ },
  "Mindtickle": {
   "ats": "lever",
   "error": null,
@@ -433,6 +499,12 @@
  },
  "MongoDB": {
   "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Morgan Stanley": {
+  "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
@@ -455,6 +527,12 @@
   "last_ok": "2026-12-06",
   "open": 0
  },
+ "Nokia": {
+  "ats": "oracle_hcm",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
  "Northern Trust": {
   "ats": "workday",
   "error": null,
@@ -469,9 +547,9 @@
  },
  "Nvidia": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
-  "open": 0
+  "open": 1
  },
  "Observe.AI": {
   "ats": "greenhouse",
@@ -491,6 +569,12 @@
   "last_ok": "2026-12-06",
   "open": 0
  },
+ "Oracle": {
+  "ats": "oracle_hcm",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
  "PTC": {
   "ats": "workday",
   "error": null,
@@ -499,6 +583,12 @@
  },
  "Palo Alto Networks": {
   "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "PayPal": {
+  "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
@@ -539,6 +629,12 @@
   "last_ok": "2026-12-06",
   "open": 0
  },
+ "Qualcomm": {
+  "ats": "eightfold",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 2
+ },
  "Razorpay": {
   "ats": "greenhouse",
   "error": null,
@@ -553,8 +649,8 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
  },
  "Rubrik": {
@@ -657,7 +753,7 @@
   "ats": "workday",
   "error": null,
   "last_ok": "2026-12-06",
-  "open": 37
+  "open": 63
  },
  "Sumo Logic": {
   "ats": "greenhouse",
@@ -673,12 +769,18 @@
  },
  "Target": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": null,
+  "error": null,
+  "last_ok": "2026-12-06",
   "open": 0
  },
  "Tekion": {
   "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Temenos": {
+  "ats": "workday",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
@@ -689,8 +791,20 @@
   "last_ok": "2026-12-06",
   "open": 0
  },
+ "Texas Instruments": {
+  "ats": "oracle_hcm",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
  "Thomson Reuters": {
   "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Thoughtworks": {
+  "ats": "ashby",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
@@ -733,6 +847,12 @@
  },
  "US Bank": {
   "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Uber": {
+  "ats": "oracle_hcm",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0
@@ -811,6 +931,12 @@
  },
  "Zuora": {
   "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "onsemi": {
+  "ats": "oracle_hcm",
   "error": null,
   "last_ok": "2026-12-06",
   "open": 0

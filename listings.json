@@ -1,10 +1,179 @@
 {
+ "eightfold:Eaton:687239705382": {
+  "closed": null,
+  "company": "Eaton",
+  "first_seen": "2026-12-06",
+  "locations": "Pune, Maharashtra, IND, 411014",
+  "posted": "2026-12-03",
+  "skills": [
+   "Azure"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "The End User Compute Operations role is responsible for monitoring, triaging, assigning, and resolving end-user computing incidents across virtual desktop environments.",
+  "tag": "Industrial",
+  "title": "Apprentice. IT. Infrastructure Admin Program",
+  "url": "https://eaton.eightfold.ai/careers/job/687239705382"
+ },
+ "eightfold:Eaton:687239798584": {
+  "closed": null,
+  "company": "Eaton",
+  "first_seen": "2026-12-06",
+  "locations": "Pune, Maharashtra, IND, 411013",
+  "posted": "2026-10-22",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "• Partner with the HRBP on day-to-day HR initiatives and projects • Support employee engagement and employee communication activities • Coordinate learning and development programs • Assist with onboarding, offboarding, and employee lifecycle processes",
+  "tag": "Industrial",
+  "title": "HR Apprentice",
+  "url": "https://eaton.eightfold.ai/careers/job/687239798584"
+ },
+ "eightfold:Eaton:687240496341": {
+  "closed": null,
+  "company": "Eaton",
+  "first_seen": "2026-12-06",
+  "locations": "Pune, Maharashtra, IND, 411014",
+  "posted": "2026-11-26",
+  "skills": [
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are looking for a motivated and enthusiastic Apprentice to join our team.",
+  "tag": "Industrial",
+  "title": "Apprentice. IT. Development Program",
+  "url": "https://eaton.eightfold.ai/careers/job/687240496341"
+ },
+ "eightfold:Eaton:687240496622": {
+  "closed": null,
+  "company": "Eaton",
+  "first_seen": "2026-12-06",
+  "locations": "Pune, Maharashtra, IND, 411014",
+  "posted": "2026-11-26",
+  "skills": [
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are looking for a motivated and enthusiastic Apprentice to join our team.",
+  "tag": "Industrial",
+  "title": "Apprentice. IT. Development Program",
+  "url": "https://eaton.eightfold.ai/careers/job/687240496622"
+ },
+ "eightfold:Eaton:687240559094": {
+  "closed": null,
+  "company": "Eaton",
+  "first_seen": "2026-12-06",
+  "locations": "Pune, Maharashtra, IND, 411014",
+  "posted": "2026-11-30",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are seeking a detail-oriented and experienced Apprentice-Finance to join our Enterprise Accounting and Reporting team. This role involves corporate, intercompany accounting, treasury operations, and compliance initiatives.",
+  "tag": "Industrial",
+  "title": "Apprentice-Finance",
+  "url": "https://eaton.eightfold.ai/careers/job/687240559094"
+ },
+ "eightfold:Microsoft:1970393556917519": {
+  "closed": null,
+  "company": "Microsoft",
+  "first_seen": "2026-12-06",
+  "locations": "India, Multiple Locations, Multiple Locations",
+  "posted": "2026-11-23",
+  "skills": [
+   "Machine Learning",
+   "Algorithms",
+   "Statistics"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Analyze and improve performance of advanced algorithms on large-scale datasets and cutting-edge research in machine intelligence and machine learning applications.",
+  "tag": "Big Tech",
+  "title": "Applied Sciences INTERN",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
+ },
+ "eightfold:Microsoft:1970393556978896": {
+  "closed": null,
+  "company": "Microsoft",
+  "first_seen": "2026-12-06",
+  "locations": "India, Multiple Locations, Multiple Locations",
+  "posted": "2026-08-25",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Defines product vision and strategy by leveraging a deep understanding of the customer experience and competitive market.",
+  "tag": "Big Tech",
+  "title": "Product Management INTERN",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
+ },
+ "eightfold:Microsoft:1970393557043380": {
+  "closed": null,
+  "company": "Microsoft",
+  "first_seen": "2026-12-06",
+  "locations": "India, Multiple Locations, Multiple Locations",
+  "posted": "2026-10-23",
+  "skills": [
+   "Machine Learning",
+   "Statistics",
+   "Security"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Begin to analyze threat trends and anomalies to determine operational impact. Determine vectors that introduce threat and potential mitigation strategies. Learn about systemic security issues and how to address them.",
+  "tag": "Big Tech",
+  "title": "Security Research INTERN",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
+ },
+ "eightfold:Qualcomm:446719784824": {
+  "closed": null,
+  "company": "Qualcomm",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore, India; Hyderabad, Telangāna, India",
+  "posted": "2026-09-09",
+  "skills": [
+   "C++",
+   "C",
+   "REST",
+   "Verilog",
+   "VHDL",
+   "RTL",
+   "Embedded",
+   "Networking"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Interns Group, Interns Group > Interim Engineering Intern - HW Qualcomm is a company of inventors that unlocked 5G ushering in an age of rapid acceleration in connectivity and new possibilities that will transform industries, create jobs, and enrich lives.",
+  "tag": "Semiconductor",
+  "title": "Interim Engineering Intern_2027_HW",
+  "url": "https://careers.qualcomm.com/careers/job/446719784824"
+ },
+ "eightfold:Qualcomm:446721413787": {
+  "closed": null,
+  "company": "Qualcomm",
+  "first_seen": "2026-12-06",
+  "locations": "Hyderabad, Telangāna, India",
+  "posted": "2026-10-06",
+  "skills": [
+   "REST",
+   "Security"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Interns Group, Interns Group > Interim Intern Qualcomm is a company of inventors that unlocked 5G ushering in an age of rapid acceleration in connectivity and new possibilities that will transform industries, create jobs, and enrich lives.",
+  "tag": "Semiconductor",
+  "title": "Interim Patent Intern",
+  "url": "https://careers.qualcomm.com/careers/job/446721413787"
+ },
  "greenhouse:Groww:5049076101": {
   "closed": null,
   "company": "Groww",
   "first_seen": "2026-12-06",
   "locations": "Bengaluru, India",
   "posted": "2026-11-26",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We’re looking for a YouTube & Content Intern to manage and grow the YouTube presence. Manage day-to-day YouTube channel operations, including publishing and content scheduling. Research guests and topics for upcoming episodes.",
   "tag": "Fintech",
   "title": "Content - Intern",
   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101"
@@ -15,6 +184,12 @@
   "first_seen": "2026-12-06",
   "locations": "Bangalore",
   "posted": "2026-11-04",
+  "skills": [
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Market Landscape & Threat Vector Analysis: Benchmark the enterprise identity attack surface across hybrid environments. Map emerging threat vectors to potential resilience and recovery capabilities.",
   "tag": "Big Tech",
   "title": "Product Management Intern",
   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283"
@@ -25,6 +200,18 @@
   "first_seen": "2026-12-06",
   "locations": "Bangalore",
   "posted": "2026-11-26",
+  "skills": [
+   "JavaScript",
+   "TypeScript",
+   "React",
+   "HTML",
+   "CSS",
+   "GraphQL",
+   "Machine Learning",
+   "Generative AI"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Rubrik (NYSE: RBRK) is on a mission to secure the world’s data. With Zero Trust Data Security™, we help organizations achieve business resilience against cyberattacks, malicious insiders, and operational disruptions.",
   "tag": "Big Tech",
   "title": "Software Engineer (UI) - Winter Intern",
   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
@@ -35,6 +222,12 @@
   "first_seen": "2026-12-06",
   "locations": "Gurgaon",
   "posted": "2026-09-29",
+  "skills": [
+   "Machine Learning",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "The HR Intern will work closely with the Recruitment and HRBP team, supporting end-to-end recruitment activities, interview coordination, and other HR initiatives.",
   "tag": "Quant",
   "title": "HR Intern",
   "url": "https://www.tower-research.com/open-positions/?gh_jid=8239067"
@@ -45,6 +238,16 @@
   "first_seen": "2026-12-06",
   "locations": "Bangalore, India",
   "posted": "2026-09-21",
+  "skills": [
+   "Python",
+   "Java",
+   "TypeScript",
+   "REST",
+   "Data Structures",
+   "Algorithms"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "What you’ll own as Associate SDE at Hevo: Implement SaaS connectors for assigned applications, learning application specific nuances like basic auth and data extraction.",
   "tag": "SaaS",
   "title": "Associate Software Development Engineer (SDE) Intern",
   "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
@@ -55,6 +258,12 @@
   "first_seen": "2026-12-06",
   "locations": "Noida, Uttar Pradesh",
   "posted": "2026-11-25",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are looking for a driven and curious Talent Acquisition Intern to support end-to-end hiring for our Product function. You will work closely with the Talent Acquisition team and hiring managers to source, screen, and engage candidates.",
   "tag": "Fintech",
   "title": "Talent Acquisition Intern- Product  hiring",
   "url": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1"
@@ -65,6 +274,11 @@
   "first_seen": "2026-12-06",
   "locations": "Noida, Uttar Pradesh",
   "posted": "2026-09-09",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "A Talent Acquisition (TA) Intern will support the recruitment team in sourcing and screening candidates for active roles.",
   "tag": "Fintech",
   "title": "Talent Acquisition Intern - Noida",
   "url": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18"
@@ -75,6 +289,12 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, Haryana; Noida, Uttar Pradesh",
   "posted": "2026-10-07",
+  "skills": [
+   "Networking",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "As a Talent Acquisition Intern (Non-Tech), you will play an active role in driving talent identification and engagement across Paytm’s business, sales, operations, and corporate functions.",
   "tag": "Fintech",
   "title": "Intern - Talent Acquisition",
   "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805"
@@ -85,6 +305,12 @@
   "first_seen": "2026-12-06",
   "locations": "Noida, Uttar Pradesh",
   "posted": "2026-10-19",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "A Talent Acquisition (TA) Intern will support the recruitment team in sourcing and screening candidates for technology roles.",
   "tag": "Fintech",
   "title": "Talent Acquisition Intern",
   "url": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c"
@@ -95,6 +321,12 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, Haryana",
   "posted": "2026-12-01",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Join Paytm's Talent Acquisition team and get hands-on exposure to end-to-end recruitment for non-IT roles such as sales, operations, risk, finance and support functions. Source candidates through job portals (Naukri, LinkedIn), databases and referrals",
   "tag": "Fintech",
   "title": "Talent Acquisition Intern",
   "url": "https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447"
@@ -105,6 +337,12 @@
   "first_seen": "2026-12-06",
   "locations": "Bangalore, Karnataka",
   "posted": "2026-09-08",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "A Talent Acquisition (TA) Intern supports the recruitment team by sourcing and screening candidates, coordinating interviews, and maintaining recruitment trackers.",
   "tag": "Fintech",
   "title": "Talent Acquisition Intern - Bangalore",
   "url": "https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af"
@@ -115,6 +353,12 @@
   "first_seen": "2026-12-06",
   "locations": "Noida, Uttar Pradesh",
   "posted": "2026-10-20",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "A Talent Acquisition (TA) Intern will support the recruitment team in sourcing and screening candidates for technology roles.",
   "tag": "Fintech",
   "title": "Talent Acquisition Intern - IT Recruitment",
   "url": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7"
@@ -125,6 +369,12 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, Haryana",
   "posted": "2026-11-26",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "A Talent Acquisition (TA) Intern supports the recruitment team by sourcing and screening candidates, coordinating interviews, and maintaining recruitment trackers.",
   "tag": "Fintech",
   "title": "Talent  Acquisition Internship",
   "url": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e"
@@ -135,6 +385,9 @@
   "first_seen": "2026-12-06",
   "locations": "Noida, Uttar Pradesh",
   "posted": "2026-11-24",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "",
   "tag": "Fintech",
   "title": "Learning Experience Design Intern",
   "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
@@ -145,9 +398,109 @@
   "first_seen": "2026-12-06",
   "locations": "Bangalore - DD",
   "posted": "2026-11-26",
+  "skills": [
+   "R",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Support the People Partner team with key projects and BAU's Help set up and improve HR processes Track team goals and keep project updates organized Review policies and suggest ways to make them clearer",
   "tag": "Fintech",
   "title": "Intern - People Partner",
   "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2"
+ },
+ "oracle_hcm:American Express:26017105": {
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, HR, India",
+  "posted": "2026-12-01",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "How will you make an impact in this role?",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017105"
+ },
+ "oracle_hcm:American Express:26017107": {
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, HR, India",
+  "posted": "2026-12-01",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "American Express Global Commercial Services (GCS) is the leading payment card issuer for businesses in the United States and various international markets and supports business owners and companies with products and services to help them run and grow their …",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017107"
+ },
+ "oracle_hcm:American Express:26017162": {
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, HR, India",
+  "posted": "2026-11-30",
+  "skills": [
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Comprised of key internal and external servicing functions, Global Servicing (GS) delivers extraordinary customer care to Card Members, merchants, and commercial clients around the world, while providing world-class credit, collections, and fraud services.",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017162"
+ },
+ "oracle_hcm:American Express:26017219": {
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, HR, India",
+  "posted": "2026-12-01",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "How will you make an impact in this role?",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017219"
+ },
+ "oracle_hcm:American Express:26017421": {
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, HR, India",
+  "posted": "2026-12-03",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Primary objective would be to deliver high standards of customer service by handling customers/clients request pertaining but not limited to, membership rewards/operational bureau governance/business travel accounts and other generic queries for premium and…",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
+ },
+ "oracle_hcm:American Express:26017437": {
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, HR, India",
+  "posted": "2026-12-03",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We support EMEA merchant operations, manage financial and maintenance queries, ensure AML/KYC compliance, meet operational performance targets and collaborate with key stakeholders to deliver seamless merchant servicing.",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017437"
  },
  "smartrecruiters:Swiggy:6000000001576673": {
   "closed": null,
@@ -155,9 +508,130 @@
   "first_seen": "2026-12-06",
   "locations": "Mumbai, in",
   "posted": "2026-11-13",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Founded in 2014, Swiggy is India’s leading tech-driven on-demand delivery platform with a vision to elevate the quality of life for the urban consumer by offering unparalleled convenience.",
   "tag": "Startup",
   "title": "Social Media Intern",
   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001576673"
+ },
+ "workday:Adobe:R173016": {
+  "closed": null,
+  "company": "Adobe",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore",
+  "posted": "2026-12-06",
+  "skills": [
+   "Machine Learning",
+   "Algorithms",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Adobe Researchers are developing the next generation of advanced technologies and user experiences, inventing a future where Adobe enables new forms of creativity, frees people from routine tasks, and allows enterprises to understand and act quickly on cust…",
+  "tag": "Big Tech",
+  "title": "2027 Intern - Research PhD Intern",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016"
+ },
+ "workday:Airbus:JR10448021": {
+  "closed": null,
+  "company": "Airbus",
+  "first_seen": "2026-12-06",
+  "locations": "New Delhi",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Department : Airbus India Private Limited- Training Devices Support Internship Program (Title) : Flight Simulation Training Device Maintenance and Support",
+  "tag": "Industrial",
+  "title": "Internship_ FSTD",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/New-Delhi/Internship--FSTD_JR10448021"
+ },
+ "workday:Airbus:JR10449142": {
+  "closed": null,
+  "company": "Airbus",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore Area",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Feeling ready to spread your wings ? What if your adventure started with us ?! Whatever your dream job, we might have the internship for you ! Are you a student looking for an internship that will validate your degree and launch your career ?",
+  "tag": "Industrial",
+  "title": "Internship- Structures",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142"
+ },
+ "workday:Airbus:JR10449379": {
+  "closed": null,
+  "company": "Airbus",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore Area",
+  "posted": "2026-12-06",
+  "skills": [
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job description template : Paid Internship Feeling ready to spread your wings ? What if your adventure started with us ?! Whatever your dream job, we might have the internship for you !",
+  "tag": "Industrial",
+  "title": "Internship - IIDEO",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---IIDEO_JR10449379"
+ },
+ "workday:Airbus:JR10449517": {
+  "closed": null,
+  "company": "Airbus",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore Area",
+  "posted": "2026-12-06",
+  "skills": [
+   "C",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Join the Maintenance Engineering and Services team for an internship to understand how Airbus maximizes operational availability for airlines worldwide.",
+  "tag": "Industrial",
+  "title": "Intern - Maintenance Engineering & Services",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517"
+ },
+ "workday:Airbus:JR10449608": {
+  "closed": null,
+  "company": "Airbus",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore Area",
+  "posted": "2026-12-06",
+  "skills": [
+   "R",
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Feeling ready to spread your wings ? What if your adventure started with us ?! Whatever your dream job, we might have the internship for you ! Are you a student looking for an internship that will validate your degree and launch your career ?",
+  "tag": "Industrial",
+  "title": "Internship - Flight Physics",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608"
+ },
+ "workday:Autodesk:23WD73769-1": {
+  "closed": null,
+  "company": "Autodesk",
+  "first_seen": "2026-12-06",
+  "locations": "Bengaluru, IND",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "R",
+   "SQL",
+   "AWS",
+   "Power BI",
+   "Tableau",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Note: Please add the job role you're looking for from the profile below to the top of your CV/Resume while applying online. Job Title: Apprentice, Talent Acquisition & People Experience",
+  "tag": "Big Tech",
+  "title": "Apprentice, Talent Acquisition & People Experience",
+  "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Apprentice--Talent-Acquisition---People-Experience_23WD73769-1"
  },
  "workday:Deutsche Bank:R0357981": {
   "closed": null,
@@ -165,6 +639,16 @@
   "first_seen": "2026-12-06",
   "locations": "(do not use) Mumbai Nirlon Know. Pk B4-B5; Pune - Business Bay; Jaipur; Bangalore, Raheja Towers, 26-27 M. G. Road",
   "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "HTML",
+   "Excel",
+   "Tableau",
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "This 12-month apprenticeship , under India's National Apprenticeship Training Scheme, provides valuable on-the-job training; Please note, there is no obligation for permanent employment with Deutsche Bank Group upon completion of the Apprenticeship Training…",
   "tag": "Bank",
   "title": "Apprentice Hiring for 2026- 2027",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B4-B5/Apprentice---Non-Technology_R0357981"
@@ -175,6 +659,11 @@
   "first_seen": "2026-12-06",
   "locations": "(do not use) Mumbai Nirlon Knowledge Pk B1; Pune - Business Bay",
   "posted": "2026-12-06",
+  "skills": [
+   "Excel"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Evergreen req for CFO BITS interns We strive for a culture in which we are empowered to excel together every day. This includes acting responsibly, thinking commercially, taking initiative and working collaboratively.",
   "tag": "Bank",
   "title": "CFO Intern",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916"
@@ -185,9 +674,160 @@
   "first_seen": "2026-12-06",
   "locations": "Pune - Business Bay",
   "posted": "2026-12-06",
+  "skills": [
+   "HTML",
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job Title: Apprentice Hiring for 2026- 2027",
   "tag": "Bank",
   "title": "Apprentice Hiring for 2026- 2027",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Apprentice-Hiring-for-2026--2027_R0448345"
+ },
+ "workday:Deutsche Bank:R0456062": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "Jaipur",
+  "posted": "2026-12-06",
+  "skills": [
+   "HTML",
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job Title: Apprentice Hiring for 2026- 2027",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jaipur/Job-Posting-Title-Apprentice-Hiring-for-2027--2028_R0456062"
+ },
+ "workday:Deutsche Bank:R0456794-1": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "Mumbai, Nirlon Knowledge Park",
+  "posted": "2026-12-06",
+  "skills": [
+   "HTML",
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job Title: Apprentice Hiring for 2026- 2027",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0456794-1"
+ },
+ "workday:Deutsche Bank:R0457665": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "Mumbai, Nirlon Knowledge Park",
+  "posted": "2026-12-06",
+  "skills": [
+   "HTML",
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job Title: Apprentice Hiring for 2026- 2027",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0457665"
+ },
+ "workday:Deutsche Bank:R0458001": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "Pune - Business Bay",
+  "posted": "2026-12-06",
+  "skills": [
+   "HTML",
+   "Excel",
+   "Tableau",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job Title: Apprentice Hiring for 2026- 2027",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Apprentice-Hiring-for-2026--2027_R0458001"
+ },
+ "workday:Deutsche Bank:R0458097": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "Pune - Business Bay",
+  "posted": "2026-12-06",
+  "skills": [
+   "HTML",
+   "Excel",
+   "Tableau",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job Title: Apprentice Hiring for 2026- 2027",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Apprentice-Hiring-for-2026--2027_R0458097"
+ },
+ "workday:Deutsche Bank:R0458576": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "Mumbai, Nirlon Knowledge Park",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "HTML",
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job Title: Apprentice Hiring for 2026- 2027 This 12-month apprenticeship , under India's National Apprenticeship Training Scheme, provides valuable on-the-job training;",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0458576"
+ },
+ "workday:Deutsche Bank:R0459195-1": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "Mumbai, Nirlon Knowledge Park",
+  "posted": "2026-12-06",
+  "skills": [
+   "HTML",
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Job Title: Apprentice Hiring for 2026- 2027",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0459195-1"
+ },
+ "workday:GE HealthCare:R4043882-1": {
+  "closed": null,
+  "company": "GE HealthCare",
+  "first_seen": "2026-12-06",
+  "locations": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "C++",
+   "Machine Learning",
+   "Deep Learning",
+   "Computer Vision",
+   "Generative AI",
+   "PyTorch",
+   "TensorFlow"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "As a Research intern – AI, you will collaboratively execute technology programs in development and research of AI algorithms for improving medical workflows.",
+  "tag": "Industrial",
+  "title": "Research Intern - AI",
+  "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1"
  },
  "workday:GE HealthCare:R4049904-2": {
   "closed": null,
@@ -195,9 +835,25 @@
   "first_seen": "2026-12-06",
   "locations": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "The intern works on projects in the next gen visualization platform Software/Hardware development teams. GE HealthCare is a leading global medical technology and digital solutions innovator. Our purpose is to create a world where healthcare has no limits.",
   "tag": "Industrial",
   "title": "Intern",
   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern_R4049904-2"
+ },
+ "workday:GE Vernova:R5027950-2": {
+  "closed": null,
+  "company": "GE Vernova",
+  "first_seen": "2026-12-06",
+  "locations": "Chennai",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Electrical Design Engineering Internship Electrical Design Engineering Internship – work with Electrical and Power Electronics engineers in assigned project in the field of Electrical Design.",
+  "tag": "Industrial",
+  "title": "DT Intern",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2"
  },
  "workday:GE Vernova:R5058608-1": {
   "closed": null,
@@ -205,6 +861,13 @@
   "first_seen": "2026-12-06",
   "locations": "Hyderabad",
   "posted": "2026-12-06",
+  "skills": [
+   "Docker",
+   "Linux",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Internship Description: Characterization of Advanced Automation Applications on Universal Controller Platform GridBeats™ is a portfolio of software-defined automation solutions for grid digitalization.",
   "tag": "Industrial",
   "title": "Intern",
   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Intern_R5058608-1"
@@ -215,9 +878,186 @@
   "first_seen": "2026-12-06",
   "locations": "India - Bangalore",
   "posted": "2026-12-06",
+  "skills": [
+   "C",
+   "R",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Guidewire’s Global People team helps scale, shape, and strengthen the company by building the capabilities, culture, and clarity needed for sustainable growth.",
   "tag": "SaaS",
   "title": "Talent Branding Intern",
   "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
+ },
+ "workday:HP:3169164-1": {
+  "closed": null,
+  "company": "HP",
+  "first_seen": "2026-12-06",
+  "locations": "Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India; Gurugram, Haryana, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Apprentice includes students working at hp who are enrolled in apprenticeship programs in association with their university. Typically used in countries where specialized apprenticeship programs exist.",
+  "tag": "Big Tech",
+  "title": "College Intern - Technical",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
+ },
+ "workday:HP:UNI4884-1": {
+  "closed": null,
+  "company": "HP",
+  "first_seen": "2026-12-06",
+  "locations": "Bengaluru, Karnātaka, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "FY27 hiring demand intended for global university hiring Equal Opportunity Employer (EEO) -",
+  "tag": "Big Tech",
+  "title": "Finance Audit Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Finance-Audit-Intern_UNI4884-1"
+ },
+ "workday:Hewlett Packard Enterprise:1191423": {
+  "closed": null,
+  "company": "Hewlett Packard Enterprise",
+  "first_seen": "2026-12-06",
+  "locations": "Bengaluru, Karnātaka, India",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "Kubernetes",
+   "Machine Learning",
+   "Deep Learning",
+   "NLP",
+   "LLM",
+   "Generative AI",
+   "PyTorch"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are seeking candidates interested in research and development of advanced technologies in Trustworthy Agentic AI and Generative AI based Foundation Model systems.",
+  "tag": "Big Tech",
+  "title": "Ph D/Research Intern - AI Research Lab",
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423"
+ },
+ "workday:Hewlett Packard Enterprise:1211843-2": {
+  "closed": null,
+  "company": "Hewlett Packard Enterprise",
+  "first_seen": "2026-12-06",
+  "locations": "Bengaluru, Karnātaka, India",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "Java",
+   "C++",
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Students or recent graduates of college, university, or other accredited academic programs, pursuing diplomas or degrees (Associate, Bachelor’s, Master’s, or PhD) in any field.",
+  "tag": "Big Tech",
+  "title": "College Intern",
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2"
+ },
+ "workday:Marvell:2604253": {
+  "closed": null,
+  "company": "Marvell",
+  "first_seen": "2026-12-06",
+  "locations": "Hyderabad",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "C++",
+   "C",
+   "PyTorch",
+   "Embedded",
+   "Networking",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Design and verify end-to-end robotic systems: sensing, perception, planning, and control Build real-time pipelines between sensors, inference engines, and actuators, and profile them for latency and power",
+  "tag": "Semiconductor",
+  "title": "Research Intern, Physical AI and Robotics Systems (PhD)",
+  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
+ },
+ "workday:Marvell:2604254": {
+  "closed": null,
+  "company": "Marvell",
+  "first_seen": "2026-12-06",
+  "locations": "Hyderabad",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "C++",
+   "C",
+   "Verilog",
+   "VHDL",
+   "SystemVerilog",
+   "Networking",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.",
+  "tag": "Semiconductor",
+  "title": "Research Intern (PhD), FPGA & Silicon Prototyping",
+  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254"
+ },
+ "workday:Marvell:2604255": {
+  "closed": null,
+  "company": "Marvell",
+  "first_seen": "2026-12-06",
+  "locations": "Hyderabad",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "C++",
+   "C",
+   "LLM",
+   "Networking",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.",
+  "tag": "Semiconductor",
+  "title": "Research Intern (PhD), AI-Scale Protocols & Simulation",
+  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255"
+ },
+ "workday:Marvell:2604256": {
+  "closed": null,
+  "company": "Marvell",
+  "first_seen": "2026-12-06",
+  "locations": "Hyderabad",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "C++",
+   "C",
+   "Networking",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.",
+  "tag": "Semiconductor",
+  "title": "Research Intern (PhD), Storage Systems for AI",
+  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256"
+ },
+ "workday:Marvell:2604257": {
+  "closed": null,
+  "company": "Marvell",
+  "first_seen": "2026-12-06",
+  "locations": "Hyderabad",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "C++",
+   "C",
+   "Go",
+   "Networking",
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities.",
+  "tag": "Semiconductor",
+  "title": "Research Intern (PhD), Autonomous Infrastructure and Telemetry",
+  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
  },
  "workday:Motorola Solutions:R69750": {
   "closed": null,
@@ -225,6 +1065,9 @@
   "first_seen": "2026-12-06",
   "locations": "Bangalore, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "To support statutory audit and monthly closing activities To support various compliance activity process To support preparations of financial statement and financial reports To support financial statement analysis To support various forecast process",
   "tag": "Big Tech",
   "title": "Finance Intern",
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750"
@@ -235,9 +1078,42 @@
   "first_seen": "2026-12-06",
   "locations": "Pune, India",
   "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "Java",
+   "SQL",
+   "React",
+   "Angular",
+   "Spring",
+   "HTML",
+   "CSS"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "As a global leader in innovative wealth management, asset servicing, asset management and banking services, Northern Trust (Nasdaq: NTRS) is proud to guide the world’s most successful individuals, families, corporations and institutions.",
   "tag": "Bank",
   "title": "Technology Apprentice",
   "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057"
+ },
+ "workday:Nvidia:JR2024423": {
+  "closed": null,
+  "company": "Nvidia",
+  "first_seen": "2026-12-06",
+  "locations": "India, Bengaluru",
+  "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "C++",
+   "C",
+   "MATLAB",
+   "Deep Learning",
+   "Algorithms",
+   "Networking"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Our work at NVIDIA is dedicated towards a computing model focused on visual and AI computing. For two decades, NVIDIA has pioneered visual computing, the art and science of computer graphics, with our invention of the GPU.",
+  "tag": "Semiconductor",
+  "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
  },
  "workday:State Street:R-801914": {
   "closed": null,
@@ -245,6 +1121,11 @@
   "first_seen": "2026-12-06",
   "locations": "Bangalore, India",
   "posted": "2026-12-06",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "About State Street Investment Management",
   "tag": "Bank",
   "title": "Intern",
   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801914"
@@ -255,9 +1136,40 @@
   "first_seen": "2026-12-06",
   "locations": "Bangalore, India",
   "posted": "2026-12-06",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "About State Street Investment Management",
   "tag": "Bank",
   "title": "Intern",
   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801916"
+ },
+ "workday:Stryker:R578231": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578231"
+ },
+ "workday:Stryker:R578232": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578232"
  },
  "workday:Stryker:R578233": {
   "closed": null,
@@ -265,6 +1177,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Clinical Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578233"
@@ -275,9 +1190,51 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Clinical Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578234"
+ },
+ "workday:Stryker:R578235": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578235"
+ },
+ "workday:Stryker:R578236": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578236"
+ },
+ "workday:Stryker:R578237": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578237"
  },
  "workday:Stryker:R578238": {
   "closed": null,
@@ -285,6 +1242,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Sales Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578238"
@@ -295,6 +1255,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Sales Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578239"
@@ -305,9 +1268,51 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Sales Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578240"
+ },
+ "workday:Stryker:R578241": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578241"
+ },
+ "workday:Stryker:R578242": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578242"
+ },
+ "workday:Stryker:R578243": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578243"
  },
  "workday:Stryker:R578244": {
   "closed": null,
@@ -315,6 +1320,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578244"
@@ -325,6 +1333,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578245"
@@ -335,6 +1346,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578246"
@@ -345,6 +1359,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578247"
@@ -355,6 +1372,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578248"
@@ -365,9 +1385,84 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578249"
+ },
+ "workday:Stryker:R578250": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578250"
+ },
+ "workday:Stryker:R578251": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578251"
+ },
+ "workday:Stryker:R578252": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578252"
+ },
+ "workday:Stryker:R578253": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578253"
+ },
+ "workday:Stryker:R578254": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578254"
+ },
+ "workday:Stryker:R578255": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578255"
  },
  "workday:Stryker:R578256": {
   "closed": null,
@@ -375,6 +1470,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578256"
@@ -385,6 +1483,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578257"
@@ -405,9 +1506,25 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578259"
+ },
+ "workday:Stryker:R578260": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578260"
  },
  "workday:Stryker:R578261": {
   "closed": null,
@@ -415,9 +1532,35 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578261"
+ },
+ "workday:Stryker:R578262": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578262"
+ },
+ "workday:Stryker:R578263": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578263"
  },
  "workday:Stryker:R578264": {
   "closed": null,
@@ -425,9 +1568,38 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578264"
+ },
+ "workday:Stryker:R578265": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578265"
+ },
+ "workday:Stryker:R578266": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578266"
  },
  "workday:Stryker:R578267": {
   "closed": null,
@@ -435,6 +1607,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578267"
@@ -445,6 +1620,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578268"
@@ -455,6 +1633,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578269"
@@ -465,6 +1646,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578270"
@@ -475,6 +1659,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578271"
@@ -495,6 +1682,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578273"
@@ -505,6 +1695,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578274"
@@ -515,6 +1708,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578275"
@@ -525,6 +1721,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578276"
@@ -535,6 +1734,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578277"
@@ -555,6 +1757,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578279"
@@ -565,6 +1770,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578280"
@@ -575,6 +1783,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578281"
@@ -585,6 +1796,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "",
   "tag": "Industrial",
   "title": "Clinical Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578282"
@@ -595,9 +1809,38 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Clinical Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578283"
+ },
+ "workday:Stryker:R578284": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578284"
+ },
+ "workday:Stryker:R578285": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578285"
  },
  "workday:Stryker:R578286": {
   "closed": null,
@@ -605,6 +1848,9 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Clinical Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578286"
@@ -615,9 +1861,38 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Clinical Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578287"
+ },
+ "workday:Stryker:R578288": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578288"
+ },
+ "workday:Stryker:R578289": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578289"
  },
  "workday:Stryker:R578290": {
   "closed": null,
@@ -625,8 +1900,50 @@
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "Clinical Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578290"
+ },
+ "workday:Stryker:R578291": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Sales Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578291"
+ },
+ "workday:Stryker:R578292": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Sales Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578292"
+ },
+ "workday:Stryker:R578293": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
+  "tag": "Industrial",
+  "title": "Sales Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578293"
  }
 }
