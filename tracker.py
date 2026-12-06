@@ -382,8 +382,10 @@ def table(rows, closed=False):
 
 
 def write_pages(listings: dict, health: dict) -> None:
-    open_rows = sorted((r for r in listings.values() if not r["closed"]), key=lambda r: r["posted"], reverse=True)
-    closed = sorted((r for r in listings.values() if r["closed"]), key=lambda r: r["closed"], reverse=True)
+    min_score = load("profile.json", {}).get("min_score", 0)
+    mine = [r for r in listings.values() if r.get("match", 100) >= min_score]  # pages show matches only
+    open_rows = sorted((r for r in mine if not r["closed"]), key=lambda r: r["posted"], reverse=True)
+    closed = sorted((r for r in mine if r["closed"]), key=lambda r: r["closed"], reverse=True)
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(f"# Tech internships in India\n\nAuto-updated from company career pages.\n\n"
                 f"**{len(open_rows)} open** · Updated {TODAY} (IST) · [Closed]({'ARCHIVE.md'}) · "
@@ -558,7 +560,14 @@ if __name__ == "__main__":
         rows = load(DATA, {})
         score_all(rows)
         save(DATA, rows)
+        write_pages(rows, load(HEALTH, {}))
         print("rescored", len(rows), "listings")
+    elif "--telegram-matches" in sys.argv:  # send every open match now (one-off catch-up)
+        rows = load(DATA, {})
+        prof = score_all(rows)
+        mine = sorted((r for r in rows.values() if not r["closed"] and r["match"] >= prof.get("min_score", 0)),
+                      key=lambda r: -r["match"])
+        sys.exit(0 if notify(mine) else "Telegram send failed (see error above).")
     elif "--telegram-test" in sys.argv:
         telegram_test()
     else:
