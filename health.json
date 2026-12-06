@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -157,13 +157,13 @@
  },
  "Caterpillar": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
  "Ciena": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -271,7 +271,7 @@
  },
  "Equifax": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -535,7 +535,7 @@
  },
  "Northern Trust": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
   "open": 1
  },
@@ -667,7 +667,7 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -703,7 +703,7 @@
  },
  "Shell": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -799,7 +799,7 @@
  },
  "Thomson Reuters": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -823,7 +823,7 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-06",
   "open": 0
  },

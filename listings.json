@@ -743,6 +743,7 @@
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517"
  },
  "workday:Airbus:JR10449608": {
+  "batch": [],
   "closed": null,
   "company": "Airbus",
   "first_seen": "2026-12-06",
@@ -928,6 +929,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0457665"
  },
  "workday:Deutsche Bank:R0458001": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -1134,6 +1136,7 @@
   "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
  },
  "workday:HP:3169164-1": {
+  "batch": [],
   "closed": null,
   "company": "HP",
   "first_seen": "2026-12-06",
@@ -1165,6 +1168,7 @@
   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Finance-Audit-Intern_UNI4884-1"
  },
  "workday:Hewlett Packard Enterprise:1191423": {
+  "batch": [],
   "closed": null,
   "company": "Hewlett Packard Enterprise",
   "first_seen": "2026-12-06",
@@ -1172,6 +1176,16 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "Kubernetes",
+   "Machine Learning",
+   "Deep Learning",
+   "NLP",
+   "LLM",
+   "Generative AI",
+   "PyTorch"
+  ],
   "stipend": "Not mentioned",
   "summary": "We are seeking candidates interested in research and development of advanced technologies in Trustworthy Agentic AI and Generative AI based Foundation Model systems.",
   "tag": "Big Tech",
@@ -1254,6 +1268,7 @@
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254"
  },
  "workday:Marvell:2604255": {
+  "batch": [],
   "closed": null,
   "company": "Marvell",
   "first_seen": "2026-12-06",
@@ -1276,6 +1291,7 @@
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255"
  },
  "workday:Marvell:2604256": {
+  "batch": [],
   "closed": null,
   "company": "Marvell",
   "first_seen": "2026-12-06",
@@ -1886,6 +1902,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578259"
  },
  "workday:Stryker:R578260": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2150,6 +2167,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578276"
  },
  "workday:Stryker:R578277": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2179,6 +2197,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578278"
  },
  "workday:Stryker:R578279": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2336,6 +2355,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578288"
  },
  "workday:Stryker:R578289": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
