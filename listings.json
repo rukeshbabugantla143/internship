@@ -1,5 +1,6 @@
 {
  "eightfold:Eaton:687239705382": {
+  "batch": [],
   "closed": null,
   "company": "Eaton",
   "first_seen": "2026-12-06",
@@ -19,6 +20,7 @@
   "url": "https://eaton.eightfold.ai/careers/job/687239705382"
  },
  "eightfold:Eaton:687239798584": {
+  "batch": [],
   "closed": null,
   "company": "Eaton",
   "first_seen": "2026-12-06",
@@ -38,6 +40,7 @@
   "url": "https://eaton.eightfold.ai/careers/job/687239798584"
  },
  "eightfold:Eaton:687240496341": {
+  "batch": [],
   "closed": null,
   "company": "Eaton",
   "first_seen": "2026-12-06",
@@ -56,6 +59,7 @@
   "url": "https://eaton.eightfold.ai/careers/job/687240496341"
  },
  "eightfold:Eaton:687240496622": {
+  "batch": [],
   "closed": null,
   "company": "Eaton",
   "first_seen": "2026-12-06",
@@ -74,6 +78,7 @@
   "url": "https://eaton.eightfold.ai/careers/job/687240496622"
  },
  "eightfold:Eaton:687240559094": {
+  "batch": [],
   "closed": null,
   "company": "Eaton",
   "first_seen": "2026-12-06",
@@ -92,6 +97,7 @@
   "url": "https://eaton.eightfold.ai/careers/job/687240559094"
  },
  "eightfold:Microsoft:1970393556917519": {
+  "batch": [],
   "closed": null,
   "company": "Microsoft",
   "first_seen": "2026-12-06",
@@ -115,6 +121,7 @@
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  "eightfold:Microsoft:1970393556978896": {
+  "batch": [],
   "closed": null,
   "company": "Microsoft",
   "first_seen": "2026-12-06",
@@ -130,6 +137,7 @@
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
  "eightfold:Microsoft:1970393557043380": {
+  "batch": [],
   "closed": null,
   "company": "Microsoft",
   "first_seen": "2026-12-06",
@@ -152,6 +160,7 @@
   "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
  },
  "eightfold:Qualcomm:446719784824": {
+  "batch": [],
   "closed": null,
   "company": "Qualcomm",
   "first_seen": "2026-12-06",
@@ -176,6 +185,7 @@
   "url": "https://careers.qualcomm.com/careers/job/446719784824"
  },
  "eightfold:Qualcomm:446721413787": {
+  "batch": [],
   "closed": null,
   "company": "Qualcomm",
   "first_seen": "2026-12-06",
@@ -196,6 +206,7 @@
   "url": "https://careers.qualcomm.com/careers/job/446721413787"
  },
  "greenhouse:Groww:5049076101": {
+  "batch": [],
   "closed": null,
   "company": "Groww",
   "first_seen": "2026-12-06",
@@ -213,6 +224,9 @@
   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101"
  },
  "greenhouse:Rubrik:8345283": {
+  "batch": [
+   2027
+  ],
   "closed": null,
   "company": "Rubrik",
   "first_seen": "2026-12-06",
@@ -231,6 +245,9 @@
   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283"
  },
  "greenhouse:Rubrik:8413157": {
+  "batch": [
+   2027
+  ],
   "closed": null,
   "company": "Rubrik",
   "first_seen": "2026-12-06",
@@ -263,6 +280,7 @@
   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
  },
  "greenhouse:Tower Research Capital:8239067": {
+  "batch": [],
   "closed": null,
   "company": "Tower Research Capital",
   "first_seen": "2026-12-06",
@@ -281,6 +299,7 @@
   "url": "https://www.tower-research.com/open-positions/?gh_jid=8239067"
  },
  "lever:Hevo Data:993a3ed3-3014-432f-b0f4-28d300d58d9a": {
+  "batch": [],
   "closed": null,
   "company": "Hevo Data",
   "first_seen": "2026-12-06",
@@ -310,6 +329,7 @@
   "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
  },
  "lever:Paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -328,6 +348,7 @@
   "url": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1"
  },
  "lever:Paytm:36f0fe45-a771-4f97-aac1-0a9ca1d73f18": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -345,6 +366,7 @@
   "url": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18"
  },
  "lever:Paytm:426a6834-1397-4e65-94af-69874c790805": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -363,6 +385,7 @@
   "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805"
  },
  "lever:Paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -381,6 +404,7 @@
   "url": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c"
  },
  "lever:Paytm:7da888f0-9a71-4941-a0c9-db906eb89447": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -399,6 +423,7 @@
   "url": "https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447"
  },
  "lever:Paytm:88e8b698-8f03-4e09-9581-168f831fb3af": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -417,6 +442,7 @@
   "url": "https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af"
  },
  "lever:Paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -435,6 +461,7 @@
   "url": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7"
  },
  "lever:Paytm:c6b86cd8-7f07-4469-992b-8968ed92739e": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -453,6 +480,7 @@
   "url": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e"
  },
  "lever:Paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80": {
+  "batch": [],
   "closed": null,
   "company": "Paytm",
   "first_seen": "2026-12-06",
@@ -468,6 +496,7 @@
   "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
  },
  "lever:Zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2": {
+  "batch": [],
   "closed": null,
   "company": "Zeta",
   "first_seen": "2026-12-06",
@@ -486,6 +515,7 @@
   "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2"
  },
  "oracle_hcm:American Express:26017105": {
+  "batch": [],
   "closed": null,
   "company": "American Express",
   "first_seen": "2026-12-06",
@@ -506,6 +536,7 @@
   "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017105"
  },
  "oracle_hcm:American Express:26017107": {
+  "batch": [],
   "closed": null,
   "company": "American Express",
   "first_seen": "2026-12-06",
@@ -526,6 +557,7 @@
   "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017107"
  },
  "oracle_hcm:American Express:26017162": {
+  "batch": [],
   "closed": null,
   "company": "American Express",
   "first_seen": "2026-12-06",
@@ -544,6 +576,7 @@
   "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017162"
  },
  "oracle_hcm:American Express:26017219": {
+  "batch": [],
   "closed": null,
   "company": "American Express",
   "first_seen": "2026-12-06",
@@ -564,6 +597,7 @@
   "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017219"
  },
  "oracle_hcm:American Express:26017421": {
+  "batch": [],
   "closed": null,
   "company": "American Express",
   "first_seen": "2026-12-06",
@@ -581,6 +615,7 @@
   "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
  },
  "oracle_hcm:American Express:26017437": {
+  "batch": [],
   "closed": null,
   "company": "American Express",
   "first_seen": "2026-12-06",
@@ -598,6 +633,7 @@
   "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017437"
  },
  "smartrecruiters:Swiggy:6000000001576673": {
+  "batch": [],
   "closed": null,
   "company": "Swiggy",
   "first_seen": "2026-12-06",
@@ -634,6 +670,7 @@
   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016"
  },
  "workday:Airbus:JR10448021": {
+  "batch": [],
   "closed": null,
   "company": "Airbus",
   "first_seen": "2026-12-06",
@@ -649,6 +686,7 @@
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/New-Delhi/Internship--FSTD_JR10448021"
  },
  "workday:Airbus:JR10449142": {
+  "batch": [],
   "closed": null,
   "company": "Airbus",
   "first_seen": "2026-12-06",
@@ -667,6 +705,7 @@
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142"
  },
  "workday:Airbus:JR10449379": {
+  "batch": [],
   "closed": null,
   "company": "Airbus",
   "first_seen": "2026-12-06",
@@ -685,6 +724,7 @@
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---IIDEO_JR10449379"
  },
  "workday:Airbus:JR10449517": {
+  "batch": [],
   "closed": null,
   "company": "Airbus",
   "first_seen": "2026-12-06",
@@ -722,6 +762,10 @@
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608"
  },
  "workday:Autodesk:23WD73769-1": {
+  "batch": [
+   2023,
+   2024
+  ],
   "closed": null,
   "company": "Autodesk",
   "first_seen": "2026-12-06",
@@ -745,6 +789,7 @@
   "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Apprentice--Talent-Acquisition---People-Experience_23WD73769-1"
  },
  "workday:Deutsche Bank:R0357981": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -771,6 +816,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B4-B5/Apprentice---Non-Technology_R0357981"
  },
  "workday:Deutsche Bank:R0415916": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -790,6 +836,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916"
  },
  "workday:Deutsche Bank:R0448345": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -812,6 +859,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Apprentice-Hiring-for-2026--2027_R0448345"
  },
  "workday:Deutsche Bank:R0456062": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -834,6 +882,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jaipur/Job-Posting-Title-Apprentice-Hiring-for-2027--2028_R0456062"
  },
  "workday:Deutsche Bank:R0456794-1": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -856,6 +905,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0456794-1"
  },
  "workday:Deutsche Bank:R0457665": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -901,6 +951,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Apprentice-Hiring-for-2026--2027_R0458001"
  },
  "workday:Deutsche Bank:R0458097": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -924,6 +975,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Apprentice-Hiring-for-2026--2027_R0458097"
  },
  "workday:Deutsche Bank:R0458576": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -948,6 +1000,7 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0458576"
  },
  "workday:Deutsche Bank:R0459195-1": {
+  "batch": [],
   "closed": null,
   "company": "Deutsche Bank",
   "first_seen": "2026-12-06",
@@ -970,13 +1023,33 @@
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0459195-1"
  },
  "workday:GE HealthCare:R4043882-1": {
+  "batch": [],
   "closed": null,
   "company": "GE HealthCare",
   "first_seen": "2026-12-06",
   "locations": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
-  "match": 50,
-  "matched": [],
+  "match": 100,
+  "matched": [
+   "Python",
+   "C++",
+   "Machine Learning",
+   "Deep Learning",
+   "Computer Vision",
+   "Generative AI",
+   "PyTorch",
+   "TensorFlow"
+  ],
   "posted": "2026-12-06",
+  "skills": [
+   "Python",
+   "C++",
+   "Machine Learning",
+   "Deep Learning",
+   "Computer Vision",
+   "Generative AI",
+   "PyTorch",
+   "TensorFlow"
+  ],
   "stipend": "Not mentioned",
   "summary": "As a Research intern – AI, you will collaboratively execute technology programs in development and research of AI algorithms for improving medical workflows.",
   "tag": "Industrial",
@@ -984,6 +1057,7 @@
   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1"
  },
  "workday:GE HealthCare:R4049904-2": {
+  "batch": [],
   "closed": null,
   "company": "GE HealthCare",
   "first_seen": "2026-12-06",
@@ -991,6 +1065,7 @@
   "match": 40,
   "matched": [],
   "posted": "2026-12-06",
+  "skills": [],
   "stipend": "Not mentioned",
   "summary": "The intern works on projects in the next gen visualization platform Software/Hardware development teams. GE HealthCare is a leading global medical technology and digital solutions innovator. Our purpose is to create a world where healthcare has no limits.",
   "tag": "Industrial",
@@ -998,6 +1073,7 @@
   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern_R4049904-2"
  },
  "workday:GE Vernova:R5027950-2": {
+  "batch": [],
   "closed": null,
   "company": "GE Vernova",
   "first_seen": "2026-12-06",
@@ -1013,13 +1089,22 @@
   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2"
  },
  "workday:GE Vernova:R5058608-1": {
+  "batch": [],
   "closed": null,
   "company": "GE Vernova",
   "first_seen": "2026-12-06",
   "locations": "Hyderabad",
-  "match": 40,
-  "matched": [],
+  "match": 20,
+  "matched": [
+   "Docker",
+   "Linux"
+  ],
   "posted": "2026-12-06",
+  "skills": [
+   "Docker",
+   "Linux",
+   "Communication"
+  ],
   "stipend": "Not mentioned",
   "summary": "Internship Description: Characterization of Advanced Automation Applications on Universal Controller Platform GridBeats™ is a portfolio of software-defined automation solutions for grid digitalization.",
   "tag": "Industrial",
@@ -1027,6 +1112,9 @@
   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Intern_R5058608-1"
  },
  "workday:Guidewire:15361": {
+  "batch": [
+   2026
+  ],
   "closed": null,
   "company": "Guidewire",
   "first_seen": "2026-12-06",
@@ -1061,6 +1149,7 @@
   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
  },
  "workday:HP:UNI4884-1": {
+  "batch": [],
   "closed": null,
   "company": "HP",
   "first_seen": "2026-12-06",
@@ -1090,6 +1179,7 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423"
  },
  "workday:Hewlett Packard Enterprise:1211843-2": {
+  "batch": [],
   "closed": null,
   "company": "Hewlett Packard Enterprise",
   "first_seen": "2026-12-06",
@@ -1115,6 +1205,7 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2"
  },
  "workday:Marvell:2604253": {
+  "batch": [],
   "closed": null,
   "company": "Marvell",
   "first_seen": "2026-12-06",
@@ -1138,6 +1229,7 @@
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
  },
  "workday:Marvell:2604254": {
+  "batch": [],
   "closed": null,
   "company": "Marvell",
   "first_seen": "2026-12-06",
@@ -1205,6 +1297,7 @@
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256"
  },
  "workday:Marvell:2604257": {
+  "batch": [],
   "closed": null,
   "company": "Marvell",
   "first_seen": "2026-12-06",
@@ -1229,6 +1322,7 @@
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
  },
  "workday:Motorola Solutions:R69750": {
+  "batch": [],
   "closed": null,
   "company": "Motorola Solutions",
   "first_seen": "2026-12-06",
@@ -1236,6 +1330,7 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-06",
+  "skills": [],
   "stipend": "Not mentioned",
   "summary": "To support statutory audit and monthly closing activities To support various compliance activity process To support preparations of financial statement and financial reports To support financial statement analysis To support various forecast process",
   "tag": "Big Tech",
@@ -1243,20 +1338,15 @@
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750"
  },
  "workday:Northern Trust:R165057": {
+  "batch": [
+   2026
+  ],
   "closed": null,
   "company": "Northern Trust",
   "first_seen": "2026-12-06",
   "locations": "Pune, India",
-  "match": 100,
-  "matched": [
-   "Python",
-   "Java",
-   "SQL",
-   "React",
-   "Spring",
-   "HTML",
-   "CSS"
-  ],
+  "match": 0,
+  "matched": [],
   "posted": "2026-12-06",
   "skills": [
    "Python",
@@ -1275,6 +1365,7 @@
   "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057"
  },
  "workday:Nvidia:JR2024423": {
+  "batch": [],
   "closed": null,
   "company": "Nvidia",
   "first_seen": "2026-12-06",
@@ -1298,6 +1389,7 @@
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
  },
  "workday:State Street:R-801914": {
+  "batch": [],
   "closed": null,
   "company": "State Street",
   "first_seen": "2026-12-06",
@@ -1315,6 +1407,7 @@
   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801914"
  },
  "workday:State Street:R-801916": {
+  "batch": [],
   "closed": null,
   "company": "State Street",
   "first_seen": "2026-12-06",
@@ -1332,6 +1425,7 @@
   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801916"
  },
  "workday:Stryker:R578231": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1347,6 +1441,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578231"
  },
  "workday:Stryker:R578232": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1362,6 +1457,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578232"
  },
  "workday:Stryker:R578233": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1377,6 +1473,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578233"
  },
  "workday:Stryker:R578234": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1392,6 +1489,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578234"
  },
  "workday:Stryker:R578235": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1407,6 +1505,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578235"
  },
  "workday:Stryker:R578236": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1422,6 +1521,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578236"
  },
  "workday:Stryker:R578237": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1437,6 +1537,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578237"
  },
  "workday:Stryker:R578238": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1467,6 +1568,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578239"
  },
  "workday:Stryker:R578240": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1482,6 +1584,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578240"
  },
  "workday:Stryker:R578241": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1497,6 +1600,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578241"
  },
  "workday:Stryker:R578242": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1512,6 +1616,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578242"
  },
  "workday:Stryker:R578243": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1527,6 +1632,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578243"
  },
  "workday:Stryker:R578244": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1542,6 +1648,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578244"
  },
  "workday:Stryker:R578245": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1549,6 +1656,7 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-06",
+  "skills": [],
   "stipend": "Not mentioned",
   "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
@@ -1571,6 +1679,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578246"
  },
  "workday:Stryker:R578247": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1586,6 +1695,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578247"
  },
  "workday:Stryker:R578248": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1601,6 +1711,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578248"
  },
  "workday:Stryker:R578249": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1616,6 +1727,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578249"
  },
  "workday:Stryker:R578250": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1631,6 +1743,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578250"
  },
  "workday:Stryker:R578251": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1646,6 +1759,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578251"
  },
  "workday:Stryker:R578252": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1661,6 +1775,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578252"
  },
  "workday:Stryker:R578253": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1676,6 +1791,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578253"
  },
  "workday:Stryker:R578254": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1691,6 +1807,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578254"
  },
  "workday:Stryker:R578255": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1721,6 +1838,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578256"
  },
  "workday:Stryker:R578257": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1736,6 +1854,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578257"
  },
  "workday:Stryker:R578258": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1751,6 +1870,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578258"
  },
  "workday:Stryker:R578259": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1781,6 +1901,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578260"
  },
  "workday:Stryker:R578261": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1796,6 +1917,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578261"
  },
  "workday:Stryker:R578262": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1811,6 +1933,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578262"
  },
  "workday:Stryker:R578263": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1826,6 +1949,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578263"
  },
  "workday:Stryker:R578264": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1886,6 +2010,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578267"
  },
  "workday:Stryker:R578268": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1916,6 +2041,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578269"
  },
  "workday:Stryker:R578270": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1946,6 +2072,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578271"
  },
  "workday:Stryker:R578272": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1953,11 +2080,15 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-06",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272"
  },
  "workday:Stryker:R578273": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1987,6 +2118,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578274"
  },
  "workday:Stryker:R578275": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2002,6 +2134,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578275"
  },
  "workday:Stryker:R578276": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2009,6 +2142,7 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-06",
+  "skills": [],
   "stipend": "Not mentioned",
   "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
@@ -2075,6 +2209,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578280"
  },
  "workday:Stryker:R578281": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2090,6 +2225,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578281"
  },
  "workday:Stryker:R578282": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2105,6 +2241,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578282"
  },
  "workday:Stryker:R578283": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2120,6 +2257,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578283"
  },
  "workday:Stryker:R578284": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2135,6 +2273,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578284"
  },
  "workday:Stryker:R578285": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2150,6 +2289,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578285"
  },
  "workday:Stryker:R578286": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2165,6 +2305,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578286"
  },
  "workday:Stryker:R578287": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2210,6 +2351,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578289"
  },
  "workday:Stryker:R578290": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2217,6 +2359,7 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-06",
+  "skills": [],
   "stipend": "Not mentioned",
   "summary": "Work Flexibility: Not available",
   "tag": "Industrial",
@@ -2224,6 +2367,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578290"
  },
  "workday:Stryker:R578291": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2231,6 +2375,7 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-06",
+  "skills": [],
   "stipend": "Not mentioned",
   "summary": "Work Flexibility: Not available",
   "tag": "Industrial",

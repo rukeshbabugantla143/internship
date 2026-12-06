@@ -119,7 +119,8 @@ function render() {
         <div class="meta"><strong>${esc(r.company)}</strong>${r.tag ? `<span class="tag">${esc(r.tag)}</span>` : ""}
           · 📍 ${esc(r.locations || "India")} · Posted ${esc(r.posted)}${r.closed ? ` · Closed ${esc(r.closed)}` : ""}</div>
         ${r.summary ? `<p class="desc">${esc(r.summary)}</p>` : ""}
-        <div class="meta">💰 Stipend: <strong>${esc(r.stipend || "Not mentioned")}</strong></div>
+        <div class="meta">🎓 Batch: <strong>${r.batch && r.batch.length ? esc(r.batch.join(", ")) : "Not mentioned"}</strong>
+          · 💰 Stipend: <strong>${esc(r.stipend || "Not mentioned")}</strong></div>
         ${r.skills && r.skills.length ? `<div class="skills">${r.skills.map(s => `<span class="skill${(r.matched || []).includes(s) ? " hit" : ""}" ${(r.matched || []).includes(s) ? 'title="You have this skill"' : ""}>${esc(s)}</span>`).join("")}</div>` : ""}
       </div>
       <a class="apply" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${r.closed ? "View" : "Apply"}</a>

@@ -299,7 +299,25 @@ def summarize(text: str) -> dict:
             break
         short = f"{short} {s}".strip()
     short = short or (sentences[0][:257] + "…" if sentences else "")
-    return {"summary": short, "skills": skills[:8], "stipend": stipend}
+    return {"summary": short, "skills": skills[:8], "stipend": stipend, "batch": batch_years(text)}
+
+
+BATCH_RE = re.compile(
+    r"(?:batch|graduat\w*|pass(?:ing|ed)?[\s-]*out|passing|class\s+of|expected\s+to\s+graduate|degree\s+completion"
+    r"|completing)[^.\n]{0,40}?\b(20[2-3]\d)\b"
+    r"|\b(20[2-3]\d)\b[\s-]*(?:batch|graduat\w*|pass[\s-]*outs?|passing)", re.I)
+
+
+def batch_years(text: str) -> list[int]:
+    """Graduation years a posting asks for ("2027 batch", "graduating in 2026"), [] when not stated.
+    Ranges like "2026 or 2027 graduates" yield both years."""
+    years = set()
+    for m in BATCH_RE.finditer(text):
+        years.add(int(m.group(1) or m.group(2)))
+        # pick up the other half of "2026/2027 batch", "2026 or 2027 graduates", "2026-2027"
+        window = text[max(0, m.start() - 25): m.end() + 25]
+        years.update(int(y) for y in re.findall(r"\b(20[2-3]\d)\b", window))
+    return sorted(years)
 
 
 def match(row: dict, profile: dict) -> tuple[int, list[str]]:
@@ -310,10 +328,12 @@ def match(row: dict, profile: dict) -> tuple[int, list[str]]:
     if any(words(w).search(title) for w in profile.get("avoid_roles", [])):
         return 0, []
     # other grad years named in the title (e.g. "2028 batch") are not for this profile
-    years = {int(y) for y in re.findall(r"\b(20\d\d)\b", title)}
-    if years and profile.get("graduation_year") and profile["graduation_year"] not in years \
-            and profile["graduation_year"] + 1 not in years:  # "2027 grads" and "Summer 2028" both fit
-        return 0, []
+    year = profile.get("graduation_year")
+    if year:
+        # passing-year rule: a year in the title, or a batch stated in the description, must include ours
+        title_years = {int(y) for y in re.findall(r"\b(20\d\d)\b", title)}
+        if (title_years and year not in title_years) or (row.get("batch") and year not in row["batch"]):
+            return 0, []
     role_hit = any(words(w).search(title) for w in profile.get("target_roles", []))
     mine = {s.lower() for s in profile.get("skills", [])}
     common = [s for s in row.get("skills", []) if s.lower() in mine and s != "Communication"]
@@ -326,7 +346,7 @@ def match(row: dict, profile: dict) -> tuple[int, list[str]]:
 def enrich(listings: dict, companies: list, limit: int = 40) -> None:
     """Fill summary/skills/stipend for open listings that lack them (newest first, capped per run)."""
     by_name = {c["name"]: c for c in companies}
-    todo = sorted(((k, r) for k, r in listings.items() if not r["closed"] and "skills" not in r
+    todo = sorted(((k, r) for k, r in listings.items() if not r["closed"] and "batch" not in r
                    and r["company"] in by_name), key=lambda kr: kr[1]["first_seen"], reverse=True)[:limit]
 
     def one(kr):
@@ -415,6 +435,7 @@ def notify(new: list[dict]) -> None:
                    + "\n" if "match" in r else "")
                 + (f"📝 {r['summary']}\n" if r.get("summary") else "")
                 + (f"🛠 Skills: {', '.join(r['skills'])}\n" if r.get("skills") else "")
+                + f"🎓 Batch: {', '.join(map(str, r['batch'])) if r.get('batch') else 'Not mentioned'}\n"
                 + f"💰 Stipend: {r.get('stipend') or 'Not mentioned'}\n📍 {r['locations'] or 'India'}\n"
                 + f"🔗 Apply: {r['url']}")
         body = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
@@ -504,6 +525,13 @@ def self_test():
     assert match({"title": "Software Intern - 2029 batch", "skills": []}, prof)[0] == 0
     assert match({"title": "AI Intern 2027", "skills": []}, prof)[0] == 50
     assert match({"title": "Intern", "skills": []}, prof)[0] == 40
+    assert batch_years("Open to students graduating in 2027.") == [2027]
+    assert batch_years("Eligibility: 2026 or 2027 batch, B.Tech") == [2026, 2027]
+    assert batch_years("2028 pass outs only") == [2028]
+    assert batch_years("Founded in 2014, we build payments.") == []
+    assert match({"title": "Software Intern", "skills": [], "batch": [2028]}, prof)[0] == 0
+    assert match({"title": "Software Intern", "skills": [], "batch": [2026, 2027]}, prof)[0] == 50
+    assert match({"title": "Software Intern - Summer 2028", "skills": []}, prof)[0] == 0
     print("self-test ok")
 
 

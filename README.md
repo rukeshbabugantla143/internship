@@ -2,14 +2,13 @@
 
 Auto-updated from company career pages.
 
-**11 open** · Updated 2026-12-06 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**10 open** · Updated 2026-12-06 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
 | GE HealthCare<br><sub>Industrial</sub> | Research Intern - AI | IND19-01-Bengaluru-EPIP 122 (Phase II) | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1) | 2026-12-06 |
 | HP<br><sub>Big Tech</sub> | College Intern - Technical | Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India; Gurugram, Haryana, India | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1) | 2026-12-06 |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 2026-12-06 |
-| Northern Trust<br><sub>Bank</sub> | Technology Apprentice | Pune, India | [Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057) | 2026-12-06 |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Infrastructure Admin Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687239705382) | 2026-12-03 |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 2026-11-26 |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 2026-11-26 |
