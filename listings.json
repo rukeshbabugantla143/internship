@@ -1,0 +1,632 @@
+{
+ "greenhouse:Groww:5049076101": {
+  "closed": null,
+  "company": "Groww",
+  "first_seen": "2026-12-06",
+  "locations": "Bengaluru, India",
+  "posted": "2026-11-26",
+  "tag": "Fintech",
+  "title": "Content - Intern",
+  "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101"
+ },
+ "greenhouse:Rubrik:8345283": {
+  "closed": null,
+  "company": "Rubrik",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore",
+  "posted": "2026-11-04",
+  "tag": "Big Tech",
+  "title": "Product Management Intern",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283"
+ },
+ "greenhouse:Rubrik:8413157": {
+  "closed": null,
+  "company": "Rubrik",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore",
+  "posted": "2026-11-26",
+  "tag": "Big Tech",
+  "title": "Software Engineer (UI) - Winter Intern",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
+ },
+ "greenhouse:Tower Research Capital:8239067": {
+  "closed": null,
+  "company": "Tower Research Capital",
+  "first_seen": "2026-12-06",
+  "locations": "Gurgaon",
+  "posted": "2026-09-29",
+  "tag": "Quant",
+  "title": "HR Intern",
+  "url": "https://www.tower-research.com/open-positions/?gh_jid=8239067"
+ },
+ "lever:Hevo Data:993a3ed3-3014-432f-b0f4-28d300d58d9a": {
+  "closed": null,
+  "company": "Hevo Data",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore, India",
+  "posted": "2026-09-21",
+  "tag": "SaaS",
+  "title": "Associate Software Development Engineer (SDE) Intern",
+  "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
+ },
+ "lever:Paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Noida, Uttar Pradesh",
+  "posted": "2026-11-25",
+  "tag": "Fintech",
+  "title": "Talent Acquisition Intern- Product  hiring",
+  "url": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1"
+ },
+ "lever:Paytm:36f0fe45-a771-4f97-aac1-0a9ca1d73f18": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Noida, Uttar Pradesh",
+  "posted": "2026-09-09",
+  "tag": "Fintech",
+  "title": "Talent Acquisition Intern - Noida",
+  "url": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18"
+ },
+ "lever:Paytm:426a6834-1397-4e65-94af-69874c790805": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, Haryana; Noida, Uttar Pradesh",
+  "posted": "2026-10-07",
+  "tag": "Fintech",
+  "title": "Intern - Talent Acquisition",
+  "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805"
+ },
+ "lever:Paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Noida, Uttar Pradesh",
+  "posted": "2026-10-19",
+  "tag": "Fintech",
+  "title": "Talent Acquisition Intern",
+  "url": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c"
+ },
+ "lever:Paytm:7da888f0-9a71-4941-a0c9-db906eb89447": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, Haryana",
+  "posted": "2026-12-01",
+  "tag": "Fintech",
+  "title": "Talent Acquisition Intern",
+  "url": "https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447"
+ },
+ "lever:Paytm:88e8b698-8f03-4e09-9581-168f831fb3af": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore, Karnataka",
+  "posted": "2026-09-08",
+  "tag": "Fintech",
+  "title": "Talent Acquisition Intern - Bangalore",
+  "url": "https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af"
+ },
+ "lever:Paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Noida, Uttar Pradesh",
+  "posted": "2026-10-20",
+  "tag": "Fintech",
+  "title": "Talent Acquisition Intern - IT Recruitment",
+  "url": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7"
+ },
+ "lever:Paytm:c6b86cd8-7f07-4469-992b-8968ed92739e": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, Haryana",
+  "posted": "2026-11-26",
+  "tag": "Fintech",
+  "title": "Talent  Acquisition Internship",
+  "url": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e"
+ },
+ "lever:Paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80": {
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-06",
+  "locations": "Noida, Uttar Pradesh",
+  "posted": "2026-11-24",
+  "tag": "Fintech",
+  "title": "Learning Experience Design Intern",
+  "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
+ },
+ "lever:Zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2": {
+  "closed": null,
+  "company": "Zeta",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore - DD",
+  "posted": "2026-11-26",
+  "tag": "Fintech",
+  "title": "Intern - People Partner",
+  "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2"
+ },
+ "smartrecruiters:Swiggy:6000000001576673": {
+  "closed": null,
+  "company": "Swiggy",
+  "first_seen": "2026-12-06",
+  "locations": "Mumbai, in",
+  "posted": "2026-11-13",
+  "tag": "Startup",
+  "title": "Social Media Intern",
+  "url": "https://jobs.smartrecruiters.com/swiggy/6000000001576673"
+ },
+ "workday:Deutsche Bank:R0357981": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "(do not use) Mumbai Nirlon Know. Pk B4-B5; Pune - Business Bay; Jaipur; Bangalore, Raheja Towers, 26-27 M. G. Road",
+  "posted": "2026-12-06",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B4-B5/Apprentice---Non-Technology_R0357981"
+ },
+ "workday:Deutsche Bank:R0415916": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "(do not use) Mumbai Nirlon Knowledge Pk B1; Pune - Business Bay",
+  "posted": "2026-12-06",
+  "tag": "Bank",
+  "title": "CFO Intern",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916"
+ },
+ "workday:Deutsche Bank:R0448345": {
+  "closed": null,
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-06",
+  "locations": "Pune - Business Bay",
+  "posted": "2026-12-06",
+  "tag": "Bank",
+  "title": "Apprentice Hiring for 2026- 2027",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Apprentice-Hiring-for-2026--2027_R0448345"
+ },
+ "workday:GE HealthCare:R4049904-2": {
+  "closed": null,
+  "company": "GE HealthCare",
+  "first_seen": "2026-12-06",
+  "locations": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Intern",
+  "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern_R4049904-2"
+ },
+ "workday:GE Vernova:R5058608-1": {
+  "closed": null,
+  "company": "GE Vernova",
+  "first_seen": "2026-12-06",
+  "locations": "Hyderabad",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Intern",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Intern_R5058608-1"
+ },
+ "workday:Guidewire:15361": {
+  "closed": null,
+  "company": "Guidewire",
+  "first_seen": "2026-12-06",
+  "locations": "India - Bangalore",
+  "posted": "2026-12-06",
+  "tag": "SaaS",
+  "title": "Talent Branding Intern",
+  "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
+ },
+ "workday:Motorola Solutions:R69750": {
+  "closed": null,
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore, India",
+  "posted": "2026-12-06",
+  "tag": "Big Tech",
+  "title": "Finance Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750"
+ },
+ "workday:Northern Trust:R165057": {
+  "closed": null,
+  "company": "Northern Trust",
+  "first_seen": "2026-12-06",
+  "locations": "Pune, India",
+  "posted": "2026-12-06",
+  "tag": "Bank",
+  "title": "Technology Apprentice",
+  "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057"
+ },
+ "workday:State Street:R-801914": {
+  "closed": null,
+  "company": "State Street",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore, India",
+  "posted": "2026-12-06",
+  "tag": "Bank",
+  "title": "Intern",
+  "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801914"
+ },
+ "workday:State Street:R-801916": {
+  "closed": null,
+  "company": "State Street",
+  "first_seen": "2026-12-06",
+  "locations": "Bangalore, India",
+  "posted": "2026-12-06",
+  "tag": "Bank",
+  "title": "Intern",
+  "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801916"
+ },
+ "workday:Stryker:R578233": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578233"
+ },
+ "workday:Stryker:R578234": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578234"
+ },
+ "workday:Stryker:R578238": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Sales Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578238"
+ },
+ "workday:Stryker:R578239": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Sales Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578239"
+ },
+ "workday:Stryker:R578240": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Sales Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578240"
+ },
+ "workday:Stryker:R578244": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578244"
+ },
+ "workday:Stryker:R578245": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578245"
+ },
+ "workday:Stryker:R578246": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578246"
+ },
+ "workday:Stryker:R578247": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578247"
+ },
+ "workday:Stryker:R578248": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578248"
+ },
+ "workday:Stryker:R578249": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578249"
+ },
+ "workday:Stryker:R578256": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578256"
+ },
+ "workday:Stryker:R578257": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578257"
+ },
+ "workday:Stryker:R578258": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578258"
+ },
+ "workday:Stryker:R578259": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578259"
+ },
+ "workday:Stryker:R578261": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578261"
+ },
+ "workday:Stryker:R578264": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578264"
+ },
+ "workday:Stryker:R578267": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578267"
+ },
+ "workday:Stryker:R578268": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578268"
+ },
+ "workday:Stryker:R578269": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578269"
+ },
+ "workday:Stryker:R578270": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578270"
+ },
+ "workday:Stryker:R578271": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578271"
+ },
+ "workday:Stryker:R578272": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272"
+ },
+ "workday:Stryker:R578273": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578273"
+ },
+ "workday:Stryker:R578274": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578274"
+ },
+ "workday:Stryker:R578275": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578275"
+ },
+ "workday:Stryker:R578276": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578276"
+ },
+ "workday:Stryker:R578277": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578277"
+ },
+ "workday:Stryker:R578278": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578278"
+ },
+ "workday:Stryker:R578279": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578279"
+ },
+ "workday:Stryker:R578280": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578280"
+ },
+ "workday:Stryker:R578281": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "MAKO Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578281"
+ },
+ "workday:Stryker:R578282": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578282"
+ },
+ "workday:Stryker:R578283": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578283"
+ },
+ "workday:Stryker:R578286": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578286"
+ },
+ "workday:Stryker:R578287": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578287"
+ },
+ "workday:Stryker:R578290": {
+  "closed": null,
+  "company": "Stryker",
+  "first_seen": "2026-12-06",
+  "locations": "Gurugram, India",
+  "posted": "2026-12-06",
+  "tag": "Industrial",
+  "title": "Clinical Intern",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578290"
+ }
+}

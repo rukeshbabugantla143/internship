@@ -1,0 +1,818 @@
+{
+ "AQR Capital": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Abbott": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Agoda": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Airbnb": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Airbus": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "AlphaGrep": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Ameriprise Financial": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Amplitude": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Analog Devices": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Anthropic": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Anyscale": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Applied Materials": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Atlan": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Baxter": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "BlackRock": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Bosch": {
+  "ats": "smartrecruiters",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Broadcom": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "BrowserStack": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "CRED": {
+  "ats": "lever",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Cadence": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Capital One": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Caterpillar": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Ciena": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Cigna": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Cisco": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Cockroach Labs": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Cohesity": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Coinbase": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Commvault": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Contentstack": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Coursera": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Databricks": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Datadog": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Deutsche Bank": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 3
+ },
+ "Druva": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Duolingo": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Elastic": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Equifax": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "F5": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Fidelity Investments": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Figma": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Fivetran": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Freshworks": {
+  "ats": "smartrecruiters",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "GE HealthCare": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "GE Vernova": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "GitLab": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Glance": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Grafana Labs": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Graviton Research Capital": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Groww": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "Guidewire": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "HP": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Hevo Data": {
+  "ats": "lever",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "Hewlett Packard Enterprise": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "HighRadius": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "IMC Trading": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "InMobi": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Intel": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Invesco": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Ixigo": {
+  "ats": "smartrecruiters",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "JFrog": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Johnson Controls": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Jump Trading": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Kong": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "LSEG": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "LaunchDarkly": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Marvell": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Mastercard": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Meesho": {
+  "ats": "lever",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Micron": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Mindtickle": {
+  "ats": "lever",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Mixpanel": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "MongoDB": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Motorola Solutions": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "Navan": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "New Relic": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Northern Trust": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "Notion": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Nvidia": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Observe.AI": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Okta": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "OpenAI": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "PTC": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Palo Alto Networks": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Paytm": {
+  "ats": "lever",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 9
+ },
+ "Philips": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "PhonePe": {
+  "ats": "smartrecruiters",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Plane": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Postman": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Pure Storage": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Razorpay": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Roblox": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Rockwell Automation": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Rubrik": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 2
+ },
+ "S&P Global": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Sabre": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Salesforce": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Samsara": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Sarvam AI": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Scale AI": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "ServiceNow": {
+  "ats": "smartrecruiters",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Shell": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "SigNoz": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Sigmoid": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Snowflake": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Sprinklr": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Squarepoint Capital": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "State Street": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 2
+ },
+ "Stripe": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Stryker": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 37
+ },
+ "Sumo Logic": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Swiggy": {
+  "ats": "smartrecruiters",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "Target": {
+  "ats": "workday",
+  "error": "blocked (429)",
+  "last_ok": null,
+  "open": 0
+ },
+ "Tekion": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Temporal": {
+  "ats": "ashby",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Thomson Reuters": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Toast": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Tower Research Capital": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "TransUnion": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Trimble": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Turing": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Twilio": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "US Bank": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Unisys": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Vercel": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Visa": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Waymo": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Wells Fargo": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Wolters Kluwer": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Workday": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "WorldQuant": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Zebra Technologies": {
+  "ats": "workday",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Zeta": {
+  "ats": "lever",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 1
+ },
+ "Zeta Global": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Zscaler": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ },
+ "Zuora": {
+  "ats": "greenhouse",
+  "error": null,
+  "last_ok": "2026-12-06",
+  "open": 0
+ }
+}

@@ -1,0 +1,1206 @@
+[
+ {
+  "name": "Salesforce",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "salesforce.wd12.myworkdayjobs.com",
+   "tenant": "salesforce",
+   "site": "External_Career_Site"
+  }
+ },
+ {
+  "name": "ServiceNow",
+  "tag": "SaaS",
+  "ats": "smartrecruiters",
+  "config": {
+   "company_id": "ServiceNow"
+  }
+ },
+ {
+  "name": "Nvidia",
+  "tag": "Semiconductor",
+  "ats": "workday",
+  "config": {
+   "host": "nvidia.wd5.myworkdayjobs.com",
+   "tenant": "nvidia",
+   "site": "NVIDIAExternalCareerSite"
+  }
+ },
+ {
+  "name": "Intel",
+  "tag": "Semiconductor",
+  "ats": "workday",
+  "config": {
+   "host": "intel.wd1.myworkdayjobs.com",
+   "tenant": "intel",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Cisco",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "cisco.wd5.myworkdayjobs.com",
+   "tenant": "cisco",
+   "site": "Cisco_Careers"
+  }
+ },
+ {
+  "name": "Rubrik",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "rubrik"
+  }
+ },
+ {
+  "name": "Cohesity",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "cohesity.wd5.myworkdayjobs.com",
+   "tenant": "cohesity",
+   "site": "Cohesity_Careers"
+  }
+ },
+ {
+  "name": "Databricks",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "databricks"
+  }
+ },
+ {
+  "name": "Snowflake",
+  "tag": "Big Tech",
+  "ats": "ashby",
+  "config": {
+   "site": "snowflake"
+  }
+ },
+ {
+  "name": "Stripe",
+  "tag": "Fintech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "stripe"
+  }
+ },
+ {
+  "name": "Twilio",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "twilio"
+  }
+ },
+ {
+  "name": "Visa",
+  "tag": "Fintech",
+  "ats": "workday",
+  "config": {
+   "host": "visa.wd5.myworkdayjobs.com",
+   "tenant": "visa",
+   "site": "Visa"
+  }
+ },
+ {
+  "name": "Mastercard",
+  "tag": "Fintech",
+  "ats": "workday",
+  "config": {
+   "host": "mastercard.wd1.myworkdayjobs.com",
+   "tenant": "mastercard",
+   "site": "CorporateCareers"
+  }
+ },
+ {
+  "name": "Tower Research Capital",
+  "tag": "Quant",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "towerresearchcapital"
+  }
+ },
+ {
+  "name": "Graviton Research Capital",
+  "tag": "Quant",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "gravitonresearchcapital"
+  }
+ },
+ {
+  "name": "AlphaGrep",
+  "tag": "Quant",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "alphagrepsecurities"
+  }
+ },
+ {
+  "name": "Swiggy",
+  "tag": "Startup",
+  "ats": "smartrecruiters",
+  "config": {
+   "company_id": "swiggy"
+  }
+ },
+ {
+  "name": "Razorpay",
+  "tag": "Fintech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "razorpaysoftwareprivatelimited"
+  }
+ },
+ {
+  "name": "CRED",
+  "tag": "Fintech",
+  "ats": "lever",
+  "config": {
+   "site": "cred"
+  }
+ },
+ {
+  "name": "PhonePe",
+  "tag": "Fintech",
+  "ats": "smartrecruiters",
+  "config": {
+   "company_id": "PHONEPELIMITED"
+  }
+ },
+ {
+  "name": "Meesho",
+  "tag": "Startup",
+  "ats": "lever",
+  "config": {
+   "site": "meesho"
+  }
+ },
+ {
+  "name": "Groww",
+  "tag": "Fintech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "groww"
+  }
+ },
+ {
+  "name": "Postman",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "postman.wd108.myworkdayjobs.com",
+   "tenant": "postman",
+   "site": "careers"
+  }
+ },
+ {
+  "name": "BrowserStack",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "browserstack.wd3.myworkdayjobs.com",
+   "tenant": "browserstack",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Freshworks",
+  "tag": "SaaS",
+  "ats": "smartrecruiters",
+  "config": {
+   "company_id": "freshworks"
+  }
+ },
+ {
+  "name": "Sprinklr",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "sprinklr.wd1.myworkdayjobs.com",
+   "tenant": "sprinklr",
+   "site": "careers"
+  }
+ },
+ {
+  "name": "InMobi",
+  "tag": "Startup",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "inmobi"
+  }
+ },
+ {
+  "name": "Okta",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "okta"
+  }
+ },
+ {
+  "name": "MongoDB",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "mongodb"
+  }
+ },
+ {
+  "name": "Zscaler",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "zscaler"
+  }
+ },
+ {
+  "name": "Pure Storage",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "purestorage"
+  }
+ },
+ {
+  "name": "Sarvam AI",
+  "tag": "AI",
+  "ats": "ashby",
+  "config": {
+   "site": "sarvam"
+  }
+ },
+ {
+  "name": "GitLab",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "gitlab"
+  }
+ },
+ {
+  "name": "Zeta",
+  "tag": "Fintech",
+  "ats": "lever",
+  "config": {
+   "site": "zeta"
+  }
+ },
+ {
+  "name": "Fivetran",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "fivetran"
+  }
+ },
+ {
+  "name": "IMC Trading",
+  "tag": "Quant",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "imc"
+  }
+ },
+ {
+  "name": "Mindtickle",
+  "tag": "SaaS",
+  "ats": "lever",
+  "config": {
+   "site": "mindtickle"
+  }
+ },
+ {
+  "name": "Elastic",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "elastic"
+  }
+ },
+ {
+  "name": "Navan",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "tripactions"
+  }
+ },
+ {
+  "name": "Agoda",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "agoda"
+  }
+ },
+ {
+  "name": "Kong",
+  "tag": "SaaS",
+  "ats": "ashby",
+  "config": {
+   "site": "kong"
+  }
+ },
+ {
+  "name": "AQR Capital",
+  "tag": "Quant",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "aqr"
+  }
+ },
+ {
+  "name": "Druva",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "druva"
+  }
+ },
+ {
+  "name": "Coinbase",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "coinbase"
+  }
+ },
+ {
+  "name": "Datadog",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "datadog"
+  }
+ },
+ {
+  "name": "Airbnb",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "airbnb"
+  }
+ },
+ {
+  "name": "Roblox",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "roblox"
+  }
+ },
+ {
+  "name": "WorldQuant",
+  "tag": "Quant",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "worldquant"
+  }
+ },
+ {
+  "name": "Sumo Logic",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "sumologic"
+  }
+ },
+ {
+  "name": "LaunchDarkly",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "launchdarkly"
+  }
+ },
+ {
+  "name": "JFrog",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "jfrog"
+  }
+ },
+ {
+  "name": "Anyscale",
+  "tag": "SaaS",
+  "ats": "ashby",
+  "config": {
+   "site": "anyscale"
+  }
+ },
+ {
+  "name": "Coursera",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "coursera"
+  }
+ },
+ {
+  "name": "Mixpanel",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "mixpanel"
+  }
+ },
+ {
+  "name": "Figma",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "figma"
+  }
+ },
+ {
+  "name": "Observe.AI",
+  "tag": "AI",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "observeai"
+  }
+ },
+ {
+  "name": "Anthropic",
+  "tag": "AI",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "anthropic"
+  }
+ },
+ {
+  "name": "Jump Trading",
+  "tag": "Quant",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "jumptrading"
+  }
+ },
+ {
+  "name": "Waymo",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "waymo"
+  }
+ },
+ {
+  "name": "Grafana Labs",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "grafanalabs"
+  }
+ },
+ {
+  "name": "Notion",
+  "tag": "SaaS",
+  "ats": "ashby",
+  "config": {
+   "site": "notion"
+  }
+ },
+ {
+  "name": "New Relic",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "newrelic"
+  }
+ },
+ {
+  "name": "Cockroach Labs",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "cockroachlabs"
+  }
+ },
+ {
+  "name": "Temporal",
+  "tag": "SaaS",
+  "ats": "ashby",
+  "config": {
+   "site": "temporal"
+  }
+ },
+ {
+  "name": "OpenAI",
+  "tag": "AI",
+  "ats": "ashby",
+  "config": {
+   "site": "openai"
+  }
+ },
+ {
+  "name": "Amplitude",
+  "tag": "SaaS",
+  "ats": "ashby",
+  "config": {
+   "site": "amplitude"
+  }
+ },
+ {
+  "name": "Vercel",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "vercel"
+  }
+ },
+ {
+  "name": "Scale AI",
+  "tag": "AI",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "scaleai"
+  }
+ },
+ {
+  "name": "Duolingo",
+  "tag": "Big Tech",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "duolingo"
+  }
+ },
+ {
+  "name": "Ixigo",
+  "tag": "Startup",
+  "ats": "smartrecruiters",
+  "config": {
+   "company_id": "ixigo"
+  }
+ },
+ {
+  "name": "Paytm",
+  "tag": "Fintech",
+  "ats": "lever",
+  "config": {
+   "site": "paytm"
+  }
+ },
+ {
+  "name": "Marvell",
+  "tag": "Semiconductor",
+  "ats": "workday",
+  "config": {
+   "host": "marvell.wd1.myworkdayjobs.com",
+   "tenant": "marvell",
+   "site": "MarvellCareers"
+  }
+ },
+ {
+  "name": "Micron",
+  "tag": "Semiconductor",
+  "ats": "workday",
+  "config": {
+   "host": "micron.wd1.myworkdayjobs.com",
+   "tenant": "micron",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Cadence",
+  "tag": "Semiconductor",
+  "ats": "workday",
+  "config": {
+   "host": "cadence.wd1.myworkdayjobs.com",
+   "tenant": "cadence",
+   "site": "External_Careers"
+  }
+ },
+ {
+  "name": "Analog Devices",
+  "tag": "Semiconductor",
+  "ats": "workday",
+  "config": {
+   "host": "analogdevices.wd1.myworkdayjobs.com",
+   "tenant": "analogdevices",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Applied Materials",
+  "tag": "Semiconductor",
+  "ats": "workday",
+  "config": {
+   "host": "amat.wd1.myworkdayjobs.com",
+   "tenant": "amat",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Wells Fargo",
+  "tag": "Bank",
+  "ats": "workday",
+  "config": {
+   "host": "wf.wd1.myworkdayjobs.com",
+   "tenant": "wf",
+   "site": "WellsFargoJobs"
+  }
+ },
+ {
+  "name": "BlackRock",
+  "tag": "Bank",
+  "ats": "workday",
+  "config": {
+   "host": "blackrock.wd1.myworkdayjobs.com",
+   "tenant": "blackrock",
+   "site": "BlackRock_Professional"
+  }
+ },
+ {
+  "name": "Deutsche Bank",
+  "tag": "Bank",
+  "ats": "workday",
+  "config": {
+   "host": "db.wd3.myworkdayjobs.com",
+   "tenant": "db",
+   "site": "DBWebsite"
+  }
+ },
+ {
+  "name": "Capital One",
+  "tag": "Bank",
+  "ats": "workday",
+  "config": {
+   "host": "capitalone.wd12.myworkdayjobs.com",
+   "tenant": "capitalone",
+   "site": "Capital_One"
+  }
+ },
+ {
+  "name": "Hevo Data",
+  "tag": "SaaS",
+  "ats": "lever",
+  "config": {
+   "site": "hevodata"
+  }
+ },
+ {
+  "name": "HighRadius",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "highradius"
+  }
+ },
+ {
+  "name": "Turing",
+  "tag": "Startup",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "turing"
+  }
+ },
+ {
+  "name": "SigNoz",
+  "tag": "Startup",
+  "ats": "ashby",
+  "config": {
+   "site": "signoz"
+  }
+ },
+ {
+  "name": "Plane",
+  "tag": "Startup",
+  "ats": "ashby",
+  "config": {
+   "site": "plane"
+  }
+ },
+ {
+  "name": "Atlan",
+  "tag": "SaaS",
+  "ats": "ashby",
+  "config": {
+   "site": "atlan"
+  }
+ },
+ {
+  "name": "Zuora",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "zuora"
+  }
+ },
+ {
+  "name": "Contentstack",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "contentstack"
+  }
+ },
+ {
+  "name": "Tekion",
+  "tag": "Startup",
+  "ats": "ashby",
+  "config": {
+   "site": "tekion"
+  }
+ },
+ {
+  "name": "Glance",
+  "tag": "Startup",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "glance"
+  }
+ },
+ {
+  "name": "Commvault",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "commvault"
+  }
+ },
+ {
+  "name": "Sigmoid",
+  "tag": "AI",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "sigmoid"
+  }
+ },
+ {
+  "name": "Toast",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "toast"
+  }
+ },
+ {
+  "name": "Samsara",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "samsara"
+  }
+ },
+ {
+  "name": "Zeta Global",
+  "tag": "SaaS",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "zetaglobal"
+  }
+ },
+ {
+  "name": "Squarepoint Capital",
+  "tag": "Quant",
+  "ats": "greenhouse",
+  "config": {
+   "board_token": "squarepointcapital"
+  }
+ },
+ {
+  "name": "HP",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "hp.wd5.myworkdayjobs.com",
+   "tenant": "hp",
+   "site": "ExternalCareerSite"
+  }
+ },
+ {
+  "name": "Broadcom",
+  "tag": "Semiconductor",
+  "ats": "workday",
+  "config": {
+   "host": "broadcom.wd1.myworkdayjobs.com",
+   "tenant": "broadcom",
+   "site": "External_Career"
+  }
+ },
+ {
+  "name": "PTC",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "ptc.wd1.myworkdayjobs.com",
+   "tenant": "ptc",
+   "site": "PTC"
+  }
+ },
+ {
+  "name": "Palo Alto Networks",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "paloaltonetworks.wd5.myworkdayjobs.com",
+   "tenant": "paloaltonetworks",
+   "site": "panwexternalcareers"
+  }
+ },
+ {
+  "name": "Workday",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "workday.wd5.myworkdayjobs.com",
+   "tenant": "workday",
+   "site": "Workday"
+  }
+ },
+ {
+  "name": "Fidelity Investments",
+  "tag": "Finance",
+  "ats": "workday",
+  "config": {
+   "host": "fmr.wd1.myworkdayjobs.com",
+   "tenant": "fmr",
+   "site": "FidelityCareers"
+  }
+ },
+ {
+  "name": "State Street",
+  "tag": "Bank",
+  "ats": "workday",
+  "config": {
+   "host": "statestreet.wd1.myworkdayjobs.com",
+   "tenant": "statestreet",
+   "site": "Global"
+  }
+ },
+ {
+  "name": "Northern Trust",
+  "tag": "Bank",
+  "ats": "workday",
+  "config": {
+   "host": "ntrs.wd1.myworkdayjobs.com",
+   "tenant": "ntrs",
+   "site": "northerntrust"
+  }
+ },
+ {
+  "name": "S&P Global",
+  "tag": "Finance",
+  "ats": "workday",
+  "config": {
+   "host": "spgi.wd5.myworkdayjobs.com",
+   "tenant": "spgi",
+   "site": "SPGI_Careers"
+  }
+ },
+ {
+  "name": "LSEG",
+  "tag": "Finance",
+  "ats": "workday",
+  "config": {
+   "host": "lseg.wd3.myworkdayjobs.com",
+   "tenant": "lseg",
+   "site": "Careers"
+  }
+ },
+ {
+  "name": "TransUnion",
+  "tag": "Finance",
+  "ats": "workday",
+  "config": {
+   "host": "transunion.wd5.myworkdayjobs.com",
+   "tenant": "transunion",
+   "site": "TransUnion"
+  }
+ },
+ {
+  "name": "Equifax",
+  "tag": "Finance",
+  "ats": "workday",
+  "config": {
+   "host": "equifax.wd5.myworkdayjobs.com",
+   "tenant": "equifax",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Target",
+  "tag": "Consumer",
+  "ats": "workday",
+  "config": {
+   "host": "target.wd5.myworkdayjobs.com",
+   "tenant": "target",
+   "site": "targetcareers"
+  }
+ },
+ {
+  "name": "Thomson Reuters",
+  "tag": "Finance",
+  "ats": "workday",
+  "config": {
+   "host": "thomsonreuters.wd5.myworkdayjobs.com",
+   "tenant": "thomsonreuters",
+   "site": "External_Career_Site"
+  }
+ },
+ {
+  "name": "Wolters Kluwer",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "wk.wd3.myworkdayjobs.com",
+   "tenant": "wk",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Sabre",
+  "tag": "Consumer",
+  "ats": "workday",
+  "config": {
+   "host": "sabre.wd1.myworkdayjobs.com",
+   "tenant": "sabre",
+   "site": "SabreJobs"
+  }
+ },
+ {
+  "name": "Bosch",
+  "tag": "Industrial",
+  "ats": "smartrecruiters",
+  "config": {
+   "company_id": "BoschGroup"
+  }
+ },
+ {
+  "name": "Philips",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "philips.wd3.myworkdayjobs.com",
+   "tenant": "philips",
+   "site": "jobs-and-careers"
+  }
+ },
+ {
+  "name": "GE HealthCare",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "gehc.wd5.myworkdayjobs.com",
+   "tenant": "gehc",
+   "site": "GEHC_ExternalSite"
+  }
+ },
+ {
+  "name": "GE Vernova",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "gevernova.wd5.myworkdayjobs.com",
+   "tenant": "gevernova",
+   "site": "Vernova_ExternalSite"
+  }
+ },
+ {
+  "name": "Caterpillar",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "cat.wd5.myworkdayjobs.com",
+   "tenant": "cat",
+   "site": "CaterpillarCareers"
+  }
+ },
+ {
+  "name": "Shell",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "shell.wd3.myworkdayjobs.com",
+   "tenant": "shell",
+   "site": "ShellCareers"
+  }
+ },
+ {
+  "name": "Johnson Controls",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "jci.wd5.myworkdayjobs.com",
+   "tenant": "jci",
+   "site": "JCI"
+  }
+ },
+ {
+  "name": "Rockwell Automation",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "rockwellautomation.wd1.myworkdayjobs.com",
+   "tenant": "rockwellautomation",
+   "site": "External_Rockwell_Automation"
+  }
+ },
+ {
+  "name": "Airbus",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "ag.wd3.myworkdayjobs.com",
+   "tenant": "ag",
+   "site": "Airbus"
+  }
+ },
+ {
+  "name": "Motorola Solutions",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "motorolasolutions.wd5.myworkdayjobs.com",
+   "tenant": "motorolasolutions",
+   "site": "Careers"
+  }
+ },
+ {
+  "name": "Ciena",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "ciena.wd5.myworkdayjobs.com",
+   "tenant": "ciena",
+   "site": "Careers"
+  }
+ },
+ {
+  "name": "Hewlett Packard Enterprise",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "hpe.wd5.myworkdayjobs.com",
+   "tenant": "hpe",
+   "site": "Jobsathpe"
+  }
+ },
+ {
+  "name": "F5",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "ffive.wd5.myworkdayjobs.com",
+   "tenant": "ffive",
+   "site": "f5jobs"
+  }
+ },
+ {
+  "name": "Unisys",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "unisys.wd5.myworkdayjobs.com",
+   "tenant": "unisys",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Guidewire",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "guidewire.wd5.myworkdayjobs.com",
+   "tenant": "guidewire",
+   "site": "External"
+  }
+ },
+ {
+  "name": "Trimble",
+  "tag": "SaaS",
+  "ats": "workday",
+  "config": {
+   "host": "trimble.wd1.myworkdayjobs.com",
+   "tenant": "trimble",
+   "site": "TrimbleCareers"
+  }
+ },
+ {
+  "name": "Zebra Technologies",
+  "tag": "Big Tech",
+  "ats": "workday",
+  "config": {
+   "host": "zebra.wd501.myworkdayjobs.com",
+   "tenant": "zebra",
+   "site": "Zebra_careers"
+  }
+ },
+ {
+  "name": "Abbott",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "abbott.wd5.myworkdayjobs.com",
+   "tenant": "abbott",
+   "site": "abbottcareers"
+  }
+ },
+ {
+  "name": "Stryker",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "stryker.wd1.myworkdayjobs.com",
+   "tenant": "stryker",
+   "site": "StrykerCareers"
+  }
+ },
+ {
+  "name": "Baxter",
+  "tag": "Industrial",
+  "ats": "workday",
+  "config": {
+   "host": "baxter.wd1.myworkdayjobs.com",
+   "tenant": "baxter",
+   "site": "baxter"
+  }
+ },
+ {
+  "name": "Ameriprise Financial",
+  "tag": "Finance",
+  "ats": "workday",
+  "config": {
+   "host": "ameriprise.wd5.myworkdayjobs.com",
+   "tenant": "ameriprise",
+   "site": "Ameriprise"
+  }
+ },
+ {
+  "name": "Invesco",
+  "tag": "Finance",
+  "ats": "workday",
+  "config": {
+   "host": "invesco.wd1.myworkdayjobs.com",
+   "tenant": "invesco",
+   "site": "IVZ"
+  }
+ },
+ {
+  "name": "US Bank",
+  "tag": "Bank",
+  "ats": "workday",
+  "config": {
+   "host": "usbank.wd1.myworkdayjobs.com",
+   "tenant": "usbank",
+   "site": "US_Bank_Careers"
+  }
+ },
+ {
+  "name": "Cigna",
+  "tag": "Consumer",
+  "ats": "workday",
+  "config": {
+   "host": "cigna.wd5.myworkdayjobs.com",
+   "tenant": "cigna",
+   "site": "cignacareers"
+  }
+ }
+]

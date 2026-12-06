@@ -1,0 +1,34 @@
+name: scrape
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"  # every 30 min; GitHub may delay scheduled runs
+  workflow_dispatch:
+
+concurrency: scrape
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tracker.py --test
+      - run: python tracker.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add listings.json health.json README.md ARCHIVE.md STATUS.md
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(data): update listings"
+          git pull --rebase -X theirs && git push
