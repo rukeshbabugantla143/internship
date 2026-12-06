@@ -1,5 +1,5 @@
 {
- "_note": "Built from MASTER_RESUME.md (skills and goals only, no personal details: this repo is public). Edit freely; every run re-scores all listings.",
+ "_note": "Built from MASTER_RESUME_VERIFIED.md (skills and goals only, no personal details: this repo is public). Edit freely; every run re-scores all listings.",
  "graduation_year": 2027,
  "min_score": 50,
  "target_roles": [
@@ -48,7 +48,12 @@
   "college intern",
   "security",
   "cyber",
-  "graduate intern"
+  "graduate intern",
+  "agentic",
+  "rag",
+  "knowledge graph",
+  "retrieval",
+  "software testing"
  ],
  "avoid_roles": [
   "sales",
@@ -137,6 +142,35 @@
   "AWS",
   "Azure",
   "Selenium",
+  "FastAPI",
+  "Streamlit",
+  "Spring Boot",
+  "JDBC",
+  "Bootstrap",
+  "SQLite",
+  "Firebase",
+  "FAISS",
+  "Qdrant",
+  "Keras",
+  "XGBoost",
+  "LightGBM",
+  "OpenCV",
+  "SHAP",
+  "Hugging Face",
+  "LangChain",
+  "RAG",
+  "Vector Database",
+  "Embeddings",
+  "Prompt Engineering",
+  "Knowledge Graph",
+  "Matplotlib",
+  "Postman",
+  "pytest",
+  "Jupyter",
+  "Agentic AI",
+  "AI Agents",
+  "Data Visualization",
+  "Feature Engineering",
   "Communication"
  ]
 }

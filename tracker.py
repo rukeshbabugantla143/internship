@@ -269,7 +269,8 @@ SKILLS = ["Python", "Java", "C++", "C#", "C", "JavaScript", "TypeScript", "Go", 
           "TensorFlow", "Pandas", "NumPy", "Scikit-learn", "Data Structures", "Algorithms", "DSA", "OOP",
           "Excel", "Power BI", "Tableau", "Statistics", "Figma", "Verilog", "VHDL", "SystemVerilog", "RTL",
           "Embedded", "Microcontrollers", "Android", "iOS", "Flutter", "Selenium", "Networking", "Security",
-          "Salesforce", "SAP", "Blockchain", "Communication"]
+          "Salesforce", "SAP", "Blockchain", "Communication",
+          "FastAPI", "Streamlit", "Spring Boot", "JDBC", "Bootstrap", "SQLite", "Firebase", "FAISS", "Qdrant", "Keras", "XGBoost", "LightGBM", "OpenCV", "SHAP", "Hugging Face", "LangChain", "RAG", "Vector Database", "Embeddings", "Prompt Engineering", "Knowledge Graph", "Matplotlib", "Postman", "pytest", "Jupyter", "Agentic AI", "AI Agents", "Data Visualization", "Feature Engineering"]
 SKILL_RE = [(s, re.compile(rf"(?<![A-Za-z0-9+#]){re.escape(s)}(?![A-Za-z0-9+#])", 0 if len(s) <= 2 else re.I))
             for s in SKILLS]
 MONEY = r"(?:₹|INR|Rs\.?|USD|\$)\s?\d[\d,.]*(?:\s?[kK])?(?:\s?(?:-|–|to)\s?(?:₹|INR|Rs\.?)?\s?\d[\d,.]*(?:\s?[kK])?)?"
