@@ -301,6 +301,27 @@ def summarize(text: str) -> dict:
     return {"summary": short, "skills": skills[:8], "stipend": stipend}
 
 
+def match(row: dict, profile: dict) -> tuple[int, list[str]]:
+    """0-100 fit of a listing for the profile: role words in the title + overlapping skills."""
+    if not profile:
+        return 100, []
+    title = row["title"]
+    if any(words(w).search(title) for w in profile.get("avoid_roles", [])):
+        return 0, []
+    # other grad years named in the title (e.g. "2028 batch") are not for this profile
+    years = {int(y) for y in re.findall(r"\b(20\d\d)\b", title)}
+    if years and profile.get("graduation_year") and profile["graduation_year"] not in years \
+            and profile["graduation_year"] + 1 not in years:  # "2027 grads" and "Summer 2028" both fit
+        return 0, []
+    role_hit = any(words(w).search(title) for w in profile.get("target_roles", []))
+    mine = {s.lower() for s in profile.get("skills", [])}
+    common = [s for s in row.get("skills", []) if s.lower() in mine and s != "Communication"]
+    score = (50 if role_hit else 0) + min(50, 10 * len(common))
+    if not role_hit and not common and words("intern", "internship").fullmatch(title.strip()):
+        score = 40  # a bare "Intern" title: unknown role, worth a look
+    return score, common
+
+
 def enrich(listings: dict, companies: list, limit: int = 40) -> None:
     """Fill summary/skills/stipend for open listings that lack them (newest first, capped per run)."""
     by_name = {c["name"]: c for c in companies}
@@ -387,6 +408,8 @@ def notify(new: list[dict]) -> None:
         return
     for r in new[:30]:  # cap so a first run doesn't flood the chat
         text = (f"🏢 {r['company']}\n💼 {r['title']}\n"
+                + (f"🎯 Match: {r['match']}%" + (f" (you have {', '.join(r['matched'])})" if r.get("matched") else "")
+                   + "\n" if "match" in r else "")
                 + (f"📝 {r['summary']}\n" if r.get("summary") else "")
                 + (f"🛠 Skills: {', '.join(r['skills'])}\n" if r.get("skills") else "")
                 + f"💰 Stipend: {r.get('stipend') or 'Not mentioned'}\n📍 {r['locations'] or 'India'}\n"
@@ -431,12 +454,22 @@ def main():
             print(f"{company['name']:<30} {err or f'{len(found)} intern(s)'}")
     prune(listings)
     enrich(listings, companies)  # before saving/alerting, so both carry the details
+    profile = score_all(listings)
     save(DATA, listings)
     save(HEALTH, health)
     write_pages(listings, health)
-    print(f"{len(new)} new listing(s)")
+    mine = [r for r in new if r["match"] >= profile.get("min_score", 0)]
+    print(f"{len(new)} new listing(s), {len(mine)} match your profile")
     if not first_run:  # the first run would announce everything at once
-        notify(new)
+        notify(mine)
+
+
+def score_all(listings: dict) -> dict:
+    """Re-score every listing against profile.json (cheap, so profile edits apply on the next run)."""
+    profile = load("profile.json", {})
+    for row in listings.values():
+        row["match"], row["matched"] = match(row, profile)
+    return profile
 
 
 def self_test():
@@ -461,6 +494,13 @@ def self_test():
     assert s["skills"] == ["Python", "C++", "Go", "REST"] and s["stipend"] == "₹40,000 per month", s
     assert s["summary"].startswith("Build REST APIs"), s
     assert summarize("No money talk here, great culture and learning.")["stipend"] == "Not mentioned"
+    prof = {"graduation_year": 2027, "target_roles": ["software", "ai"], "avoid_roles": ["sales"],
+            "skills": ["Python", "SQL"]}
+    assert match({"title": "Software Engineer Intern", "skills": ["Python", "SQL", "Go"]}, prof) == (70, ["Python", "SQL"])
+    assert match({"title": "Sales Intern", "skills": ["Python"]}, prof)[0] == 0
+    assert match({"title": "Software Intern - 2029 batch", "skills": []}, prof)[0] == 0
+    assert match({"title": "AI Intern 2027", "skills": []}, prof)[0] == 50
+    assert match({"title": "Intern", "skills": []}, prof)[0] == 40
     print("self-test ok")
 
 
@@ -514,6 +554,11 @@ if __name__ == "__main__":
         sys.exit()
     if "--test" in sys.argv:
         self_test()
+    elif "--rescore" in sys.argv:  # apply profile.json edits without fetching anything
+        rows = load(DATA, {})
+        score_all(rows)
+        save(DATA, rows)
+        print("rescored", len(rows), "listings")
     elif "--telegram-test" in sys.argv:
         telegram_test()
     else:
