@@ -1,4 +1,23 @@
 {
+ "eightfold:Citi:859038123515": {
+  "batch": [],
+  "closed": null,
+  "company": "Citi",
+  "first_seen": "2026-12-07",
+  "locations": "Chennai, Tamil Nādu, India; PUNE, Mahārāshtra, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-07",
+  "skills": [
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Operational and administrative functions Administrative Support with low level of complexity Copies, printing and document transportation",
+  "tag": "Bank",
+  "title": "Young Apprentice - C00",
+  "url": "https://citi.eightfold.ai/careers/job/859038123515"
+ },
  "eightfold:Eaton:687239705382": {
   "batch": [],
   "closed": null,
@@ -278,6 +297,24 @@
   "tag": "Big Tech",
   "title": "Software Engineer (UI) - Winter Intern",
   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
+ },
+ "greenhouse:Sigmoid:8974090002": {
+  "batch": [],
+  "closed": null,
+  "company": "Sigmoid",
+  "first_seen": "2026-12-07",
+  "locations": "Bangalore, Karnataka, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-07",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are seeking an enthusiastic and proactive Talent Acquisition (TA) Trainee to join our team. As a TA Trainee, you will play a vital role in supporting the end-to-end recruitment process.",
+  "tag": "AI",
+  "title": "Talent Acquisition Intern",
+  "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8974090002"
  },
  "greenhouse:Tower Research Capital:8239067": {
   "batch": [],
@@ -1569,6 +1606,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578238"
  },
  "workday:Stryker:R578239": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1680,6 +1718,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578245"
  },
  "workday:Stryker:R578246": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -1999,6 +2038,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578265"
  },
  "workday:Stryker:R578266": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2014,6 +2054,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578266"
  },
  "workday:Stryker:R578267": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2045,6 +2086,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578268"
  },
  "workday:Stryker:R578269": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2220,6 +2262,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578279"
  },
  "workday:Stryker:R578280": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2347,6 +2390,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578287"
  },
  "workday:Stryker:R578288": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",
@@ -2426,6 +2470,7 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578292"
  },
  "workday:Stryker:R578293": {
+  "batch": [],
   "closed": null,
   "company": "Stryker",
   "first_seen": "2026-12-06",

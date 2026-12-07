@@ -67,8 +67,8 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-07",
   "open": 0
  },
  "Anthropic": {
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-07",
   "open": 0
  },
@@ -183,7 +183,7 @@
   "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-07",
-  "open": 0
+  "open": 1
  },
  "Cockroach Labs": {
   "ats": "greenhouse",
@@ -193,8 +193,8 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-07",
   "open": 0
  },
  "Coinbase": {
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-07",
   "open": 0
  },
@@ -511,8 +511,8 @@
  },
  "Motorola Solutions": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-07",
   "open": 1
  },
  "Navan": {
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-07",
   "open": 0
  },
@@ -703,8 +703,8 @@
  },
  "Shell": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-07",
   "open": 0
  },
  "SigNoz": {
@@ -717,7 +717,7 @@
   "ats": "greenhouse",
   "error": null,
   "last_ok": "2026-12-07",
-  "open": 0
+  "open": 1
  },
  "Snowflake": {
   "ats": "ashby",
@@ -781,8 +781,8 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-07",
   "open": 0
  },
  "Temporal": {
