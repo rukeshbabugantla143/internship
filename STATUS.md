@@ -1,18 +1,18 @@
 # Tracker status
 
-**157 companies** · 99 OK · 58 failing · Updated 2026-12-07
+**157 companies** · 101 OK · 56 failing · Updated 2026-12-07
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
 | Abbott | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Accenture | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Adobe | workday | ⚠️ blocked (429) | 2026-12-07 | 1 |
 | Airbus | workday | ⚠️ blocked (429) | 2026-12-06 | 5 |
 | Ameriprise Financial | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Analog Devices | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Applied Materials | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Autodesk | workday | ⚠️ blocked (429) | 2026-12-06 | 1 |
 | BMC Software | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Baxter | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | BrowserStack | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
@@ -23,7 +23,7 @@
 | Cisco | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Cohesity | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Deutsche Bank | workday | ⚠️ blocked (429) | 2026-12-06 | 10 |
-| F5 | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Equifax | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | Fidelity Investments | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | GE HealthCare | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
 | GE Vernova | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
@@ -43,11 +43,9 @@
 | PTC | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Palo Alto Networks | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Philips | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Rockwell Automation | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | S&P Global | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Sabre | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Shell | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Sprinklr | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
 | Stryker | workday | ⚠️ blocked (429) | 2026-12-06 | 63 |
 | Target | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
@@ -63,7 +61,6 @@
 | Workday | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Zebra Technologies | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Adobe | workday | ✅ OK | 2026-12-07 | 1 |
 | Agoda | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-07 | 0 |
@@ -72,6 +69,7 @@
 | Anthropic | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-07 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-07 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-07 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-07 | 0 |
 | CRED | lever | ✅ OK | 2026-12-07 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-07 | 0 |
@@ -88,8 +86,8 @@
 | Duolingo | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Eaton | eightfold | ✅ OK | 2026-12-07 | 5 |
 | Elastic | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Equifax | workday | ✅ OK | 2026-12-07 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-07 | 0 |
+| F5 | workday | ✅ OK | 2026-12-07 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-07 | 0 |
@@ -131,6 +129,7 @@
 | Qualcomm | eightfold | ✅ OK | 2026-12-07 | 2 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-07 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-07 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-07 | 2 |
 | Salesforce | workday | ✅ OK | 2026-12-07 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-07 | 0 |
@@ -140,6 +139,7 @@
 | SigNoz | ashby | ✅ OK | 2026-12-07 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Snowflake | ashby | ✅ OK | 2026-12-07 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-07 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Stripe | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-07 | 0 |
