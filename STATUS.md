@@ -1,21 +1,20 @@
 # Tracker status
 
-**157 companies** · 103 OK · 54 failing · Updated 2026-12-07
+**157 companies** · 104 OK · 53 failing · Updated 2026-12-08
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
 | Abbott | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Accenture | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Adobe | workday | ⚠️ blocked (429) | 2026-12-07 | 1 |
 | Airbus | workday | ⚠️ blocked (429) | 2026-12-06 | 5 |
 | Ameriprise Financial | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Analog Devices | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | Applied Materials | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Autodesk | workday | ⚠️ blocked (429) | 2026-12-06 | 1 |
 | BMC Software | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Baxter | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| BrowserStack | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Cadence | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Caterpillar | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Ciena | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
@@ -37,6 +36,7 @@
 | Marvell | workday | ⚠️ blocked (429) | 2026-12-06 | 5 |
 | Mastercard | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Micron | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Motorola Solutions | workday | ⚠️ blocked (429) | 2026-12-07 | 1 |
 | Northern Trust | workday | ⚠️ blocked (429) | 2026-12-06 | 1 |
 | Nvidia | workday | ⚠️ blocked (429) | 2026-12-06 | 1 |
 | PTC | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
@@ -45,119 +45,119 @@
 | Rockwell Automation | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | S&P Global | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Sabre | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Shell | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
+| Sprinklr | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
 | Stryker | workday | ⚠️ blocked (429) | 2026-12-06 | 63 |
 | Target | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Thomson Reuters | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| TransUnion | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Trimble | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | US Bank | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Unisys | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Visa | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Wells Fargo | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Wolters Kluwer | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Workday | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Zebra Technologies | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| AQR Capital | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Agoda | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Airbnb | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| AlphaGrep | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| American Express | oracle_hcm | ✅ OK | 2026-12-07 | 6 |
-| Amplitude | ashby | ✅ OK | 2026-12-07 | 0 |
-| Analog Devices | workday | ✅ OK | 2026-12-07 | 0 |
-| Anthropic | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Anyscale | ashby | ✅ OK | 2026-12-07 | 0 |
-| Atlan | ashby | ✅ OK | 2026-12-07 | 0 |
-| Bosch | smartrecruiters | ✅ OK | 2026-12-07 | 0 |
-| CRED | lever | ✅ OK | 2026-12-07 | 0 |
-| Capital One | workday | ✅ OK | 2026-12-07 | 0 |
-| Citi | eightfold | ✅ OK | 2026-12-07 | 1 |
-| Cockroach Labs | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Cohesity | workday | ✅ OK | 2026-12-07 | 0 |
-| Coinbase | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Commvault | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Contentstack | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Coursera | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Cummins | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
-| Databricks | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Datadog | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Druva | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Duolingo | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Eaton | eightfold | ✅ OK | 2026-12-07 | 5 |
-| Elastic | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Ericsson | eightfold | ✅ OK | 2026-12-07 | 0 |
-| Figma | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Fivetran | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Freshworks | smartrecruiters | ✅ OK | 2026-12-07 | 0 |
-| GitLab | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Glance | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Grafana Labs | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Graviton Research Capital | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Groww | greenhouse | ✅ OK | 2026-12-07 | 1 |
-| Hevo Data | lever | ✅ OK | 2026-12-07 | 1 |
-| HighRadius | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| IMC Trading | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| InMobi | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Ixigo | smartrecruiters | ✅ OK | 2026-12-07 | 0 |
-| JFrog | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
-| Jump Trading | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Kong | ashby | ✅ OK | 2026-12-07 | 0 |
-| LaunchDarkly | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Meesho | lever | ✅ OK | 2026-12-07 | 0 |
-| Microsoft | eightfold | ✅ OK | 2026-12-07 | 3 |
-| Mindtickle | lever | ✅ OK | 2026-12-07 | 0 |
-| Mixpanel | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| MongoDB | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Morgan Stanley | eightfold | ✅ OK | 2026-12-07 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2026-12-07 | 1 |
-| Navan | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| New Relic | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Nokia | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
-| Notion | ashby | ✅ OK | 2026-12-07 | 0 |
-| Observe.AI | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Okta | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| OpenAI | ashby | ✅ OK | 2026-12-07 | 0 |
-| Oracle | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
-| PayPal | eightfold | ✅ OK | 2026-12-07 | 0 |
-| Paytm | lever | ✅ OK | 2026-12-07 | 9 |
-| PhonePe | smartrecruiters | ✅ OK | 2026-12-07 | 0 |
-| Plane | ashby | ✅ OK | 2026-12-07 | 0 |
-| Postman | workday | ✅ OK | 2026-12-07 | 0 |
-| Pure Storage | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Qualcomm | eightfold | ✅ OK | 2026-12-07 | 2 |
-| Razorpay | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Roblox | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Rubrik | greenhouse | ✅ OK | 2026-12-07 | 2 |
-| Salesforce | workday | ✅ OK | 2026-12-07 | 0 |
-| Samsara | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Sarvam AI | ashby | ✅ OK | 2026-12-07 | 0 |
-| Scale AI | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| ServiceNow | smartrecruiters | ✅ OK | 2026-12-07 | 0 |
-| Shell | workday | ✅ OK | 2026-12-07 | 0 |
-| SigNoz | ashby | ✅ OK | 2026-12-07 | 0 |
-| Sigmoid | greenhouse | ✅ OK | 2026-12-07 | 1 |
-| Snowflake | ashby | ✅ OK | 2026-12-07 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-07 | 0 |
-| Squarepoint Capital | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Stripe | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Sumo Logic | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Swiggy | smartrecruiters | ✅ OK | 2026-12-07 | 1 |
-| Tekion | ashby | ✅ OK | 2026-12-07 | 0 |
-| Temenos | workday | ✅ OK | 2026-12-07 | 0 |
-| Temporal | ashby | ✅ OK | 2026-12-07 | 0 |
-| Texas Instruments | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
-| Thoughtworks | ashby | ✅ OK | 2026-12-07 | 0 |
-| Toast | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Tower Research Capital | greenhouse | ✅ OK | 2026-12-07 | 1 |
-| Turing | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Twilio | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Uber | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
-| Vercel | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Waymo | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| WorldQuant | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Zeta | lever | ✅ OK | 2026-12-07 | 1 |
-| Zeta Global | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Zscaler | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Zuora | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| onsemi | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
+| AQR Capital | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Adobe | workday | ✅ OK | 2026-12-08 | 1 |
+| Agoda | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Airbnb | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| AlphaGrep | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| American Express | oracle_hcm | ✅ OK | 2026-12-08 | 6 |
+| Amplitude | ashby | ✅ OK | 2026-12-08 | 0 |
+| Anthropic | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Anyscale | ashby | ✅ OK | 2026-12-08 | 0 |
+| Atlan | ashby | ✅ OK | 2026-12-08 | 0 |
+| Bosch | smartrecruiters | ✅ OK | 2026-12-08 | 0 |
+| BrowserStack | workday | ✅ OK | 2026-12-08 | 0 |
+| CRED | lever | ✅ OK | 2026-12-08 | 0 |
+| Capital One | workday | ✅ OK | 2026-12-08 | 0 |
+| Citi | eightfold | ✅ OK | 2026-12-08 | 1 |
+| Cockroach Labs | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Cohesity | workday | ✅ OK | 2026-12-08 | 0 |
+| Coinbase | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Commvault | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Contentstack | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Coursera | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Cummins | oracle_hcm | ✅ OK | 2026-12-08 | 0 |
+| Databricks | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Datadog | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Druva | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Duolingo | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Eaton | eightfold | ✅ OK | 2026-12-08 | 5 |
+| Elastic | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Ericsson | eightfold | ✅ OK | 2026-12-08 | 0 |
+| Figma | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Fivetran | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Freshworks | smartrecruiters | ✅ OK | 2026-12-08 | 0 |
+| GitLab | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Glance | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Grafana Labs | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Graviton Research Capital | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Groww | greenhouse | ✅ OK | 2026-12-08 | 1 |
+| Hevo Data | lever | ✅ OK | 2026-12-08 | 1 |
+| HighRadius | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| IMC Trading | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| InMobi | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Ixigo | smartrecruiters | ✅ OK | 2026-12-08 | 0 |
+| JFrog | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-08 | 0 |
+| Jump Trading | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Kong | ashby | ✅ OK | 2026-12-08 | 0 |
+| LaunchDarkly | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Meesho | lever | ✅ OK | 2026-12-08 | 0 |
+| Microsoft | eightfold | ✅ OK | 2026-12-08 | 4 |
+| Mindtickle | lever | ✅ OK | 2026-12-08 | 0 |
+| Mixpanel | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| MongoDB | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Morgan Stanley | eightfold | ✅ OK | 2026-12-08 | 0 |
+| Navan | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| New Relic | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Nokia | oracle_hcm | ✅ OK | 2026-12-08 | 0 |
+| Notion | ashby | ✅ OK | 2026-12-08 | 0 |
+| Observe.AI | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Okta | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| OpenAI | ashby | ✅ OK | 2026-12-08 | 0 |
+| Oracle | oracle_hcm | ✅ OK | 2026-12-08 | 0 |
+| PayPal | eightfold | ✅ OK | 2026-12-08 | 0 |
+| Paytm | lever | ✅ OK | 2026-12-08 | 9 |
+| PhonePe | smartrecruiters | ✅ OK | 2026-12-08 | 0 |
+| Plane | ashby | ✅ OK | 2026-12-08 | 0 |
+| Postman | workday | ✅ OK | 2026-12-08 | 0 |
+| Pure Storage | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Qualcomm | eightfold | ✅ OK | 2026-12-08 | 2 |
+| Razorpay | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Roblox | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Rubrik | greenhouse | ✅ OK | 2026-12-08 | 2 |
+| Salesforce | workday | ✅ OK | 2026-12-08 | 0 |
+| Samsara | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Sarvam AI | ashby | ✅ OK | 2026-12-08 | 0 |
+| Scale AI | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| ServiceNow | smartrecruiters | ✅ OK | 2026-12-08 | 0 |
+| SigNoz | ashby | ✅ OK | 2026-12-08 | 0 |
+| Sigmoid | greenhouse | ✅ OK | 2026-12-08 | 1 |
+| Snowflake | ashby | ✅ OK | 2026-12-08 | 0 |
+| Squarepoint Capital | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Stripe | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Sumo Logic | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Swiggy | smartrecruiters | ✅ OK | 2026-12-08 | 1 |
+| Tekion | ashby | ✅ OK | 2026-12-08 | 0 |
+| Temenos | workday | ✅ OK | 2026-12-08 | 0 |
+| Temporal | ashby | ✅ OK | 2026-12-08 | 0 |
+| Texas Instruments | oracle_hcm | ✅ OK | 2026-12-08 | 0 |
+| Thoughtworks | ashby | ✅ OK | 2026-12-08 | 0 |
+| Toast | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Tower Research Capital | greenhouse | ✅ OK | 2026-12-08 | 1 |
+| TransUnion | workday | ✅ OK | 2026-12-08 | 0 |
+| Trimble | workday | ✅ OK | 2026-12-08 | 0 |
+| Turing | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Twilio | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Uber | oracle_hcm | ✅ OK | 2026-12-08 | 0 |
+| Vercel | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Waymo | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| WorldQuant | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-08 | 1 |
+| Zeta | lever | ✅ OK | 2026-12-08 | 1 |
+| Zeta Global | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Zscaler | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| Zuora | greenhouse | ✅ OK | 2026-12-08 | 0 |
+| onsemi | oracle_hcm | ✅ OK | 2026-12-08 | 0 |

@@ -178,6 +178,24 @@
   "title": "Security Research INTERN",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
  },
+ "eightfold:Microsoft:1970393557114754": {
+  "batch": [],
+  "closed": null,
+  "company": "Microsoft",
+  "first_seen": "2026-12-08",
+  "locations": "India, Multiple Locations, Multiple Locations",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-08",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Support the planning, recording, and production of videos for research projects, talks, interviews, events, and internal communications.",
+  "tag": "Big Tech",
+  "title": "AV Producer INTERN",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
+ },
  "eightfold:Qualcomm:446719784824": {
   "batch": [],
   "closed": null,
@@ -688,6 +706,7 @@
   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001576673"
  },
  "workday:Adobe:R173016": {
+  "batch": [],
   "closed": null,
   "company": "Adobe",
   "first_seen": "2026-12-06",
@@ -2484,5 +2503,26 @@
   "tag": "Industrial",
   "title": "Sales Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578293"
+ },
+ "workday:Zebra Technologies:JR103893": {
+  "batch": [],
+  "closed": null,
+  "company": "Zebra Technologies",
+  "first_seen": "2026-12-08",
+  "locations": "Pune, India",
+  "match": 10,
+  "matched": [
+   "Excel"
+  ],
+  "posted": "2026-12-08",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "At Zebra, we are a community of innovators who come together to create new ways of working. United by curiosity and a culture of caring, we develop smart solutions that anticipate our customer’s and partner’s needs and solve their challenges.",
+  "tag": "Big Tech",
+  "title": "Intern II",
+  "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-6_JR103893"
  }
 }
