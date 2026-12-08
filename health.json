@@ -19,7 +19,7 @@
  },
  "Adobe": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-08",
   "open": 1
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-08",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-08",
   "open": 0
  },
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-08",
   "open": 4
  },
@@ -667,8 +667,8 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-08",
   "open": 0
  },
  "Salesforce": {
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-08",
   "open": 0
  },
@@ -823,13 +823,13 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-08",
   "open": 0
  },
  "Trimble": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-08",
   "open": 0
  },
@@ -859,8 +859,8 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-08",
   "open": 0
  },
  "Vercel": {
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-08",
   "open": 1
  },
