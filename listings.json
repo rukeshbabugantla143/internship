@@ -318,7 +318,7 @@
  },
  "greenhouse:Sigmoid:8974090002": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-09",
   "company": "Sigmoid",
   "first_seen": "2026-12-07",
   "locations": "Bangalore, Karnataka, India",
@@ -571,7 +571,7 @@
  },
  "oracle_hcm:American Express:26017105": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-09",
   "company": "American Express",
   "first_seen": "2026-12-06",
   "locations": "Gurugram, HR, India",
@@ -592,7 +592,7 @@
  },
  "oracle_hcm:American Express:26017107": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-09",
   "company": "American Express",
   "first_seen": "2026-12-06",
   "locations": "Gurugram, HR, India",
@@ -632,7 +632,7 @@
  },
  "oracle_hcm:American Express:26017219": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-09",
   "company": "American Express",
   "first_seen": "2026-12-06",
   "locations": "Gurugram, HR, India",
@@ -686,6 +686,55 @@
   "tag": "Fintech",
   "title": "Apprentice",
   "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017437"
+ },
+ "oracle_hcm:American Express:26017698": {
+  "batch": [],
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-09",
+  "locations": "Gurugram, HR, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-09",
+  "skills": [
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Conduct quality control reviews of merchant onboarding cases, ensuring accuracy of AML/KYC documentation and compliance with internal policies and regulatory requirements.",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017698"
+ },
+ "smartrecruiters:Ixigo:744000166162589": {
+  "batch": [],
+  "closed": null,
+  "company": "Ixigo",
+  "first_seen": "2026-12-09",
+  "locations": "Gurugram, in",
+  "match": 50,
+  "matched": [
+   "SQL",
+   "Generative AI",
+   "Algorithms",
+   "Excel",
+   "Prompt Engineering"
+  ],
+  "posted": "2026-12-09",
+  "skills": [
+   "SQL",
+   "Generative AI",
+   "Algorithms",
+   "Excel",
+   "Security",
+   "Communication",
+   "Prompt Engineering"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Launched in 2007 by Aloke Bajpai & Rajnish Kumar, ixigo (Le Travenues Technology Limited) is a technology company focused on empowering Indian travellers to plan, book and manage their trips across rail, air, buses and hotels.",
+  "tag": "Startup",
+  "title": "Product Intern",
+  "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
  },
  "smartrecruiters:Swiggy:6000000001576673": {
   "batch": [],
@@ -817,6 +866,18 @@
   "tag": "Industrial",
   "title": "Internship - Flight Physics",
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608"
+ },
+ "workday:Analog Devices:R269140": {
+  "closed": null,
+  "company": "Analog Devices",
+  "first_seen": "2026-12-09",
+  "locations": "India, Bangalore, Nova",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-09",
+  "tag": "Semiconductor",
+  "title": "Product Application Intern",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269140"
  },
  "workday:Autodesk:23WD73769-1": {
   "batch": [

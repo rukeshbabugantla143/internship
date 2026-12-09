@@ -51,7 +51,7 @@
   "ats": "oracle_hcm",
   "error": null,
   "last_ok": "2026-12-09",
-  "open": 6
+  "open": 4
  },
  "Ameriprise Financial": {
   "ats": "workday",
@@ -67,9 +67,9 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-07",
-  "open": 0
+  "error": null,
+  "last_ok": "2026-12-09",
+  "open": 1
  },
  "Anthropic": {
   "ats": "greenhouse",
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-09",
   "open": 1
  },
@@ -163,7 +163,7 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-09",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-09",
   "open": 0
  },
@@ -411,7 +411,7 @@
   "ats": "smartrecruiters",
   "error": null,
   "last_ok": "2026-12-09",
-  "open": 0
+  "open": 1
  },
  "JFrog": {
   "ats": "greenhouse",
@@ -457,7 +457,7 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-09",
   "open": 5
  },
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-09",
   "open": 4
  },
@@ -511,7 +511,7 @@
  },
  "Motorola Solutions": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-09",
   "open": 1
  },
@@ -595,7 +595,7 @@
  },
  "Paytm": {
   "ats": "lever",
-  "error": null,
+  "error": "HTTPError: HTTP Error 502: Bad Gateway",
   "last_ok": "2026-12-09",
   "open": 9
  },
@@ -717,7 +717,7 @@
   "ats": "greenhouse",
   "error": null,
   "last_ok": "2026-12-09",
-  "open": 1
+  "open": 0
  },
  "Snowflake": {
   "ats": "ashby",
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-09",
   "open": 0
  },
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-09",
   "open": 0
  },

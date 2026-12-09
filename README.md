@@ -2,10 +2,11 @@
 
 Auto-updated from company career pages.
 
-**10 open** · Updated 2026-12-09 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**11 open** · Updated 2026-12-09 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
+| Ixigo<br><sub>Startup</sub> | Product Intern | Gurugram, in | [Apply](https://jobs.smartrecruiters.com/ixigo/744000166162589) | 2026-12-09 |
 | GE HealthCare<br><sub>Industrial</sub> | Research Intern - AI | IND19-01-Bengaluru-EPIP 122 (Phase II) | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1) | 2026-12-06 |
 | HP<br><sub>Big Tech</sub> | College Intern - Technical | Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India; Gurugram, Haryana, India | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1) | 2026-12-06 |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 2026-12-06 |
