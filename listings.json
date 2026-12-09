@@ -1,7 +1,7 @@
 {
  "eightfold:Citi:859038123515": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-09",
   "company": "Citi",
   "first_seen": "2026-12-07",
   "locations": "Chennai, Tamil Nādu, India; PUNE, Mahārāshtra, India",
@@ -844,6 +844,18 @@
   "tag": "Big Tech",
   "title": "Apprentice, Talent Acquisition & People Experience",
   "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Apprentice--Talent-Acquisition---People-Experience_23WD73769-1"
+ },
+ "workday:Baxter:JR-214634": {
+  "closed": null,
+  "company": "Baxter",
+  "first_seen": "2026-12-09",
+  "locations": "Bangalore, Karnataka",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-09",
+  "tag": "Industrial",
+  "title": "Apprentice Trainee",
+  "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634"
  },
  "workday:Deutsche Bank:R0357981": {
   "batch": [],
