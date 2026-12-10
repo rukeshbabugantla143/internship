@@ -221,6 +221,37 @@
   "title": "Interim Engineering Intern_2027_HW",
   "url": "https://careers.qualcomm.com/careers/job/446719784824"
  },
+ "eightfold:Qualcomm:446719785836": {
+  "batch": [],
+  "closed": null,
+  "company": "Qualcomm",
+  "first_seen": "2026-12-11",
+  "locations": "Hyderabad, Telangāna, India",
+  "match": 100,
+  "matched": [
+   "C++",
+   "C",
+   "REST",
+   "Linux",
+   "Data Structures"
+  ],
+  "posted": "2026-12-10",
+  "skills": [
+   "C++",
+   "C",
+   "REST",
+   "Linux",
+   "Data Structures",
+   "Embedded",
+   "Android",
+   "Security"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Interns Group, Interns Group > Interim Engineering Intern - SW Qualcomm is a company of inventors that unlocked 5G ushering in an age of rapid acceleration in connectivity and new possibilities that will transform industries, create jobs, and enrich lives.",
+  "tag": "Semiconductor",
+  "title": "Interim Engineering Intern_2027_SW",
+  "url": "https://careers.qualcomm.com/careers/job/446719785836"
+ },
  "eightfold:Qualcomm:446721413787": {
   "batch": [],
   "closed": null,
@@ -632,7 +663,7 @@
  },
  "oracle_hcm:American Express:26017162": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-11",
   "company": "American Express",
   "first_seen": "2026-12-06",
   "locations": "Gurugram, HR, India",
@@ -672,7 +703,7 @@
  },
  "oracle_hcm:American Express:26017421": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-11",
   "company": "American Express",
   "first_seen": "2026-12-06",
   "locations": "Gurugram, HR, India",
