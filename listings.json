@@ -534,9 +534,28 @@
   "title": "Talent  Acquisition Internship",
   "url": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e"
  },
- "lever:Paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80": {
+ "lever:Paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7": {
   "batch": [],
   "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-10",
+  "locations": "Noida, Uttar Pradesh",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-09",
+  "skills": [
+   "Figma",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Design how Paytm looks and talks to users across the app. You'll work directly with product/Growth to design pages, sharpen in-app creatives and messaging, and learn to measure whether design changes move the numbers.",
+  "tag": "Fintech",
+  "title": "Product Design Intern - Growth & Communication",
+  "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7"
+ },
+ "lever:Paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80": {
+  "batch": [],
+  "closed": "2026-12-10",
   "company": "Paytm",
   "first_seen": "2026-12-06",
   "locations": "Noida, Uttar Pradesh",
