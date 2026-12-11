@@ -1,6 +1,6 @@
 # Tracker status
 
-**157 companies** · 97 OK · 60 failing · Updated 2026-12-11
+**157 companies** · 99 OK · 58 failing · Updated 2026-12-11
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
@@ -47,7 +47,6 @@
 | Philips | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Rockwell Automation | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | S&P Global | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Sabre | workday | ⚠️ blocked (429) | 2026-12-08 | 0 |
 | Shell | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | Sprinklr | workday | ⚠️ blocked (429) | 2026-12-09 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
@@ -63,12 +62,11 @@
 | Wells Fargo | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Wolters Kluwer | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Workday | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Zebra Technologies | workday | ⚠️ blocked (429) | 2026-12-08 | 1 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-11 | 0 |
-| American Express | oracle_hcm | ✅ OK | 2026-12-11 | 2 |
+| American Express | oracle_hcm | ✅ OK | 2026-12-11 | 3 |
 | Amplitude | ashby | ✅ OK | 2026-12-11 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-11 | 0 |
@@ -132,6 +130,7 @@
 | Razorpay | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-11 | 2 |
+| Sabre | workday | ✅ OK | 2026-12-11 | 0 |
 | Salesforce | workday | ✅ OK | 2026-12-11 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-11 | 0 |
@@ -156,6 +155,7 @@
 | Vercel | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-11 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-11 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-11 | 1 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Zscaler | greenhouse | ✅ OK | 2026-12-11 | 0 |

@@ -619,6 +619,24 @@
   "title": "Intern - People Partner",
   "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2"
  },
+ "oracle_hcm:American Express:26016514": {
+  "batch": [],
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-11",
+  "locations": "Gurugram, HR, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-11",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Provide end-to-end servicing support to Program Administrators (PAs) managing American Express U.S. Corporate Card Programs, serving as the primary point of contact for corporate account servicing and administrative enquiries.",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016514"
+ },
  "oracle_hcm:American Express:26017105": {
   "batch": [],
   "closed": "2026-12-09",
@@ -2629,7 +2647,7 @@
  },
  "workday:Zebra Technologies:JR103893": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-11",
   "company": "Zebra Technologies",
   "first_seen": "2026-12-08",
   "locations": "Pune, India",

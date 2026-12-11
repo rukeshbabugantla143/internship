@@ -51,7 +51,7 @@
   "ats": "oracle_hcm",
   "error": null,
   "last_ok": "2026-12-11",
-  "open": 2
+  "open": 3
  },
  "Ameriprise Financial": {
   "ats": "workday",
@@ -667,8 +667,8 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-08",
+  "error": null,
+  "last_ok": "2026-12-11",
   "open": 0
  },
  "Salesforce": {
@@ -907,9 +907,9 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-08",
-  "open": 1
+  "error": null,
+  "last_ok": "2026-12-11",
+  "open": 0
  },
  "Zeta": {
   "ats": "lever",
