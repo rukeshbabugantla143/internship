@@ -19,8 +19,8 @@
  },
  "Adobe": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-08",
+  "error": null,
+  "last_ok": "2026-12-13",
   "open": 1
  },
  "Agoda": {
@@ -97,8 +97,8 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-12",
+  "error": null,
+  "last_ok": "2026-12-13",
   "open": 1
  },
  "BMC Software": {
@@ -133,8 +133,8 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-08",
+  "error": null,
+  "last_ok": "2026-12-13",
   "open": 0
  },
  "CRED": {
@@ -535,7 +535,7 @@
  },
  "Northern Trust": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-13",
   "open": 0
  },
@@ -751,9 +751,9 @@
  },
  "Stryker": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
-  "open": 63
+  "error": null,
+  "last_ok": "2026-12-13",
+  "open": 2
  },
  "Sumo Logic": {
   "ats": "greenhouse",
@@ -823,8 +823,8 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-08",
+  "error": null,
+  "last_ok": "2026-12-13",
   "open": 0
  },
  "Trimble": {
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-13",
   "open": 0
  },
@@ -889,8 +889,8 @@
  },
  "Wolters Kluwer": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-13",
   "open": 0
  },
  "Workday": {
