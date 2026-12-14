@@ -621,7 +621,7 @@
  },
  "oracle_hcm:American Express:26016514": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-14",
   "company": "American Express",
   "first_seen": "2026-12-11",
   "locations": "Gurugram, HR, India",
@@ -681,13 +681,13 @@
  },
  "oracle_hcm:American Express:26017162": {
   "batch": [],
-  "closed": "2026-12-11",
+  "closed": null,
   "company": "American Express",
-  "first_seen": "2026-12-06",
+  "first_seen": "2026-12-14",
   "locations": "Gurugram, HR, India",
   "match": 0,
   "matched": [],
-  "posted": "2026-11-30",
+  "posted": "2026-12-13",
   "skills": [
    "Security",
    "Communication"
@@ -721,13 +721,13 @@
  },
  "oracle_hcm:American Express:26017421": {
   "batch": [],
-  "closed": "2026-12-11",
+  "closed": null,
   "company": "American Express",
-  "first_seen": "2026-12-06",
+  "first_seen": "2026-12-14",
   "locations": "Gurugram, HR, India",
   "match": 0,
   "matched": [],
-  "posted": "2026-12-03",
+  "posted": "2026-12-13",
   "skills": [
    "Communication"
   ],
@@ -739,13 +739,13 @@
  },
  "oracle_hcm:American Express:26017437": {
   "batch": [],
-  "closed": "2026-12-12",
+  "closed": null,
   "company": "American Express",
-  "first_seen": "2026-12-06",
+  "first_seen": "2026-12-14",
   "locations": "Gurugram, HR, India",
   "match": 0,
   "matched": [],
-  "posted": "2026-12-03",
+  "posted": "2026-12-13",
   "skills": [
    "Communication"
   ],
@@ -2644,6 +2644,18 @@
   "tag": "Industrial",
   "title": "Sales Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578293"
+ },
+ "workday:Wells Fargo:R-571924": {
+  "closed": null,
+  "company": "Wells Fargo",
+  "first_seen": "2026-12-14",
+  "locations": "Bengaluru, India; Hyderabad, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-14",
+  "tag": "Bank",
+  "title": "2027 CIB Commercial Real Estate Internship Program – Early Careers​",
+  "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924"
  },
  "workday:Zebra Technologies:JR103893": {
   "batch": [],
