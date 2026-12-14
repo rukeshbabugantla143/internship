@@ -51,7 +51,7 @@
   "ats": "oracle_hcm",
   "error": null,
   "last_ok": "2026-12-14",
-  "open": 4
+  "open": 5
  },
  "Ameriprise Financial": {
   "ats": "workday",
@@ -157,7 +157,7 @@
  },
  "Caterpillar": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-14",
   "open": 0
  },
@@ -411,7 +411,7 @@
   "ats": "smartrecruiters",
   "error": null,
   "last_ok": "2026-12-14",
-  "open": 1
+  "open": 0
  },
  "JFrog": {
   "ats": "greenhouse",
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-14",
   "open": 4
  },
@@ -675,7 +675,7 @@
   "ats": "workday",
   "error": null,
   "last_ok": "2026-12-14",
-  "open": 0
+  "open": 1
  },
  "Samsara": {
   "ats": "greenhouse",
@@ -823,7 +823,7 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-14",
   "open": 0
  },
@@ -883,13 +883,13 @@
  },
  "Wells Fargo": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-14",
   "open": 1
  },
  "Wolters Kluwer": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-14",
   "open": 0
  },

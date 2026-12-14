@@ -621,13 +621,13 @@
  },
  "oracle_hcm:American Express:26016514": {
   "batch": [],
-  "closed": "2026-12-14",
+  "closed": null,
   "company": "American Express",
-  "first_seen": "2026-12-11",
+  "first_seen": "2026-12-14",
   "locations": "Gurugram, HR, India",
   "match": 0,
   "matched": [],
-  "posted": "2026-12-11",
+  "posted": "2026-12-14",
   "skills": [
    "Communication"
   ],
@@ -776,7 +776,7 @@
  },
  "smartrecruiters:Ixigo:744000166162589": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-14",
   "company": "Ixigo",
   "first_seen": "2026-12-09",
   "locations": "Gurugram, in",
@@ -1600,6 +1600,33 @@
   "tag": "Semiconductor",
   "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
+ },
+ "workday:Salesforce:JR337715": {
+  "batch": [
+   2028
+  ],
+  "closed": null,
+  "company": "Salesforce",
+  "first_seen": "2026-12-14",
+  "locations": "India - Bangalore; India - Hyderabad",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-14",
+  "skills": [
+   "Python",
+   "Java",
+   "C++",
+   "JavaScript",
+   "SQL",
+   "React",
+   "Angular",
+   "Vue"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting",
+  "tag": "Big Tech",
+  "title": "Summer 2027 Intern - Software Engineer",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715"
  },
  "workday:State Street:R-801914": {
   "batch": [],
@@ -2646,6 +2673,9 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578293"
  },
  "workday:Wells Fargo:R-571924": {
+  "batch": [
+   2028
+  ],
   "closed": null,
   "company": "Wells Fargo",
   "first_seen": "2026-12-14",
@@ -2653,6 +2683,12 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-14",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Wells Fargo is seeking a Intern Analyst Participate in formal internship program and workshops for low complexity initiatives within Internship Program",
   "tag": "Bank",
   "title": "2027 CIB Commercial Real Estate Internship Program – Early Careers​",
   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924"
