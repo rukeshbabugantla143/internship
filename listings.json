@@ -157,7 +157,7 @@
  },
  "eightfold:Microsoft:1970393557043380": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-15",
   "company": "Microsoft",
   "first_seen": "2026-12-06",
   "locations": "India, Multiple Locations, Multiple Locations",
@@ -195,6 +195,34 @@
   "tag": "Big Tech",
   "title": "AV Producer INTERN",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
+ },
+ "eightfold:PayPal:274924005687": {
+  "batch": [
+   2028,
+   2029
+  ],
+  "closed": null,
+  "company": "PayPal",
+  "first_seen": "2026-12-15",
+  "locations": "Chennai, Tamil Nadu, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-15",
+  "skills": [
+   "Python",
+   "R",
+   "SQL",
+   "Machine Learning",
+   "Algorithms",
+   "Tableau",
+   "Statistics",
+   "Security"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "What you need to know about the role: At PayPal (NASDAQ: PYPL), we believe that every person has the right to participate fully in the global economy.",
+  "tag": "Fintech",
+  "title": "Data Science Intern",
+  "url": "https://paypal.eightfold.ai/careers/job/274924005687"
  },
  "eightfold:Qualcomm:446719784824": {
   "batch": [],
@@ -275,7 +303,7 @@
  },
  "greenhouse:Groww:5049076101": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-15",
   "company": "Groww",
   "first_seen": "2026-12-06",
   "locations": "Bengaluru, India",
@@ -346,6 +374,27 @@
   "tag": "Big Tech",
   "title": "Software Engineer (UI) - Winter Intern",
   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
+ },
+ "greenhouse:Sigmoid:8713069002": {
+  "batch": [],
+  "closed": null,
+  "company": "Sigmoid",
+  "first_seen": "2026-12-15",
+  "locations": "Bengaluru, Karnataka, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-08-14",
+  "skills": [
+   "Python",
+   "Excel",
+   "Power BI",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Industrial Trainee - Finance & Accounting About the Company",
+  "tag": "AI",
+  "title": "Industrial Trainee - Finance & Accounting",
+  "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8713069002"
  },
  "greenhouse:Sigmoid:8974090002": {
   "batch": [],
@@ -757,7 +806,7 @@
  },
  "oracle_hcm:American Express:26017698": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-15",
   "company": "American Express",
   "first_seen": "2026-12-09",
   "locations": "Gurugram, HR, India",
@@ -975,7 +1024,7 @@
   "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Bengaluru-IND/Apprentice--Talent-Acquisition---People-Experience_23WD73769-1"
  },
  "workday:Baxter:JR-214634": {
-  "closed": null,
+  "closed": "2026-12-15",
   "company": "Baxter",
   "first_seen": "2026-12-09",
   "locations": "Bangalore, Karnataka",
@@ -1605,7 +1654,7 @@
   "batch": [
    2028
   ],
-  "closed": null,
+  "closed": "2026-12-15",
   "company": "Salesforce",
   "first_seen": "2026-12-14",
   "locations": "India - Bangalore; India - Hyderabad",
