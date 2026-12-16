@@ -109,8 +109,8 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-15",
+  "error": null,
+  "last_ok": "2026-12-16",
   "open": 0
  },
  "BlackRock": {
@@ -271,8 +271,8 @@
  },
  "Equifax": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-07",
+  "error": null,
+  "last_ok": "2026-12-16",
   "open": 0
  },
  "Ericsson": {
@@ -457,8 +457,8 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-15",
+  "error": null,
+  "last_ok": "2026-12-16",
   "open": 5
  },
  "Mastercard": {
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-16",
   "open": 3
  },
@@ -597,7 +597,7 @@
   "ats": "lever",
   "error": null,
   "last_ok": "2026-12-16",
-  "open": 10
+  "open": 9
  },
  "Philips": {
   "ats": "workday",
@@ -751,9 +751,9 @@
  },
  "Stryker": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-13",
-  "open": 2
+  "error": null,
+  "last_ok": "2026-12-16",
+  "open": 1
  },
  "Sumo Logic": {
   "ats": "greenhouse",
@@ -829,8 +829,8 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-08",
+  "error": null,
+  "last_ok": "2026-12-16",
   "open": 0
  },
  "Turing": {

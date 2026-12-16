@@ -617,7 +617,7 @@
  },
  "lever:Paytm:c6b86cd8-7f07-4469-992b-8968ed92739e": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "Paytm",
   "first_seen": "2026-12-06",
   "locations": "Gurugram, Haryana",
@@ -1674,13 +1674,13 @@
   "batch": [
    2028
   ],
-  "closed": "2026-12-15",
+  "closed": null,
   "company": "Salesforce",
-  "first_seen": "2026-12-14",
+  "first_seen": "2026-12-16",
   "locations": "India - Bangalore; India - Hyderabad",
   "match": 0,
   "matched": [],
-  "posted": "2026-12-14",
+  "posted": "2026-12-16",
   "skills": [
    "Python",
    "Java",
@@ -1699,7 +1699,7 @@
  },
  "workday:Salesforce:JR369932": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "Salesforce",
   "first_seen": "2026-12-16",
   "locations": "India - Bangalore",
@@ -2711,7 +2711,7 @@
  },
  "workday:Stryker:R578290": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "Stryker",
   "first_seen": "2026-12-06",
   "locations": "Gurugram, India",

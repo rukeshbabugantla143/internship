@@ -1,6 +1,6 @@
 # Tracker status
 
-**157 companies** · 98 OK · 59 failing · Updated 2026-12-16
+**157 companies** · 102 OK · 55 failing · Updated 2026-12-16
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
@@ -13,7 +13,6 @@
 | Applied Materials | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Autodesk | workday | ⚠️ blocked (429) | 2026-12-13 | 1 |
 | BMC Software | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Baxter | workday | ⚠️ blocked (429) | 2026-12-15 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | BrowserStack | workday | ⚠️ blocked (429) | 2026-12-14 | 0 |
@@ -24,7 +23,6 @@
 | Cisco | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Cohesity | workday | ⚠️ blocked (429) | 2026-12-15 | 0 |
 | Deutsche Bank | workday | ⚠️ blocked (429) | 2026-12-06 | 10 |
-| Equifax | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | F5 | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | Fidelity Investments | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | GE HealthCare | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
@@ -36,9 +34,9 @@
 | Invesco | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Johnson Controls | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | LSEG | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Marvell | workday | ⚠️ blocked (429) | 2026-12-15 | 5 |
 | Mastercard | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Micron | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Microsoft | eightfold | ⚠️ blocked (429) | 2026-12-16 | 3 |
 | Motorola Solutions | workday | ⚠️ blocked (429) | 2026-12-09 | 1 |
 | Northern Trust | workday | ⚠️ blocked (429) | 2026-12-13 | 0 |
 | Nvidia | workday | ⚠️ blocked (429) | 2026-12-06 | 1 |
@@ -51,12 +49,10 @@
 | Shell | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | Sprinklr | workday | ⚠️ blocked (429) | 2026-12-15 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
-| Stryker | workday | ⚠️ blocked (429) | 2026-12-13 | 2 |
 | Target | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Temenos | workday | ⚠️ blocked (429) | 2026-12-15 | 0 |
 | Thomson Reuters | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | TransUnion | workday | ⚠️ blocked (429) | 2026-12-14 | 0 |
-| Trimble | workday | ⚠️ blocked (429) | 2026-12-08 | 0 |
 | US Bank | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Unisys | workday | ⚠️ blocked (429) | 2026-12-08 | 0 |
 | Visa | workday | ⚠️ blocked (429) | 2026-12-13 | 0 |
@@ -72,6 +68,7 @@
 | Anthropic | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-16 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-16 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-16 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | CRED | lever | ✅ OK | 2026-12-16 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-16 | 0 |
@@ -88,6 +85,7 @@
 | Duolingo | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Eaton | eightfold | ✅ OK | 2026-12-16 | 5 |
 | Elastic | greenhouse | ✅ OK | 2026-12-16 | 0 |
+| Equifax | workday | ✅ OK | 2026-12-16 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-16 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -107,8 +105,8 @@
 | Jump Trading | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Kong | ashby | ✅ OK | 2026-12-16 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-16 | 0 |
+| Marvell | workday | ✅ OK | 2026-12-16 | 5 |
 | Meesho | lever | ✅ OK | 2026-12-16 | 0 |
-| Microsoft | eightfold | ✅ OK | 2026-12-16 | 3 |
 | Mindtickle | lever | ✅ OK | 2026-12-16 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -122,7 +120,7 @@
 | OpenAI | ashby | ✅ OK | 2026-12-16 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-16 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-16 | 1 |
-| Paytm | lever | ✅ OK | 2026-12-16 | 10 |
+| Paytm | lever | ✅ OK | 2026-12-16 | 9 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-16 | 0 |
 | Postman | workday | ✅ OK | 2026-12-16 | 0 |
@@ -141,6 +139,7 @@
 | Snowflake | ashby | ✅ OK | 2026-12-16 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Stripe | greenhouse | ✅ OK | 2026-12-16 | 0 |
+| Stryker | workday | ✅ OK | 2026-12-16 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-16 | 1 |
 | Tekion | ashby | ✅ OK | 2026-12-16 | 0 |
@@ -149,6 +148,7 @@
 | Thoughtworks | ashby | ✅ OK | 2026-12-16 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-16 | 1 |
+| Trimble | workday | ✅ OK | 2026-12-16 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-16 | 0 |

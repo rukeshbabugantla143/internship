@@ -4,5 +4,6 @@
 
 | Company | Role | Location | Apply | Posted | Closed |
 |---|---|---|---|---|---|
+| Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support | India - Bangalore | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-16 | 2026-12-16 |
 | Microsoft<br><sub>Big Tech</sub> | Security Research INTERN | India, Multiple Locations, Multiple Locations | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557043380) | 2026-10-23 | 2026-12-15 |
 | Ixigo<br><sub>Startup</sub> | Product Intern | Gurugram, in | [Apply](https://jobs.smartrecruiters.com/ixigo/744000166162589) | 2026-12-09 | 2026-12-14 |
