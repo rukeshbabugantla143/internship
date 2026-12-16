@@ -519,6 +519,26 @@
   "title": "Intern - Talent Acquisition",
   "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805"
  },
+ "lever:Paytm:572e7bf8-6a5b-4393-b550-f66fa409fb02": {
+  "batch": [],
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-16",
+  "locations": "Bengaluru, Karnataka",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-16",
+  "skills": [
+   "Generative AI",
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "As a Talent Acquisition Intern for Field Recruitment at Paytm, you will drive high-velocity frontline hiring across key South Indian markets.",
+  "tag": "Fintech",
+  "title": "Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)",
+  "url": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02"
+ },
  "lever:Paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c": {
   "batch": [],
   "closed": null,
@@ -1676,6 +1696,38 @@
   "tag": "Big Tech",
   "title": "Summer 2027 Intern - Software Engineer",
   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715"
+ },
+ "workday:Salesforce:JR369932": {
+  "batch": [],
+  "closed": null,
+  "company": "Salesforce",
+  "first_seen": "2026-12-16",
+  "locations": "India - Bangalore",
+  "match": 50,
+  "matched": [
+   "Python",
+   "JavaScript",
+   "SQL",
+   "Git",
+   "Generative AI",
+   "RAG"
+  ],
+  "posted": "2026-12-16",
+  "skills": [
+   "Python",
+   "JavaScript",
+   "SQL",
+   "Git",
+   "Generative AI",
+   "Salesforce",
+   "Communication",
+   "RAG"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are reimagining technical support for an AI-first world.",
+  "tag": "Big Tech",
+  "title": "Summer 2027 Intern- Technical Support",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
  },
  "workday:State Street:R-801914": {
   "batch": [],
