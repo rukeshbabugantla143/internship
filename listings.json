@@ -873,6 +873,48 @@
   "title": "Product Intern",
   "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
  },
+ "smartrecruiters:PhonePe:1000000000008812": {
+  "batch": [],
+  "closed": null,
+  "company": "PhonePe",
+  "first_seen": "2026-12-17",
+  "locations": "Bengaluru, in",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-17",
+  "skills": [
+   "Figma",
+   "Android",
+   "iOS"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are looking for curious, empathetic, and detail-oriented Product Design Interns with a strong foundation in user experience and interface design principles, and an interest in solving complex real-world problems at scale.",
+  "tag": "Fintech",
+  "title": "Product Design Intern",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
+ },
+ "smartrecruiters:PhonePe:1000000000008818": {
+  "batch": [],
+  "closed": null,
+  "company": "PhonePe",
+  "first_seen": "2026-12-17",
+  "locations": "Bengaluru, in",
+  "match": 10,
+  "matched": [
+   "Generative AI"
+  ],
+  "posted": "2026-12-17",
+  "skills": [
+   "Generative AI",
+   "Figma",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are looking for a curious, creative and detail-oriented Visual Design Intern with a strong foundation in design principles and an interest in exploring various facets of communication design.",
+  "tag": "Fintech",
+  "title": "Visual Design Intern",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
+ },
  "smartrecruiters:Swiggy:6000000001576673": {
   "batch": [],
   "closed": null,
