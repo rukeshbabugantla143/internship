@@ -1491,6 +1491,41 @@
   "title": "Talent Branding Intern",
   "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
  },
+ "workday:Guidewire:15564": {
+  "batch": [],
+  "closed": null,
+  "company": "Guidewire",
+  "first_seen": "2026-12-18",
+  "locations": "India - Bangalore",
+  "match": 10,
+  "matched": [
+   "C"
+  ],
+  "posted": "2026-12-18",
+  "skills": [
+   "C",
+   "R",
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Guidewire Marketplace content must maintain compatibility with supported Guidewire Cloud Platform releases.",
+  "tag": "SaaS",
+  "title": "Release Compliance Intern",
+  "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Release-Compliance-Intern_JR_15564"
+ },
+ "workday:Guidewire:15569": {
+  "closed": null,
+  "company": "Guidewire",
+  "first_seen": "2026-12-18",
+  "locations": "India - Bangalore",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-18",
+  "tag": "SaaS",
+  "title": "Marketplace and Technology Alliance Operations Intern",
+  "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
+ },
  "workday:HP:3169164-1": {
   "batch": [],
   "closed": null,
@@ -1694,13 +1729,33 @@
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
  },
  "workday:Motorola Solutions:R69256": {
+  "batch": [],
   "closed": null,
   "company": "Motorola Solutions",
   "first_seen": "2026-12-17",
   "locations": "Bangalore offsite, India",
-  "match": 50,
-  "matched": [],
+  "match": 100,
+  "matched": [
+   "Python",
+   "AWS",
+   "Azure",
+   "Machine Learning",
+   "Pandas",
+   "NumPy"
+  ],
   "posted": "2026-12-17",
+  "skills": [
+   "Python",
+   "R",
+   "AWS",
+   "Azure",
+   "GCP",
+   "Machine Learning",
+   "Pandas",
+   "NumPy"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "AI Agent Development: Experiment with agentic frameworks and tools to design, build, and test simple autonomous AI agents capable of performing multi-step tasks and workflows.",
   "tag": "Big Tech",
   "title": "GenAI & Machine Learning Intern",
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256"
@@ -1762,6 +1817,9 @@
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551"
  },
  "workday:Motorola Solutions:R69626": {
+  "batch": [
+   2026
+  ],
   "closed": null,
   "company": "Motorola Solutions",
   "first_seen": "2026-12-17",
@@ -1769,6 +1827,15 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-17",
+  "skills": [
+   "Python",
+   "Java",
+   "Security",
+   "Salesforce",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Unlock your potential with our elite, paid internship program, specifically designed for full-time post-secondary students who will be returning to their studies after the 6-month duration.",
   "tag": "Big Tech",
   "title": "Sales Cloud Intern",
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626"

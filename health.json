@@ -7,8 +7,8 @@
  },
  "Abbott": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-15",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Accenture": {
@@ -55,8 +55,8 @@
  },
  "Ameriprise Financial": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-15",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Amplitude": {
@@ -67,8 +67,8 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 1
  },
  "Anthropic": {
@@ -109,8 +109,8 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-16",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "BlackRock": {
@@ -193,8 +193,8 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Coinbase": {
@@ -355,9 +355,9 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
-  "open": 1
+  "error": null,
+  "last_ok": "2026-12-18",
+  "open": 3
  },
  "HP": {
   "ats": "workday",
@@ -457,8 +457,8 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 5
  },
  "Mastercard": {
@@ -727,8 +727,8 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-15",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Squarepoint Capital": {
@@ -823,8 +823,8 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Trimble": {
@@ -847,8 +847,8 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Uber": {
@@ -871,8 +871,8 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Waymo": {
@@ -907,8 +907,8 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Zeta": {
