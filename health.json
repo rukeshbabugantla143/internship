@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-17",
   "open": 1
  },
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-17",
   "open": 0
  },
@@ -631,7 +631,7 @@
  },
  "Qualcomm": {
   "ats": "eightfold",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-17",
   "open": 3
  },
@@ -657,7 +657,7 @@
   "ats": "greenhouse",
   "error": null,
   "last_ok": "2026-12-17",
-  "open": 2
+  "open": 1
  },
  "S&P Global": {
   "ats": "workday",
@@ -829,7 +829,7 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-17",
   "open": 0
  },
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-17",
   "open": 0
  },
