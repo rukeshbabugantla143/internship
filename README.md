@@ -2,10 +2,12 @@
 
 Auto-updated from company career pages.
 
-**10 open** · Updated 2026-12-16 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**12 open** · Updated 2026-12-17 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
+| Motorola Solutions<br><sub>Big Tech</sub> | GenAI & Machine Learning Intern | Bangalore offsite, India | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256) | 2026-12-17 |
+| Motorola Solutions<br><sub>Big Tech</sub> | Internship for Oracle CPQ Cloud | Bangalore offsite, India | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490) | 2026-12-17 |
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern_2027_SW | Hyderabad, Telangāna, India | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | 2026-12-10 |
 | GE HealthCare<br><sub>Industrial</sub> | Research Intern - AI | IND19-01-Bengaluru-EPIP 122 (Phase II) | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1) | 2026-12-06 |
 | HP<br><sub>Big Tech</sub> | College Intern - Technical | Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India; Gurugram, Haryana, India | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1) | 2026-12-06 |

@@ -790,7 +790,7 @@
  },
  "oracle_hcm:American Express:26017421": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-17",
   "company": "American Express",
   "first_seen": "2026-12-14",
   "locations": "Gurugram, HR, India",
@@ -808,7 +808,7 @@
  },
  "oracle_hcm:American Express:26017437": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-17",
   "company": "American Express",
   "first_seen": "2026-12-14",
   "locations": "Gurugram, HR, India",
@@ -1004,8 +1004,29 @@
   "title": "Internship - Flight Physics",
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608"
  },
- "workday:Analog Devices:R269140": {
+ "workday:Analog Devices:R269128": {
+  "batch": [],
   "closed": null,
+  "company": "Analog Devices",
+  "first_seen": "2026-12-17",
+  "locations": "India, Bangalore, Nova",
+  "match": 10,
+  "matched": [
+   "C"
+  ],
+  "posted": "2026-12-17",
+  "skills": [
+   "C",
+   "Security"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you intellectually and professionally?",
+  "tag": "Semiconductor",
+  "title": "Design Evaluation Intern",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128"
+ },
+ "workday:Analog Devices:R269140": {
+  "closed": "2026-12-17",
   "company": "Analog Devices",
   "first_seen": "2026-12-09",
   "locations": "India, Bangalore, Nova",
@@ -1054,6 +1075,33 @@
   "tag": "Industrial",
   "title": "Apprentice Trainee",
   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634"
+ },
+ "workday:Cadence:R56629": {
+  "batch": [],
+  "closed": null,
+  "company": "Cadence",
+  "first_seen": "2026-12-17",
+  "locations": "BANGALORE",
+  "match": 40,
+  "matched": [
+   "Python",
+   "C++",
+   "C",
+   "Linux"
+  ],
+  "posted": "2026-12-17",
+  "skills": [
+   "Python",
+   "C++",
+   "C",
+   "Linux",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "• Support and maintain CAD environments for multiple VLSI design customers. • Set up project workspaces and validate end-to-end design flow functionality. • Troubleshoot CAD environment issues and provide effective solutions to customers.",
+  "tag": "Semiconductor",
+  "title": "Intern-CST",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
  },
  "workday:Deutsche Bank:R0357981": {
   "batch": [],
@@ -1603,6 +1651,86 @@
   "title": "Research Intern (PhD), Autonomous Infrastructure and Telemetry",
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
  },
+ "workday:Motorola Solutions:R69256": {
+  "closed": null,
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-17",
+  "locations": "Bangalore offsite, India",
+  "match": 50,
+  "matched": [],
+  "posted": "2026-12-17",
+  "tag": "Big Tech",
+  "title": "GenAI & Machine Learning Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256"
+ },
+ "workday:Motorola Solutions:R69295": {
+  "batch": [],
+  "closed": null,
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-17",
+  "locations": "Bangalore offsite, India",
+  "match": 40,
+  "matched": [
+   "Python",
+   "PostgreSQL",
+   "Docker",
+   "Linux"
+  ],
+  "posted": "2026-12-17",
+  "skills": [
+   "Python",
+   "PostgreSQL",
+   "Flask",
+   "Docker",
+   "Kubernetes",
+   "Linux"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Hands-on experience in Linux Administration/Operation Hands-on experience in Database Administration - Oracle/MSSQL Expert in Python and Python Flask framework. Have a desire to deepen your knowledge in current technologies as well as learn new ones.",
+  "tag": "Big Tech",
+  "title": "Internship Trainee - Data Infrastructure",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295"
+ },
+ "workday:Motorola Solutions:R69490": {
+  "batch": [],
+  "closed": null,
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-17",
+  "locations": "Bangalore offsite, India",
+  "match": 50,
+  "matched": [],
+  "posted": "2026-12-17",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "As a Configure Pricing Quoting (CPQ) Developer, you are a key member of Motorola Solutions’ IT Global Sales team building next generation sales quoting experiences on our global CPQ platforms.",
+  "tag": "Big Tech",
+  "title": "Internship for Oracle CPQ Cloud",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490"
+ },
+ "workday:Motorola Solutions:R69551": {
+  "closed": null,
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-17",
+  "locations": "Bangalore offsite, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-17",
+  "tag": "Big Tech",
+  "title": "Business Analyst - Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551"
+ },
+ "workday:Motorola Solutions:R69626": {
+  "closed": null,
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-17",
+  "locations": "Bangalore offsite, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-17",
+  "tag": "Big Tech",
+  "title": "Sales Cloud Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626"
+ },
  "workday:Motorola Solutions:R69750": {
   "batch": [],
   "closed": null,
@@ -1618,6 +1746,22 @@
   "tag": "Big Tech",
   "title": "Finance Intern",
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750"
+ },
+ "workday:Motorola Solutions:R71591": {
+  "batch": [],
+  "closed": null,
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-17",
+  "locations": "Bangalore, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-17",
+  "skills": [],
+  "stipend": "Not mentioned",
+  "summary": "Integrate effectively into a multidisciplinary group that includes cognitive and behavioral scientists, interaction designers, and human factors engineers and deliver to strict deadlines in a fast-paced environment.",
+  "tag": "Big Tech",
+  "title": "Industrial Design Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591"
  },
  "workday:Northern Trust:R165057": {
   "batch": [
