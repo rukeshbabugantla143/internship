@@ -49,13 +49,13 @@
  },
  "American Express": {
   "ats": "oracle_hcm",
-  "error": null,
+  "error": "TimeoutError: The read operation timed out",
   "last_ok": "2026-12-18",
   "open": 2
  },
  "Ameriprise Financial": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 1
  },
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -163,7 +163,7 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -183,7 +183,7 @@
   "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-18",
-  "open": 0
+  "open": 1
  },
  "Cockroach Labs": {
   "ats": "greenhouse",
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -751,7 +751,7 @@
  },
  "Stryker": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 1
  },
@@ -889,7 +889,7 @@
  },
  "Wolters Kluwer": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },

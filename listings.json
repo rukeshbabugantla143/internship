@@ -18,6 +18,33 @@
   "title": "Young Apprentice - C00",
   "url": "https://citi.eightfold.ai/careers/job/859038123515"
  },
+ "eightfold:Citi:859038859353": {
+  "batch": [
+   2022,
+   2026
+  ],
+  "closed": null,
+  "company": "Citi",
+  "first_seen": "2026-12-18",
+  "locations": "GURUGRAM, Haryāna, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-18",
+  "skills": [
+   "Python",
+   "SQL",
+   "Hadoop",
+   "Excel",
+   "Tableau",
+   "Communication",
+   "Data Visualization"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "• Technical Expertise - Expertise in data visualization, cleaning, dashboarding & process automation • Analyzes external and internal customer data using Hive, Python, Excel etc. to identify areas of opportunity across bank customer lifecycle.",
+  "tag": "Bank",
+  "title": "Young Apprentice - C00 - Gurugram",
+  "url": "https://citi.eightfold.ai/careers/job/859038859353"
+ },
  "eightfold:Eaton:687239705382": {
   "batch": [],
   "closed": null,
