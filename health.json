@@ -7,7 +7,7 @@
  },
  "Abbott": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -55,7 +55,7 @@
  },
  "Ameriprise Financial": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 1
  },
@@ -157,14 +157,14 @@
  },
  "Caterpillar": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-14",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Ciena": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-15",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Cigna": {
@@ -289,8 +289,8 @@
  },
  "Fidelity Investments": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Figma": {
@@ -355,7 +355,7 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 3
  },
@@ -457,7 +457,7 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 5
  },
@@ -511,9 +511,9 @@
  },
  "Motorola Solutions": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
-  "open": 7
+  "error": null,
+  "last_ok": "2026-12-18",
+  "open": 4
  },
  "Navan": {
   "ats": "greenhouse",
@@ -649,8 +649,8 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-07",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Rubrik": {
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -823,7 +823,7 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -847,7 +847,7 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },

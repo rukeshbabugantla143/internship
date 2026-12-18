@@ -1515,6 +1515,7 @@
   "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Release-Compliance-Intern_JR_15564"
  },
  "workday:Guidewire:15569": {
+  "batch": [],
   "closed": null,
   "company": "Guidewire",
   "first_seen": "2026-12-18",
@@ -1522,6 +1523,14 @@
   "match": 0,
   "matched": [],
   "posted": "2026-12-18",
+  "skills": [
+   "C",
+   "R",
+   "Salesforce",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Help partners access and use the Salesforce-based Partner Portal by responding to requests, troubleshooting access, and processing permissions updates.",
   "tag": "SaaS",
   "title": "Marketplace and Technology Alliance Operations Intern",
   "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
@@ -1762,7 +1771,7 @@
  },
  "workday:Motorola Solutions:R69295": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-18",
   "company": "Motorola Solutions",
   "first_seen": "2026-12-17",
   "locations": "Bangalore offsite, India",
@@ -1790,7 +1799,7 @@
  },
  "workday:Motorola Solutions:R69490": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-18",
   "company": "Motorola Solutions",
   "first_seen": "2026-12-17",
   "locations": "Bangalore offsite, India",
@@ -1805,7 +1814,7 @@
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490"
  },
  "workday:Motorola Solutions:R69551": {
-  "closed": null,
+  "closed": "2026-12-18",
   "company": "Motorola Solutions",
   "first_seen": "2026-12-17",
   "locations": "Bangalore offsite, India",

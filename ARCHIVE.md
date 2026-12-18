@@ -4,6 +4,7 @@
 
 | Company | Role | Location | Apply | Posted | Closed |
 |---|---|---|---|---|---|
+| Motorola Solutions<br><sub>Big Tech</sub> | Internship for Oracle CPQ Cloud | Bangalore offsite, India | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490) | 2026-12-17 | 2026-12-18 |
 | Rubrik<br><sub>Big Tech</sub> | Software Engineer (UI) - Winter Intern | Bangalore | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | 2026-11-26 | 2026-12-17 |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support | India - Bangalore | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-16 | 2026-12-16 |
 | Microsoft<br><sub>Big Tech</sub> | Security Research INTERN | India, Multiple Locations, Multiple Locations | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557043380) | 2026-10-23 | 2026-12-15 |
