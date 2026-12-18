@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 2
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -145,7 +145,7 @@
  },
  "Cadence": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 1
  },
@@ -169,7 +169,7 @@
  },
  "Cigna": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -355,7 +355,7 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 3
  },
@@ -457,7 +457,7 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 5
  },
@@ -667,8 +667,8 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-11",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Salesforce": {
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },

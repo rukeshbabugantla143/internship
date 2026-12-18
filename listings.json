@@ -1122,13 +1122,22 @@
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608"
  },
  "workday:Analog Devices:R269117": {
+  "batch": [],
   "closed": null,
   "company": "Analog Devices",
   "first_seen": "2026-12-19",
   "locations": "India, Bangalore, Nova",
-  "match": 0,
-  "matched": [],
+  "match": 10,
+  "matched": [
+   "C"
+  ],
   "posted": "2026-12-19",
+  "skills": [
+   "C",
+   "Security"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you intellectually and professionally?",
   "tag": "Semiconductor",
   "title": "Embedded Intern",
   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
