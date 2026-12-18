@@ -346,6 +346,36 @@
   "title": "Content - Intern",
   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101"
  },
+ "greenhouse:Rubrik:8166537": {
+  "batch": [
+   2027
+  ],
+  "closed": null,
+  "company": "Rubrik",
+  "first_seen": "2026-12-19",
+  "locations": "Bangalore",
+  "match": 90,
+  "matched": [
+   "Python",
+   "Java",
+   "C++",
+   "C"
+  ],
+  "posted": "2026-09-06",
+  "skills": [
+   "Python",
+   "Java",
+   "C++",
+   "C",
+   "Scala",
+   "Security"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Identify and solve bottlenecks within our software stack by Design, develop, test, deploy, maintain, and improve the software. Manage individual project priorities, deadlines, and deliverables with your technical expertise.",
+  "tag": "Big Tech",
+  "title": "Software Engineer (CPD) - Winter Intern",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
+ },
  "greenhouse:Rubrik:8345283": {
   "batch": [
    2027
@@ -835,13 +865,13 @@
  },
  "oracle_hcm:American Express:26017421": {
   "batch": [],
-  "closed": "2026-12-17",
+  "closed": null,
   "company": "American Express",
-  "first_seen": "2026-12-14",
+  "first_seen": "2026-12-19",
   "locations": "Gurugram, HR, India",
   "match": 0,
   "matched": [],
-  "posted": "2026-12-13",
+  "posted": "2026-12-18",
   "skills": [
    "Communication"
   ],
@@ -1090,6 +1120,18 @@
   "tag": "Industrial",
   "title": "Internship - Flight Physics",
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608"
+ },
+ "workday:Analog Devices:R269117": {
+  "closed": null,
+  "company": "Analog Devices",
+  "first_seen": "2026-12-19",
+  "locations": "India, Bangalore, Nova",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-19",
+  "tag": "Semiconductor",
+  "title": "Embedded Intern",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
  },
  "workday:Analog Devices:R269128": {
   "batch": [],

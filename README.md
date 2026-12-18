@@ -2,7 +2,7 @@
 
 Auto-updated from company career pages.
 
-**9 open** · Updated 2026-12-18 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**10 open** · Updated 2026-12-19 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
@@ -15,3 +15,4 @@ Auto-updated from company career pages.
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 2026-11-26 |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 2026-11-26 |
 | Microsoft<br><sub>Big Tech</sub> | Applied Sciences INTERN | India, Multiple Locations, Multiple Locations | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | 2026-11-23 |
+| Rubrik<br><sub>Big Tech</sub> | Software Engineer (CPD) - Winter Intern | Bangalore | [Apply](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | 2026-09-06 |
