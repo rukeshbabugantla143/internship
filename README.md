@@ -2,7 +2,7 @@
 
 Auto-updated from company career pages.
 
-**10 open** · Updated 2026-12-18 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**9 open** · Updated 2026-12-18 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
@@ -15,4 +15,3 @@ Auto-updated from company career pages.
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 2026-11-26 |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 2026-11-26 |
 | Microsoft<br><sub>Big Tech</sub> | Applied Sciences INTERN | India, Multiple Locations, Multiple Locations | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | 2026-11-23 |
-| Hevo Data<br><sub>SaaS</sub> | Associate Software Development Engineer (SDE) Intern | Bangalore, India | [Apply](https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a) | 2026-09-21 |

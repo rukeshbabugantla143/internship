@@ -55,7 +55,7 @@
  },
  "Ameriprise Financial": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-18",
   "open": 1
  },
@@ -133,8 +133,8 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "CRED": {
@@ -157,7 +157,7 @@
  },
  "Caterpillar": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -283,13 +283,13 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Fidelity Investments": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -369,7 +369,7 @@
   "ats": "lever",
   "error": null,
   "last_ok": "2026-12-18",
-  "open": 1
+  "open": 0
  },
  "Hewlett Packard Enterprise": {
   "ats": "workday",
@@ -511,7 +511,7 @@
  },
  "Motorola Solutions": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 4
  },
@@ -597,7 +597,7 @@
   "ats": "lever",
   "error": null,
   "last_ok": "2026-12-18",
-  "open": 9
+  "open": 10
  },
  "Philips": {
   "ats": "workday",
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -751,8 +751,8 @@
  },
  "Stryker": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-16",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 1
  },
  "Sumo Logic": {
@@ -889,8 +889,8 @@
  },
  "Wolters Kluwer": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-14",
+  "error": null,
+  "last_ok": "2026-12-18",
   "open": 0
  },
  "Workday": {
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },

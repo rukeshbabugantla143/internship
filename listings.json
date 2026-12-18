@@ -435,7 +435,7 @@
  },
  "lever:Hevo Data:993a3ed3-3014-432f-b0f4-28d300d58d9a": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-18",
   "company": "Hevo Data",
   "first_seen": "2026-12-06",
   "locations": "Bangalore, India",
@@ -668,6 +668,24 @@
   "tag": "Fintech",
   "title": "Learning Experience Design Intern",
   "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
+ },
+ "lever:Paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba": {
+  "batch": [],
+  "closed": null,
+  "company": "Paytm",
+  "first_seen": "2026-12-18",
+  "locations": "Mumbai, Maharashtra; Bangalore, Karnataka",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-18",
+  "skills": [
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "We are looking for enthusiastic and driven MBA graduates or students currently pursuing an MBA to join our team as Business Growth Interns.",
+  "tag": "Fintech",
+  "title": "Intern - Business Growth(Broking) - Paytm Money",
+  "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba"
  },
  "lever:Zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2": {
   "batch": [],
