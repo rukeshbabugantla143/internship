@@ -7,7 +7,7 @@
  },
  "Abbott": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -37,7 +37,7 @@
  },
  "Airbus": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
   "open": 5
  },
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -157,8 +157,8 @@
  },
  "Caterpillar": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Ciena": {
@@ -175,7 +175,7 @@
  },
  "Cisco": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -241,7 +241,7 @@
  },
  "Deutsche Bank": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
   "open": 10
  },
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -355,7 +355,7 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 3
  },
@@ -373,7 +373,7 @@
  },
  "Hewlett Packard Enterprise": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
   "open": 2
  },
@@ -445,7 +445,7 @@
  },
  "LSEG": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 3
  },
@@ -535,8 +535,8 @@
  },
  "Northern Trust": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-13",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Notion": {
@@ -547,7 +547,7 @@
  },
  "Nvidia": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-06",
   "open": 1
  },
@@ -823,13 +823,13 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Trimble": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -859,8 +859,8 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Vercel": {
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "error": "blocked (429)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -889,8 +889,8 @@
  },
  "Wolters Kluwer": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Workday": {
