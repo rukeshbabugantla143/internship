@@ -1,6 +1,6 @@
 # Tracker status
 
-**157 companies** · 97 OK · 60 failing · Updated 2026-12-19
+**157 companies** · 98 OK · 59 failing · Updated 2026-12-19
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
@@ -16,7 +16,6 @@
 | Baxter | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| BrowserStack | workday | ⚠️ blocked (429) | 2026-12-19 | 0 |
 | Cadence | workday | ⚠️ blocked (429) | 2026-12-19 | 1 |
 | Caterpillar | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | Ciena | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
@@ -48,12 +47,12 @@
 | Philips | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Rockwell Automation | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | S&P Global | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Sabre | workday | ⚠️ blocked (429) | 2026-12-19 | 0 |
 | Shell | workday | ⚠️ blocked (429) | 2026-12-07 | 0 |
 | Sprinklr | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
 | Stryker | workday | ⚠️ blocked (429) | 2026-12-18 | 1 |
 | Target | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Temenos | workday | ⚠️ blocked (429) | 2026-12-19 | 0 |
 | Thomson Reuters | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | TransUnion | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | Trimble | workday | ⚠️ blocked (429) | 2026-12-17 | 0 |
@@ -74,6 +73,7 @@
 | Anyscale | ashby | ✅ OK | 2026-12-19 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-19 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-19 | 0 |
+| BrowserStack | workday | ✅ OK | 2026-12-19 | 0 |
 | CRED | lever | ✅ OK | 2026-12-19 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-19 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-19 | 1 |
@@ -131,7 +131,6 @@
 | Razorpay | greenhouse | ✅ OK | 2026-12-19 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-19 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-19 | 2 |
-| Sabre | workday | ✅ OK | 2026-12-19 | 0 |
 | Salesforce | workday | ✅ OK | 2026-12-19 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-19 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-19 | 0 |
@@ -145,6 +144,7 @@
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-19 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-19 | 1 |
 | Tekion | ashby | ✅ OK | 2026-12-19 | 0 |
+| Temenos | workday | ✅ OK | 2026-12-19 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-19 | 0 |
 | Texas Instruments | oracle_hcm | ✅ OK | 2026-12-19 | 0 |
 | Thoughtworks | ashby | ✅ OK | 2026-12-19 | 0 |
