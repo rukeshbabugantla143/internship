@@ -67,8 +67,8 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-19",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 2
  },
  "Anthropic": {
@@ -133,8 +133,8 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-19",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "CRED": {
@@ -157,7 +157,7 @@
  },
  "Caterpillar": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -289,7 +289,7 @@
  },
  "Fidelity Investments": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -649,8 +649,8 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "Rubrik": {
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -751,8 +751,8 @@
  },
  "Stryker": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 1
  },
  "Sumo Logic": {
@@ -823,7 +823,7 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
