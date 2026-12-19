@@ -7,7 +7,7 @@
  },
  "Abbott": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -37,7 +37,7 @@
  },
  "Airbus": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 5
  },
@@ -109,8 +109,8 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "BlackRock": {
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -175,7 +175,7 @@
  },
  "Cisco": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -241,7 +241,7 @@
  },
  "Deutsche Bank": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 10
  },
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -355,7 +355,7 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-19",
   "open": 3
  },
@@ -373,7 +373,7 @@
  },
  "Hewlett Packard Enterprise": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 2
  },
@@ -421,8 +421,8 @@
  },
  "JPMorgan Chase": {
   "ats": "oracle_hcm",
-  "error": "HTTPError: HTTP Error 302: Moved Temporarily",
-  "last_ok": "2026-12-16",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Johnson Controls": {
@@ -445,7 +445,7 @@
  },
  "LSEG": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -547,7 +547,7 @@
  },
  "Nvidia": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 1
  },
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-19",
   "open": 0
  },
@@ -829,8 +829,8 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-17",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Turing": {
@@ -859,7 +859,7 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-17",
   "open": 0
  },
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-18",
   "open": 0
  },
@@ -907,8 +907,8 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-19",
   "open": 0
  },
  "Zeta": {
