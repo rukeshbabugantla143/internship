@@ -97,7 +97,7 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-20",
   "open": 1
  },
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -163,8 +163,8 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "Cigna": {
@@ -511,9 +511,9 @@
  },
  "Motorola Solutions": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
-  "open": 4
+  "error": null,
+  "last_ok": "2026-12-20",
+  "open": 2
  },
  "Navan": {
   "ats": "greenhouse",
@@ -703,8 +703,8 @@
  },
  "Shell": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-07",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "SigNoz": {
@@ -823,13 +823,13 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
  "Trimble": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -847,8 +847,8 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "Uber": {
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-20",
   "open": 0
  },
