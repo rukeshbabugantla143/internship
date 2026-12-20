@@ -97,7 +97,7 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 1
  },
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -163,7 +163,7 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -289,7 +289,7 @@
  },
  "Fidelity Investments": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -511,7 +511,7 @@
  },
  "Motorola Solutions": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 2
  },
@@ -703,7 +703,7 @@
  },
  "Shell": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -847,7 +847,7 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
