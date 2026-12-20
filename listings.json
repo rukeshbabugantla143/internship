@@ -2089,7 +2089,7 @@
  },
  "workday:State Street:R-801914": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-21",
   "company": "State Street",
   "first_seen": "2026-12-06",
   "locations": "Bangalore, India",
@@ -2107,7 +2107,7 @@
  },
  "workday:State Street:R-801916": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-21",
   "company": "State Street",
   "first_seen": "2026-12-06",
   "locations": "Bangalore, India",
@@ -3135,7 +3135,7 @@
   "batch": [
    2028
   ],
-  "closed": null,
+  "closed": "2026-12-21",
   "company": "Wells Fargo",
   "first_seen": "2026-12-14",
   "locations": "Bengaluru, India; Hyderabad, India",
