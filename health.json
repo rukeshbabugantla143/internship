@@ -19,8 +19,8 @@
  },
  "Adobe": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-13",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 1
  },
  "Agoda": {
@@ -97,8 +97,8 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-13",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 1
  },
  "BMC Software": {
@@ -109,8 +109,8 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-19",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "BlackRock": {
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -193,8 +193,8 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-19",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "Coinbase": {
@@ -271,8 +271,8 @@
  },
  "Equifax": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-16",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "Ericsson": {
@@ -457,8 +457,8 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-19",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 5
  },
  "Mastercard": {
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 3
  },
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -667,7 +667,7 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-20",
   "open": 0
  },
@@ -829,8 +829,8 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-19",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "Turing": {
@@ -871,8 +871,8 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-18",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "Waymo": {
@@ -907,8 +907,8 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-19",
+  "error": null,
+  "last_ok": "2026-12-20",
   "open": 0
  },
  "Zeta": {
