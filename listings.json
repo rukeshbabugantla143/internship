@@ -786,7 +786,7 @@
  },
  "oracle_hcm:American Express:26016514": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-22",
   "company": "American Express",
   "first_seen": "2026-12-14",
   "locations": "Gurugram, HR, India",
