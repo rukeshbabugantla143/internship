@@ -19,8 +19,8 @@
  },
  "Adobe": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-20",
+  "error": null,
+  "last_ok": "2026-12-21",
   "open": 1
  },
  "Agoda": {
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-21",
   "open": 0
  },
@@ -597,7 +597,7 @@
   "ats": "lever",
   "error": null,
   "last_ok": "2026-12-21",
-  "open": 11
+  "open": 9
  },
  "Philips": {
   "ats": "workday",
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-21",
   "open": 0
  },

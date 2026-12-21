@@ -674,7 +674,7 @@
  },
  "lever:Paytm:b5603813-c0a1-443a-8905-580b81b74afc": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-21",
   "company": "Paytm",
   "first_seen": "2026-12-21",
   "locations": "Noida, Uttar Pradesh",
@@ -714,7 +714,7 @@
  },
  "lever:Paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-21",
   "company": "Paytm",
   "first_seen": "2026-12-10",
   "locations": "Noida, Uttar Pradesh",

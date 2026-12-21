@@ -1,12 +1,11 @@
 # Tracker status
 
-**157 companies** · 100 OK · 57 failing · Updated 2026-12-21
+**157 companies** · 99 OK · 58 failing · Updated 2026-12-21
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
 | Abbott | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | Accenture | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Adobe | workday | ⚠️ blocked (429) | 2026-12-20 | 1 |
 | Airbus | workday | ⚠️ blocked (429) | 2026-12-06 | 5 |
 | Ameriprise Financial | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | Analog Devices | workday | ⚠️ blocked (429) | 2026-12-20 | 2 |
@@ -22,6 +21,7 @@
 | Ciena | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
 | Cigna | workday | ⚠️ blocked (429) | 2026-12-19 | 0 |
 | Cisco | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Cohesity | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
 | Deutsche Bank | workday | ⚠️ blocked (429) | 2026-12-06 | 10 |
 | Equifax | workday | ⚠️ blocked (429) | 2026-12-20 | 0 |
 | F5 | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
@@ -48,6 +48,7 @@
 | S&P Global | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
 | Sabre | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
 | Shell | workday | ⚠️ blocked (429) | 2026-12-20 | 0 |
+| Sprinklr | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
 | Stryker | workday | ⚠️ blocked (429) | 2026-12-21 | 1 |
 | Target | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
@@ -62,6 +63,7 @@
 | Wolters Kluwer | workday | ⚠️ blocked (429) | 2026-12-19 | 0 |
 | Workday | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
+| Adobe | workday | ✅ OK | 2026-12-21 | 1 |
 | Agoda | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
@@ -75,7 +77,6 @@
 | Capital One | workday | ✅ OK | 2026-12-21 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-21 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-21 | 0 |
-| Cohesity | workday | ✅ OK | 2026-12-21 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Commvault | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Contentstack | greenhouse | ✅ OK | 2026-12-21 | 0 |
@@ -121,7 +122,7 @@
 | OpenAI | ashby | ✅ OK | 2026-12-21 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-21 | 1 |
-| Paytm | lever | ✅ OK | 2026-12-21 | 11 |
+| Paytm | lever | ✅ OK | 2026-12-21 | 9 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-21 | 2 |
 | Plane | ashby | ✅ OK | 2026-12-21 | 0 |
 | Postman | workday | ✅ OK | 2026-12-21 | 0 |
@@ -138,7 +139,6 @@
 | SigNoz | ashby | ✅ OK | 2026-12-21 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-21 | 1 |
 | Snowflake | ashby | ✅ OK | 2026-12-21 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-21 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Stripe | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-21 | 0 |
