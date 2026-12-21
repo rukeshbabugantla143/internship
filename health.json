@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-21",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-21",
   "open": 0
  },
@@ -597,7 +597,7 @@
   "ats": "lever",
   "error": null,
   "last_ok": "2026-12-21",
-  "open": 10
+  "open": 11
  },
  "Philips": {
   "ats": "workday",
@@ -667,7 +667,7 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-21",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-21",
   "open": 0
  },
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-21",
   "open": 0
  },
