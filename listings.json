@@ -944,7 +944,7 @@
  },
  "oracle_hcm:American Express:26017421": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-23",
   "company": "American Express",
   "first_seen": "2026-12-19",
   "locations": "Gurugram, HR, India",
@@ -1712,7 +1712,7 @@
  },
  "workday:HP:3169164-1": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-23",
   "company": "HP",
   "first_seen": "2026-12-06",
   "locations": "Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India; Gurugram, Haryana, India",
@@ -1728,7 +1728,7 @@
  },
  "workday:HP:UNI4884-1": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-23",
   "company": "HP",
   "first_seen": "2026-12-06",
   "locations": "Bengaluru, Karnātaka, India",
@@ -2136,7 +2136,7 @@
  },
  "workday:Salesforce:JR369932": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-23",
   "company": "Salesforce",
   "first_seen": "2026-12-22",
   "locations": "India - Bangalore",
