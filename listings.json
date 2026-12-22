@@ -251,6 +251,64 @@
   "title": "Data Science Intern",
   "url": "https://paypal.eightfold.ai/careers/job/274924005687"
  },
+ "eightfold:PayPal:274924182109": {
+  "batch": [
+   2028
+  ],
+  "closed": null,
+  "company": "PayPal",
+  "first_seen": "2026-12-22",
+  "locations": "Bangalore, Karnataka, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-22",
+  "skills": [
+   "Python",
+   "Linux",
+   "Git",
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Cybersecurity Intern – Product & AI Security. The Product and AI Security team works to make PayPal's products and AI systems safe by design.",
+  "tag": "Fintech",
+  "title": "Cybersecurity Intern – Product & AI Security",
+  "url": "https://paypal.eightfold.ai/careers/job/274924182109"
+ },
+ "eightfold:PayPal:274924213809": {
+  "batch": [],
+  "closed": null,
+  "company": "PayPal",
+  "first_seen": "2026-12-22",
+  "locations": "Bangalore, Karnataka, India; Chennai, Tamil Nadu, India",
+  "match": 100,
+  "matched": [
+   "Python",
+   "SQL",
+   "Machine Learning",
+   "Deep Learning",
+   "NLP",
+   "LLM",
+   "PyTorch",
+   "Statistics"
+  ],
+  "posted": "2026-12-22",
+  "skills": [
+   "Python",
+   "SQL",
+   "Machine Learning",
+   "Deep Learning",
+   "NLP",
+   "LLM",
+   "PyTorch",
+   "Statistics"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "At PayPal, we are reinventing how the world pays and gets paid. We understand that it is about people.",
+  "tag": "Fintech",
+  "title": "Machine Learning, AI Intern",
+  "url": "https://paypal.eightfold.ai/careers/job/274924213809"
+ },
  "eightfold:Qualcomm:446719784824": {
   "batch": [],
   "closed": null,
