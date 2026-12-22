@@ -55,7 +55,7 @@
  },
  "Ameriprise Financial": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-22",
   "open": 0
  },
@@ -115,7 +115,7 @@
  },
  "BlackRock": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-22",
   "open": 0
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-22",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-22",
   "open": 0
  },
@@ -355,7 +355,7 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-22",
   "open": 3
  },
@@ -541,7 +541,7 @@
  },
  "Notion": {
   "ats": "ashby",
-  "error": null,
+  "error": "HTTPError: HTTP Error 502: Bad Gateway",
   "last_ok": "2026-12-22",
   "open": 0
  },
@@ -675,7 +675,7 @@
   "ats": "workday",
   "error": null,
   "last_ok": "2026-12-22",
-  "open": 0
+  "open": 1
  },
  "Samsara": {
   "ats": "greenhouse",
@@ -703,8 +703,8 @@
  },
  "Shell": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-20",
+  "error": null,
+  "last_ok": "2026-12-22",
   "open": 0
  },
  "SigNoz": {
@@ -859,7 +859,7 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-22",
   "open": 0
  },
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-22",
   "open": 0
  },
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-22",
   "open": 0
  },

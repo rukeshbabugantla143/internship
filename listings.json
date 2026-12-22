@@ -2136,9 +2136,9 @@
  },
  "workday:Salesforce:JR369932": {
   "batch": [],
-  "closed": "2026-12-16",
+  "closed": null,
   "company": "Salesforce",
-  "first_seen": "2026-12-16",
+  "first_seen": "2026-12-22",
   "locations": "India - Bangalore",
   "match": 50,
   "matched": [
@@ -2149,7 +2149,7 @@
    "Generative AI",
    "RAG"
   ],
-  "posted": "2026-12-16",
+  "posted": "2026-12-22",
   "skills": [
    "Python",
    "JavaScript",
