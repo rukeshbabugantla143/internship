@@ -1202,7 +1202,7 @@
  },
  "workday:Analog Devices:R269117": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-23",
   "company": "Analog Devices",
   "first_seen": "2026-12-19",
   "locations": "India, Bangalore, Nova",
@@ -1221,9 +1221,30 @@
   "title": "Embedded Intern",
   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
  },
- "workday:Analog Devices:R269128": {
+ "workday:Analog Devices:R269123": {
   "batch": [],
   "closed": null,
+  "company": "Analog Devices",
+  "first_seen": "2026-12-23",
+  "locations": "India, Bangalore, Nova",
+  "match": 10,
+  "matched": [
+   "C"
+  ],
+  "posted": "2026-12-23",
+  "skills": [
+   "C",
+   "Security"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you intellectually and professionally?",
+  "tag": "Semiconductor",
+  "title": "Embedded Intern",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
+ },
+ "workday:Analog Devices:R269128": {
+  "batch": [],
+  "closed": "2026-12-23",
   "company": "Analog Devices",
   "first_seen": "2026-12-17",
   "locations": "India, Bangalore, Nova",

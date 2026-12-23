@@ -55,8 +55,8 @@
  },
  "Ameriprise Financial": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Amplitude": {
@@ -67,9 +67,9 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-20",
-  "open": 2
+  "error": null,
+  "last_ok": "2026-12-23",
+  "open": 1
  },
  "Anthropic": {
   "ats": "greenhouse",
@@ -109,14 +109,14 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-21",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "BlackRock": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Bosch": {
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-23",
   "open": 0
  },
@@ -169,7 +169,7 @@
  },
  "Cigna": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-23",
   "open": 0
  },
@@ -283,8 +283,8 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Fidelity Investments": {
@@ -355,13 +355,13 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 3
  },
  "HP": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-23",
   "open": 0
  },
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-23",
   "open": 3
  },
@@ -649,8 +649,8 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Rubrik": {
@@ -727,8 +727,8 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Squarepoint Capital": {
@@ -751,8 +751,8 @@
  },
  "Stryker": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 1
  },
  "Sumo Logic": {
@@ -781,8 +781,8 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Temporal": {
@@ -829,8 +829,8 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Turing": {
@@ -859,8 +859,8 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Vercel": {
@@ -871,8 +871,8 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-23",
   "open": 0
  },
  "Waymo": {
@@ -883,7 +883,7 @@
  },
  "Wells Fargo": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-23",
   "open": 0
  },
