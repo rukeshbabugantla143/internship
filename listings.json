@@ -997,6 +997,25 @@
   "title": "Apprentice",
   "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017698"
  },
+ "oracle_hcm:American Express:26018265": {
+  "batch": [],
+  "closed": null,
+  "company": "American Express",
+  "first_seen": "2026-12-23",
+  "locations": "Gurugram, HR, India",
+  "match": 0,
+  "matched": [],
+  "posted": "2026-12-23",
+  "skills": [
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Conduct quality control reviews of merchant onboarding cases, ensuring accuracy of AML/KYC documentation and compliance with internal policies and regulatory requirements.",
+  "tag": "Fintech",
+  "title": "Apprentice",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018265"
+ },
  "smartrecruiters:Ixigo:744000166162589": {
   "batch": [],
   "closed": "2026-12-14",
@@ -1029,7 +1048,7 @@
  },
  "smartrecruiters:PhonePe:1000000000008812": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-23",
   "company": "PhonePe",
   "first_seen": "2026-12-17",
   "locations": "Bengaluru, in",
@@ -1049,7 +1068,7 @@
  },
  "smartrecruiters:PhonePe:1000000000008818": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-23",
   "company": "PhonePe",
   "first_seen": "2026-12-17",
   "locations": "Bengaluru, in",
@@ -1316,7 +1335,7 @@
  },
  "workday:Cadence:R56629": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-23",
   "company": "Cadence",
   "first_seen": "2026-12-17",
   "locations": "BANGALORE",
@@ -1763,6 +1782,28 @@
   "title": "Finance Audit Intern",
   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Finance-Audit-Intern_UNI4884-1"
  },
+ "workday:HP:UNI4993-1": {
+  "batch": [],
+  "closed": null,
+  "company": "HP",
+  "first_seen": "2026-12-23",
+  "locations": "Bengaluru, Karnataka, India",
+  "match": 60,
+  "matched": [
+   "Excel"
+  ],
+  "posted": "2026-12-23",
+  "skills": [
+   "Excel",
+   "SAP",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Support financial reporting, accounting, and month-end closing activities. Assist in preparing financial statements, balance sheets, and profit and loss reports. Perform financial analysis, variance analysis, and account reconciliations.",
+  "tag": "Big Tech",
+  "title": "College Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1"
+ },
  "workday:Hewlett Packard Enterprise:1191423": {
   "batch": [],
   "closed": null,
@@ -2157,9 +2198,9 @@
  },
  "workday:Salesforce:JR369932": {
   "batch": [],
-  "closed": "2026-12-23",
+  "closed": null,
   "company": "Salesforce",
-  "first_seen": "2026-12-22",
+  "first_seen": "2026-12-23",
   "locations": "India - Bangalore",
   "match": 50,
   "matched": [
@@ -2170,7 +2211,7 @@
    "Generative AI",
    "RAG"
   ],
-  "posted": "2026-12-22",
+  "posted": "2026-12-23",
   "skills": [
    "Python",
    "JavaScript",

@@ -2,10 +2,12 @@
 
 Auto-updated from company career pages.
 
-**9 open** · Updated 2026-12-23 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**11 open** · Updated 2026-12-23 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
+| Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support | India - Bangalore | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-23 |
+| HP<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnataka, India | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1) | 2026-12-23 |
 | PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 2026-12-22 |
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern_2027_SW | Hyderabad, Telangāna, India | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | 2026-12-10 |
 | GE HealthCare<br><sub>Industrial</sub> | Research Intern - AI | IND19-01-Bengaluru-EPIP 122 (Phase II) | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1) | 2026-12-06 |
