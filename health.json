@@ -55,7 +55,7 @@
  },
  "Ameriprise Financial": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -67,9 +67,9 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
-  "open": 1
+  "error": null,
+  "last_ok": "2026-12-24",
+  "open": 0
  },
  "Anthropic": {
   "ats": "greenhouse",
@@ -145,8 +145,8 @@
  },
  "Cadence": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 0
  },
  "Capital One": {
@@ -163,7 +163,7 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -421,7 +421,7 @@
  },
  "JPMorgan Chase": {
   "ats": "oracle_hcm",
-  "error": null,
+  "error": "HTTPError: HTTP Error 302: Moved Temporarily",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -649,8 +649,8 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 0
  },
  "Rubrik": {
@@ -667,7 +667,7 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -859,8 +859,8 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 0
  },
  "Vercel": {
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -889,7 +889,7 @@
  },
  "Wolters Kluwer": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
