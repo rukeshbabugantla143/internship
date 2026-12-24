@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -97,8 +97,8 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 1
  },
  "BMC Software": {
@@ -109,8 +109,8 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 0
  },
  "BlackRock": {
@@ -133,8 +133,8 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 0
  },
  "CRED": {
@@ -145,7 +145,7 @@
  },
  "Cadence": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -163,7 +163,7 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -261,7 +261,7 @@
   "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-24",
-  "open": 5
+  "open": 3
  },
  "Elastic": {
   "ats": "greenhouse",
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -355,8 +355,8 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 3
  },
  "HP": {
@@ -511,8 +511,8 @@
  },
  "Motorola Solutions": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-21",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 2
  },
  "Navan": {
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -657,7 +657,7 @@
   "ats": "greenhouse",
   "error": null,
   "last_ok": "2026-12-24",
-  "open": 2
+  "open": 3
  },
  "S&P Global": {
   "ats": "workday",
@@ -717,7 +717,7 @@
   "ats": "greenhouse",
   "error": null,
   "last_ok": "2026-12-24",
-  "open": 1
+  "open": 0
  },
  "Snowflake": {
   "ats": "ashby",
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -781,8 +781,8 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 0
  },
  "Temporal": {
@@ -859,7 +859,7 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },

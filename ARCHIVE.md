@@ -4,6 +4,8 @@
 
 | Company | Role | Location | Apply | Posted | Closed |
 |---|---|---|---|---|---|
+| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 2026-11-26 | 2026-12-24 |
+| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 2026-11-26 | 2026-12-24 |
 | HP<br><sub>Big Tech</sub> | College Intern - Technical | Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India; Gurugram, Haryana, India | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1) | 2026-12-06 | 2026-12-23 |
 | Motorola Solutions<br><sub>Big Tech</sub> | GenAI & Machine Learning Intern | Bangalore offsite, India | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256) | 2026-12-17 | 2026-12-20 |
 | Hevo Data<br><sub>SaaS</sub> | Associate Software Development Engineer (SDE) Intern | Bangalore, India | [Apply](https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a) | 2026-09-21 | 2026-12-18 |

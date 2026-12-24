@@ -87,7 +87,7 @@
  },
  "eightfold:Eaton:687240496341": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-24",
   "company": "Eaton",
   "first_seen": "2026-12-06",
   "locations": "Pune, Maharashtra, IND, 411014",
@@ -106,7 +106,7 @@
  },
  "eightfold:Eaton:687240496622": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-24",
   "company": "Eaton",
   "first_seen": "2026-12-06",
   "locations": "Pune, Maharashtra, IND, 411014",
@@ -490,9 +490,32 @@
   "title": "Software Engineer (UI) - Winter Intern",
   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
  },
- "greenhouse:Sigmoid:8713069002": {
+ "greenhouse:Rubrik:8506024": {
   "batch": [],
   "closed": null,
+  "company": "Rubrik",
+  "first_seen": "2026-12-24",
+  "locations": "Bangalore",
+  "match": 10,
+  "matched": [
+   "Linux"
+  ],
+  "posted": "2026-12-24",
+  "skills": [
+   "Linux",
+   "Networking",
+   "Security",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Own the customer lifecycle: Map the end-to-end journey from deployment through daily operations to end of life, including how customers move to our next-generation platform.",
+  "tag": "Big Tech",
+  "title": "Product Management Intern",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024"
+ },
+ "greenhouse:Sigmoid:8713069002": {
+  "batch": [],
+  "closed": "2026-12-24",
   "company": "Sigmoid",
   "first_seen": "2026-12-15",
   "locations": "Bengaluru, Karnataka, India",
@@ -2088,7 +2111,7 @@
  },
  "workday:Motorola Solutions:R69750": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-24",
   "company": "Motorola Solutions",
   "first_seen": "2026-12-06",
   "locations": "Bangalore, India",
@@ -2117,6 +2140,18 @@
   "tag": "Big Tech",
   "title": "Industrial Design Intern",
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591"
+ },
+ "workday:Motorola Solutions:R71679": {
+  "closed": null,
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-24",
+  "locations": "Bangalore, India (ZIN114)",
+  "match": 50,
+  "matched": [],
+  "posted": "2026-12-24",
+  "tag": "Big Tech",
+  "title": "AI Native Experience Design Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
  },
  "workday:Northern Trust:R165057": {
   "batch": [

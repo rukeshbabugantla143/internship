@@ -2,10 +2,11 @@
 
 Auto-updated from company career pages.
 
-**11 open** · Updated 2026-12-24 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**10 open** · Updated 2026-12-24 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
+| Motorola Solutions<br><sub>Big Tech</sub> | AI Native Experience Design Intern | Bangalore, India (ZIN114) | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679) | 2026-12-24 |
 | HP<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnataka, India | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1) | 2026-12-23 |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support | India - Bangalore | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-23 |
 | PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 2026-12-22 |
@@ -13,7 +14,5 @@ Auto-updated from company career pages.
 | GE HealthCare<br><sub>Industrial</sub> | Research Intern - AI | IND19-01-Bengaluru-EPIP 122 (Phase II) | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1) | 2026-12-06 |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 2026-12-06 |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Infrastructure Admin Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687239705382) | 2026-12-03 |
-| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 2026-11-26 |
-| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 2026-11-26 |
 | Microsoft<br><sub>Big Tech</sub> | Applied Sciences INTERN | India, Multiple Locations, Multiple Locations | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | 2026-11-23 |
 | Rubrik<br><sub>Big Tech</sub> | Software Engineer (CPD) - Winter Intern | Bangalore | [Apply](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | 2026-09-06 |
