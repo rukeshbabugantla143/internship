@@ -97,7 +97,7 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 1
  },
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -163,7 +163,7 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -355,7 +355,7 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 3
  },
@@ -511,7 +511,7 @@
  },
  "Motorola Solutions": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 2
  },
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -823,8 +823,8 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-24",
   "open": 0
  },
  "Trimble": {
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-24",
   "open": 1
  },
