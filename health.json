@@ -19,8 +19,8 @@
  },
  "Adobe": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 1
  },
  "Agoda": {
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -457,7 +457,7 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 5
  },
@@ -829,7 +829,7 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -847,7 +847,7 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 1
  },

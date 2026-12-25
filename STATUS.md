@@ -1,25 +1,25 @@
 # Tracker status
 
-**157 companies** · 102 OK · 55 failing · Updated 2026-12-25
+**157 companies** · 98 OK · 59 failing · Updated 2026-12-25
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
 | Abbott | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | Accenture | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Adobe | workday | ⚠️ blocked (429) | 2026-12-23 | 1 |
 | Airbus | workday | ⚠️ blocked (429) | 2026-12-06 | 5 |
 | Ameriprise Financial | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Applied Materials | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Autodesk | workday | ⚠️ blocked (429) | 2026-12-24 | 1 |
 | BMC Software | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
+| Baxter | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| BrowserStack | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | Cadence | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Caterpillar | workday | ⚠️ blocked (429) | 2026-12-22 | 0 |
 | Ciena | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Cigna | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Cisco | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Cohesity | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | Coursera | greenhouse | ⚠️ HTTPError: HTTP Error 404: Not Found | 2026-12-23 | 0 |
 | Deutsche Bank | workday | ⚠️ blocked (429) | 2026-12-06 | 10 |
 | Equifax | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
@@ -35,6 +35,7 @@
 | JPMorgan Chase | oracle_hcm | ⚠️ HTTPError: HTTP Error 302: Moved Temporarily | 2026-12-24 | 0 |
 | Johnson Controls | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | LSEG | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Marvell | workday | ⚠️ blocked (429) | 2026-12-25 | 5 |
 | Mastercard | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Micron | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Motorola Solutions | workday | ⚠️ blocked (429) | 2026-12-24 | 2 |
@@ -54,12 +55,16 @@
 | Temenos | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Thomson Reuters | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | TransUnion | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
+| Trimble | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
+| US Bank | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | Unisys | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Visa | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Wells Fargo | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Wolters Kluwer | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Workday | workday | ⚠️ blocked (429) | 2026-12-22 | 0 |
+| Zebra Technologies | workday | ⚠️ blocked (429) | 2026-12-25 | 1 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-25 | 0 |
+| Adobe | workday | ✅ OK | 2026-12-25 | 1 |
 | Agoda | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-25 | 0 |
@@ -69,13 +74,12 @@
 | Anthropic | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-25 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-25 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-25 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-25 | 0 |
+| BrowserStack | workday | ✅ OK | 2026-12-25 | 0 |
 | CRED | lever | ✅ OK | 2026-12-25 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-25 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-25 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-25 | 0 |
-| Cohesity | workday | ✅ OK | 2026-12-25 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Commvault | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Contentstack | greenhouse | ✅ OK | 2026-12-25 | 0 |
@@ -104,7 +108,6 @@
 | Jump Trading | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Kong | ashby | ✅ OK | 2026-12-25 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-25 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-25 | 5 |
 | Meesho | lever | ✅ OK | 2026-12-25 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-25 | 3 |
 | Mindtickle | lever | ✅ OK | 2026-12-25 | 0 |
@@ -147,15 +150,12 @@
 | Thoughtworks | ashby | ✅ OK | 2026-12-25 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-25 | 1 |
-| Trimble | workday | ✅ OK | 2026-12-25 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-25 | 0 |
-| US Bank | workday | ✅ OK | 2026-12-25 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-25 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-25 | 0 |
-| Zebra Technologies | workday | ✅ OK | 2026-12-25 | 1 |
 | Zeta | lever | ✅ OK | 2026-12-25 | 1 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Zscaler | greenhouse | ✅ OK | 2026-12-25 | 0 |
