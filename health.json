@@ -19,7 +19,7 @@
  },
  "Adobe": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 1
  },
@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -283,8 +283,8 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "Fidelity Investments": {
@@ -355,8 +355,8 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 3
  },
  "HP": {
@@ -727,8 +727,8 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "Squarepoint Capital": {
@@ -781,8 +781,8 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "Temporal": {
@@ -829,7 +829,7 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -859,8 +859,8 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "Vercel": {
