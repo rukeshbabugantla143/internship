@@ -67,8 +67,8 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "Anthropic": {
@@ -109,8 +109,8 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "BlackRock": {
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -193,8 +193,8 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "Coinbase": {
@@ -289,7 +289,7 @@
  },
  "Fidelity Investments": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -457,8 +457,8 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-20",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 5
  },
  "Mastercard": {
@@ -481,8 +481,8 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 3
  },
  "Mindtickle": {
@@ -739,7 +739,7 @@
  },
  "State Street": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -829,8 +829,8 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "Turing": {
@@ -847,8 +847,8 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-25",
   "open": 0
  },
  "Uber": {
