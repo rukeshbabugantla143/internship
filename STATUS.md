@@ -1,6 +1,6 @@
 # Tracker status
 
-**157 companies** · 95 OK · 62 failing · Updated 2026-12-27
+**157 companies** · 101 OK · 56 failing · Updated 2026-12-27
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
@@ -13,7 +13,6 @@
 | Applied Materials | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Autodesk | workday | ⚠️ blocked (429) | 2026-12-24 | 1 |
 | BMC Software | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
-| Baxter | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | BrowserStack | workday | ⚠️ blocked (429) | 2026-12-26 | 0 |
@@ -47,25 +46,20 @@
 | PTC | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Palo Alto Networks | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Philips | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Rockwell Automation | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | S&P Global | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
 | Sabre | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Shell | workday | ⚠️ blocked (429) | 2026-12-22 | 0 |
 | Sprinklr | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
-| Stryker | workday | ⚠️ blocked (429) | 2026-12-23 | 1 |
 | Target | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Temenos | workday | ⚠️ blocked (429) | 2026-12-26 | 0 |
 | Thomson Reuters | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | TransUnion | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
-| Trimble | workday | ⚠️ blocked (429) | 2026-12-26 | 0 |
 | US Bank | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | Unisys | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | Visa | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Wells Fargo | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Wolters Kluwer | workday | ⚠️ blocked (429) | 2026-12-26 | 0 |
 | Workday | workday | ⚠️ blocked (429) | 2026-12-22 | 0 |
-| Zebra Technologies | workday | ⚠️ blocked (429) | 2026-12-26 | 1 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-27 | 0 |
@@ -75,6 +69,7 @@
 | Anthropic | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-27 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-27 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-27 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
 | CRED | lever | ✅ OK | 2026-12-27 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-27 | 0 |
@@ -131,6 +126,7 @@
 | Qualcomm | eightfold | ✅ OK | 2026-12-27 | 3 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-27 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-27 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-27 | 3 |
 | Salesforce | workday | ✅ OK | 2026-12-27 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-27 | 0 |
@@ -142,20 +138,24 @@
 | Snowflake | ashby | ✅ OK | 2026-12-27 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Stripe | greenhouse | ✅ OK | 2026-12-27 | 0 |
+| Stryker | workday | ✅ OK | 2026-12-27 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-27 | 1 |
 | Tekion | ashby | ✅ OK | 2026-12-27 | 0 |
+| Temenos | workday | ✅ OK | 2026-12-27 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-27 | 0 |
 | Texas Instruments | oracle_hcm | ✅ OK | 2026-12-27 | 0 |
 | Thoughtworks | ashby | ✅ OK | 2026-12-27 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-27 | 1 |
+| Trimble | workday | ✅ OK | 2026-12-27 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-27 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-27 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-27 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-27 | 1 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Zscaler | greenhouse | ✅ OK | 2026-12-27 | 0 |
