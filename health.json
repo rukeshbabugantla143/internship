@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-26",
   "open": 0
  },
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-26",
   "open": 0
  },
@@ -781,8 +781,8 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-25",
+  "error": null,
+  "last_ok": "2026-12-26",
   "open": 0
  },
  "Temporal": {
@@ -889,7 +889,7 @@
  },
  "Wolters Kluwer": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-26",
   "open": 0
  },
