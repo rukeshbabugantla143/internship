@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -85,7 +85,7 @@
  },
  "Applied Materials": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -145,7 +145,7 @@
  },
  "Cadence": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -193,8 +193,8 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-25",
+  "error": null,
+  "last_ok": "2026-12-26",
   "open": 0
  },
  "Coinbase": {
@@ -261,7 +261,7 @@
   "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-26",
-  "open": 3
+  "open": 4
  },
  "Elastic": {
   "ats": "greenhouse",
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-26",
   "open": 0
  },
@@ -397,7 +397,7 @@
  },
  "Intel": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -457,13 +457,13 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-25",
   "open": 5
  },
  "Mastercard": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -475,7 +475,7 @@
  },
  "Micron": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -751,7 +751,7 @@
  },
  "Stryker": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-23",
   "open": 1
  },
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-26",
   "open": 0
  },
@@ -829,7 +829,7 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-25",
   "open": 0
  },
@@ -853,7 +853,7 @@
  },
  "Uber": {
   "ats": "oracle_hcm",
-  "error": null,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable",
   "last_ok": "2026-12-26",
   "open": 0
  },
