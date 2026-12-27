@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -145,7 +145,7 @@
  },
  "Cadence": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -193,8 +193,8 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-26",
+  "error": null,
+  "last_ok": "2026-12-27",
   "open": 0
  },
  "Coinbase": {
@@ -283,9 +283,9 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-27",
-  "open": 0
+  "open": 2
  },
  "Fidelity Investments": {
   "ats": "workday",
@@ -421,7 +421,7 @@
  },
  "JPMorgan Chase": {
   "ats": "oracle_hcm",
-  "error": null,
+  "error": "HTTPError: HTTP Error 302: Moved Temporarily",
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-27",
   "open": 3
  },
@@ -883,8 +883,8 @@
  },
  "Wells Fargo": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-27",
   "open": 0
  },
  "Wolters Kluwer": {

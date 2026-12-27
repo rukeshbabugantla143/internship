@@ -2,10 +2,12 @@
 
 Auto-updated from company career pages.
 
-**10 open** · Updated 2026-12-27 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**12 open** · Updated 2026-12-27 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
+| F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Hyderabad | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732) | 2026-12-27 |
+| F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Bangalore (Non-SEZ) | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840) | 2026-12-27 |
 | Motorola Solutions<br><sub>Big Tech</sub> | AI Native Experience Design Intern | Bangalore, India (ZIN114) | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679) | 2026-12-24 |
 | HP<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnataka, India | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1) | 2026-12-23 |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support | India - Bangalore | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-23 |
