@@ -67,8 +67,8 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-25",
+  "error": null,
+  "last_ok": "2026-12-27",
   "open": 0
  },
  "Anthropic": {
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -133,8 +133,8 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-26",
+  "error": null,
+  "last_ok": "2026-12-27",
   "open": 0
  },
  "CRED": {
@@ -163,8 +163,8 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-26",
+  "error": null,
+  "last_ok": "2026-12-27",
   "open": 0
  },
  "Cigna": {
@@ -283,8 +283,8 @@
  },
  "F5": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-26",
+  "error": null,
+  "last_ok": "2026-12-27",
   "open": 0
  },
  "Fidelity Investments": {
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -727,8 +727,8 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-25",
+  "error": null,
+  "last_ok": "2026-12-27",
   "open": 0
  },
  "Squarepoint Capital": {
@@ -829,7 +829,7 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -871,8 +871,8 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-27",
   "open": 0
  },
  "Waymo": {
