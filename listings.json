@@ -621,6 +621,39 @@
   "title": "Associate Software Development Engineer (SDE) Intern",
   "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
  },
+ "lever:Mindtickle:6a259094-d468-4a1c-8102-f62dba03adfb": {
+  "batch": [
+   2027
+  ],
+  "closed": null,
+  "company": "Mindtickle",
+  "first_seen": "2026-12-28",
+  "locations": "Pune, Maharashtra",
+  "match": 100,
+  "matched": [
+   "Python",
+   "MongoDB",
+   "MySQL",
+   "AWS",
+   "Git"
+  ],
+  "posted": "2026-12-20",
+  "skills": [
+   "Python",
+   "NoSQL",
+   "MongoDB",
+   "MySQL",
+   "Redis",
+   "Node.js",
+   "AWS",
+   "Git"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Software Development Engineer - Intern As a Software Development Engineer - Intern, you will collaborate with our team of experienced software developers to design, build, operate, and continuously improve our cutting-edge software products.",
+  "tag": "SaaS",
+  "title": "Software Development Engineer -Intern",
+  "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb"
+ },
  "lever:Paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1": {
   "batch": [],
   "closed": null,
@@ -1133,7 +1166,7 @@
  },
  "smartrecruiters:Swiggy:6000000001576673": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-28",
   "company": "Swiggy",
   "first_seen": "2026-12-06",
   "locations": "Mumbai, in",

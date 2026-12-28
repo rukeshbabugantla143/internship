@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 0
  },
@@ -145,7 +145,7 @@
  },
  "Cadence": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 0
  },
@@ -157,8 +157,8 @@
  },
  "Caterpillar": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-22",
+  "error": null,
+  "last_ok": "2026-12-28",
   "open": 0
  },
  "Ciena": {
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 0
  },
@@ -283,7 +283,7 @@
  },
  "F5": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 2
  },
@@ -355,7 +355,7 @@
  },
  "Guidewire": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 3
  },
@@ -421,8 +421,8 @@
  },
  "JPMorgan Chase": {
   "ats": "oracle_hcm",
-  "error": "HTTPError: HTTP Error 302: Moved Temporarily",
-  "last_ok": "2026-12-27",
+  "error": null,
+  "last_ok": "2026-12-28",
   "open": 0
  },
  "Johnson Controls": {
@@ -457,7 +457,7 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 5
  },
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": "blocked (429)",
+  "error": null,
   "last_ok": "2026-12-28",
   "open": 3
  },
@@ -489,7 +489,7 @@
   "ats": "lever",
   "error": null,
   "last_ok": "2026-12-28",
-  "open": 0
+  "open": 1
  },
  "Mixpanel": {
   "ats": "greenhouse",
@@ -751,7 +751,7 @@
  },
  "Stryker": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 1
  },
@@ -765,7 +765,7 @@
   "ats": "smartrecruiters",
   "error": null,
   "last_ok": "2026-12-28",
-  "open": 1
+  "open": 0
  },
  "Target": {
   "ats": "workday",
@@ -829,7 +829,7 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 0
  },
@@ -859,7 +859,7 @@
  },
  "Unisys": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 0
  },
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-28",
   "open": 0
  },
