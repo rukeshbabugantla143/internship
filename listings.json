@@ -1,4 +1,35 @@
 {
+ "ashby:Sarvam AI:9b015b98-4dc8-4e28-9ea8-15152157a87e": {
+  "batch": [],
+  "closed": null,
+  "company": "Sarvam AI",
+  "first_seen": "2026-12-29",
+  "locations": "Bengaluru",
+  "match": 50,
+  "matched": [
+   "Python",
+   "JavaScript",
+   "SQL",
+   "REST",
+   "LLM",
+   "Postman"
+  ],
+  "posted": "2026-12-28",
+  "skills": [
+   "Python",
+   "JavaScript",
+   "SQL",
+   "REST",
+   "LLM",
+   "Communication",
+   "Postman"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "As a Customer Experience Intern, you’ll be the first point of contact for the developers, product managers, and founders building on Sarvam’s products—and the person who gets their issues resolved.",
+  "tag": "AI",
+  "title": "Customer Experience Intern",
+  "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e"
+ },
  "eightfold:Citi:859038123515": {
   "batch": [],
   "closed": "2026-12-09",
@@ -625,7 +656,7 @@
   "batch": [
    2027
   ],
-  "closed": null,
+  "closed": "2026-12-29",
   "company": "Mindtickle",
   "first_seen": "2026-12-28",
   "locations": "Pune, Maharashtra",
@@ -1121,6 +1152,28 @@
   "tag": "Startup",
   "title": "Product Intern",
   "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
+ },
+ "smartrecruiters:Ixigo:744000169097389": {
+  "batch": [],
+  "closed": null,
+  "company": "Ixigo",
+  "first_seen": "2026-12-29",
+  "locations": "Gurugram, in",
+  "match": 20,
+  "matched": [
+   "Python",
+   "SQL"
+  ],
+  "posted": "2026-12-28",
+  "skills": [
+   "Python",
+   "SQL"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Partner with product teams to define goals and identify key metrics for existing features and new releases Use data to inform and influence the direction of the product team roadmaps inform business decisions",
+  "tag": "Startup",
+  "title": "Product Analyst - Intern",
+  "url": "https://jobs.smartrecruiters.com/ixigo/744000169097389"
  },
  "smartrecruiters:PhonePe:1000000000008812": {
   "batch": [],
