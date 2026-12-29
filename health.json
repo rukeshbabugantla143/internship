@@ -97,7 +97,7 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-29",
   "open": 1
  },
@@ -193,8 +193,8 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-28",
+  "error": null,
+  "last_ok": "2026-12-29",
   "open": 0
  },
  "Coinbase": {
@@ -457,7 +457,7 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-29",
   "open": 5
  },
@@ -535,7 +535,7 @@
  },
  "Northern Trust": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-29",
   "open": 0
  },
@@ -649,8 +649,8 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-27",
+  "error": null,
+  "last_ok": "2026-12-29",
   "open": 0
  },
  "Rubrik": {
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-29",
   "open": 0
  },
@@ -799,8 +799,8 @@
  },
  "Thomson Reuters": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-23",
+  "error": null,
+  "last_ok": "2026-12-29",
   "open": 0
  },
  "Thoughtworks": {
@@ -829,8 +829,8 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-28",
+  "error": null,
+  "last_ok": "2026-12-29",
   "open": 0
  },
  "Turing": {
