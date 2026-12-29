@@ -1,6 +1,6 @@
 # Tracker status
 
-**157 companies** · 97 OK · 60 failing · Updated 2026-12-29
+**157 companies** · 101 OK · 56 failing · Updated 2026-12-29
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
@@ -19,7 +19,6 @@
 | BrowserStack | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | Cadence | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
 | Caterpillar | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
-| Ciena | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | Cigna | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Cisco | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Cohesity | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
@@ -49,19 +48,16 @@
 | Rockwell Automation | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | S&P Global | workday | ⚠️ blocked (429) | 2026-12-21 | 0 |
 | Sabre | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
-| Shell | workday | ⚠️ blocked (429) | 2026-12-22 | 0 |
 | Sprinklr | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | Stryker | workday | ⚠️ blocked (429) | 2026-12-28 | 1 |
 | Target | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Thomson Reuters | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
-| TransUnion | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Trimble | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
 | US Bank | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | Unisys | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
 | Visa | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | Wells Fargo | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
-| Wolters Kluwer | workday | ⚠️ blocked (429) | 2026-12-26 | 0 |
 | Workday | workday | ⚠️ blocked (429) | 2026-12-22 | 0 |
 | Zebra Technologies | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -76,6 +72,7 @@
 | Bosch | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | CRED | lever | ✅ OK | 2026-12-29 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-29 | 0 |
+| Ciena | workday | ✅ OK | 2026-12-29 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -136,6 +133,7 @@
 | Sarvam AI | ashby | ✅ OK | 2026-12-29 | 1 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | ServiceNow | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
+| Shell | workday | ✅ OK | 2026-12-29 | 0 |
 | SigNoz | ashby | ✅ OK | 2026-12-29 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Snowflake | ashby | ✅ OK | 2026-12-29 | 0 |
@@ -150,11 +148,13 @@
 | Thoughtworks | ashby | ✅ OK | 2026-12-29 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-29 | 1 |
+| TransUnion | workday | ✅ OK | 2026-12-29 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| Wolters Kluwer | workday | ✅ OK | 2026-12-29 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-29 | 1 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-29 | 0 |
