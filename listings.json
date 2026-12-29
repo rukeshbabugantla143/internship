@@ -2377,7 +2377,7 @@
  },
  "workday:Salesforce:JR369932": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-29",
   "company": "Salesforce",
   "first_seen": "2026-12-23",
   "locations": "India - Bangalore",
