@@ -97,7 +97,7 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 1
  },
@@ -109,7 +109,7 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -163,7 +163,7 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -261,7 +261,7 @@
   "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-30",
-  "open": 4
+  "open": 3
  },
  "Elastic": {
   "ats": "greenhouse",
@@ -289,7 +289,7 @@
  },
  "Fidelity Investments": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -403,7 +403,7 @@
  },
  "Invesco": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -591,11 +591,11 @@
   "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-30",
-  "open": 3
+  "open": 2
  },
  "Paytm": {
   "ats": "lever",
-  "error": null,
+  "error": "TimeoutError: The read operation timed out",
   "last_ok": "2026-12-30",
   "open": 9
  },
@@ -769,7 +769,7 @@
  },
  "Target": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 2
  },
@@ -781,7 +781,7 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -847,7 +847,7 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -889,8 +889,8 @@
  },
  "Wolters Kluwer": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-29",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 0
  },
  "Workday": {
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 0
  },
