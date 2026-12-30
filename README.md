@@ -2,10 +2,11 @@
 
 Auto-updated from company career pages.
 
-**12 open** · Updated 2026-12-30 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**13 open** · Updated 2026-12-30 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
+| Target<br><sub>Consumer</sub> | Apprentice - Technology | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1) | 2026-12-30 |
 | Sarvam AI<br><sub>AI</sub> | Customer Experience Intern | Bengaluru | [Apply](https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e) | 2026-12-28 |
 | F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Hyderabad | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732) | 2026-12-27 |
 | F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Bangalore (Non-SEZ) | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840) | 2026-12-27 |

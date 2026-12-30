@@ -97,8 +97,8 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-29",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 1
  },
  "BMC Software": {
@@ -109,8 +109,8 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-28",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 0
  },
  "BlackRock": {
@@ -163,8 +163,8 @@
  },
  "Ciena": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-29",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 0
  },
  "Cigna": {
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -289,8 +289,8 @@
  },
  "Fidelity Investments": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-25",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 0
  },
  "Figma": {
@@ -403,8 +403,8 @@
  },
  "Invesco": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 0
  },
  "Ixigo": {
@@ -769,9 +769,9 @@
  },
  "Target": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-06",
-  "open": 0
+  "error": null,
+  "last_ok": "2026-12-30",
+  "open": 2
  },
  "Tekion": {
   "ats": "ashby",
@@ -781,8 +781,8 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-29",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 0
  },
  "Temporal": {
@@ -847,8 +847,8 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-25",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 0
  },
  "Uber": {
@@ -907,8 +907,8 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-29",
+  "error": null,
+  "last_ok": "2026-12-30",
   "open": 0
  },
  "Zeta": {
