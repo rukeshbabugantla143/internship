@@ -1,6 +1,6 @@
 # Tracker status
 
-**157 companies** · 99 OK · 58 failing · Updated 2026-12-31
+**157 companies** · 102 OK · 55 failing · Updated 2026-12-31
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
@@ -13,7 +13,6 @@
 | Applied Materials | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Autodesk | workday | ⚠️ blocked (429) | 2026-12-30 | 1 |
 | BMC Software | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
-| Baxter | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Cadence | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
@@ -45,7 +44,6 @@
 | PTC | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Palo Alto Networks | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Philips | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Rockwell Automation | workday | ⚠️ blocked (429) | 2026-12-29 | 0 |
 | Sabre | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
 | Shell | workday | ⚠️ blocked (429) | 2026-12-29 | 0 |
 | Sprinklr | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
@@ -61,7 +59,6 @@
 | Wells Fargo | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | Wolters Kluwer | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
 | Workday | workday | ⚠️ blocked (429) | 2026-12-22 | 0 |
-| Zebra Technologies | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -71,6 +68,7 @@
 | Anthropic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-31 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-31 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-31 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-31 | 0 |
 | CRED | lever | ✅ OK | 2026-12-31 | 0 |
@@ -120,7 +118,7 @@
 | Okta | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-31 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
-| PayPal | eightfold | ✅ OK | 2026-12-31 | 2 |
+| PayPal | eightfold | ✅ OK | 2026-12-31 | 1 |
 | Paytm | lever | ✅ OK | 2026-12-31 | 9 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-31 | 0 |
@@ -129,6 +127,7 @@
 | Qualcomm | eightfold | ✅ OK | 2026-12-31 | 3 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-31 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-31 | 3 |
 | S&P Global | workday | ✅ OK | 2026-12-31 | 3 |
 | Salesforce | workday | ✅ OK | 2026-12-31 | 0 |
@@ -156,6 +155,7 @@
 | Vercel | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-31 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-31 | 1 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Zscaler | greenhouse | ✅ OK | 2026-12-31 | 0 |

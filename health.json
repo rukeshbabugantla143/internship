@@ -109,8 +109,8 @@
  },
  "Baxter": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-30",
+  "error": null,
+  "last_ok": "2026-12-31",
   "open": 0
  },
  "BlackRock": {
@@ -591,7 +591,7 @@
   "ats": "eightfold",
   "error": null,
   "last_ok": "2026-12-31",
-  "open": 2
+  "open": 1
  },
  "Paytm": {
   "ats": "lever",
@@ -649,8 +649,8 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-29",
+  "error": null,
+  "last_ok": "2026-12-31",
   "open": 0
  },
  "Rubrik": {
@@ -907,8 +907,8 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-30",
+  "error": null,
+  "last_ok": "2026-12-31",
   "open": 0
  },
  "Zeta": {

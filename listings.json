@@ -306,7 +306,7 @@
   "batch": [
    2028
   ],
-  "closed": null,
+  "closed": "2026-12-31",
   "company": "PayPal",
   "first_seen": "2026-12-22",
   "locations": "Bangalore, Karnataka, India",
@@ -2373,13 +2373,26 @@
   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333698-2"
  },
  "workday:S&P Global:333898-2": {
+  "batch": [
+   2026,
+   2027
+  ],
   "closed": null,
   "company": "S&P Global",
   "first_seen": "2026-12-31",
   "locations": "Ahmedabad, Gujarat",
-  "match": 50,
-  "matched": [],
+  "match": 60,
+  "matched": [
+   "Excel"
+  ],
   "posted": "2026-12-31",
+  "skills": [
+   "Excel",
+   "Networking",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Grade Level (for internal use): The Team of Apprentice, Data Operations work on various research reports and company documents to collect information & generate meaningful consensus from the collected data.",
   "tag": "Finance",
   "title": "Apprentice, Data Research",
   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Data-Research_333898-2"
