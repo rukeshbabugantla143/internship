@@ -387,7 +387,7 @@
  },
  "eightfold:Qualcomm:446719785836": {
   "batch": [],
-  "closed": null,
+  "closed": "2027-01-01",
   "company": "Qualcomm",
   "first_seen": "2026-12-11",
   "locations": "Hyderabad, Telangāna, India",
@@ -1951,7 +1951,7 @@
  },
  "workday:HP:UNI4993-1": {
   "batch": [],
-  "closed": null,
+  "closed": "2027-01-01",
   "company": "HP",
   "first_seen": "2026-12-23",
   "locations": "Bengaluru, Karnataka, India",

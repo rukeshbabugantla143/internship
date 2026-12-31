@@ -4,6 +4,8 @@
 
 | Company | Role | Location | Apply | Posted | Closed |
 |---|---|---|---|---|---|
+| Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern_2027_SW | Hyderabad, Telangāna, India | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | 2026-12-10 | 2027-01-01 |
+| HP<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnataka, India | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1) | 2026-12-23 | 2027-01-01 |
 | PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 2026-12-22 | 2026-12-31 |
 | F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Hyderabad | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732) | 2026-12-27 | 2026-12-31 |
 | F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Bangalore (Non-SEZ) | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840) | 2026-12-27 | 2026-12-31 |
