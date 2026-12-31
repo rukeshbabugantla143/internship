@@ -13,18 +13,17 @@
 | Applied Materials | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Autodesk | workday | ⚠️ blocked (429) | 2026-12-30 | 1 |
 | BMC Software | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
+| Baxter | workday | ⚠️ blocked (429) | 2026-12-31 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Cadence | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
 | Caterpillar | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
-| Ciena | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
 | Cigna | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Cisco | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Cohesity | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
 | Coursera | greenhouse | ⚠️ HTTPError: HTTP Error 404: Not Found | 2026-12-23 | 0 |
 | Deutsche Bank | workday | ⚠️ blocked (429) | 2026-12-06 | 10 |
 | Equifax | workday | ⚠️ blocked (429) | 2026-12-29 | 0 |
-| F5 | workday | ⚠️ blocked (429) | 2026-12-28 | 2 |
 | Fidelity Investments | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
 | GE HealthCare | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
 | GE Vernova | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
@@ -44,7 +43,8 @@
 | PTC | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Palo Alto Networks | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Philips | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Sabre | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
+| Rockwell Automation | workday | ⚠️ blocked (429) | 2026-12-31 | 0 |
+| S&P Global | workday | ⚠️ blocked (429) | 2026-12-31 | 3 |
 | Shell | workday | ⚠️ blocked (429) | 2026-12-29 | 0 |
 | Sprinklr | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
@@ -68,11 +68,11 @@
 | Anthropic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-31 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-31 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-31 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-31 | 0 |
 | CRED | lever | ✅ OK | 2026-12-31 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-31 | 0 |
+| Ciena | workday | ✅ OK | 2026-12-31 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -86,6 +86,7 @@
 | Eaton | eightfold | ✅ OK | 2026-12-31 | 3 |
 | Elastic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-31 | 0 |
+| F5 | workday | ✅ OK | 2026-12-31 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
@@ -118,7 +119,7 @@
 | Okta | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-31 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
-| PayPal | eightfold | ✅ OK | 2026-12-31 | 1 |
+| PayPal | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-31 | 9 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-31 | 0 |
@@ -127,9 +128,8 @@
 | Qualcomm | eightfold | ✅ OK | 2026-12-31 | 3 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-31 | 0 |
-| Rockwell Automation | workday | ✅ OK | 2026-12-31 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-31 | 3 |
-| S&P Global | workday | ✅ OK | 2026-12-31 | 3 |
+| Sabre | workday | ✅ OK | 2026-12-31 | 0 |
 | Salesforce | workday | ✅ OK | 2026-12-31 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-31 | 1 |

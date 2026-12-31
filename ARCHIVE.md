@@ -4,6 +4,9 @@
 
 | Company | Role | Location | Apply | Posted | Closed |
 |---|---|---|---|---|---|
+| PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 2026-12-22 | 2026-12-31 |
+| F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Hyderabad | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732) | 2026-12-27 | 2026-12-31 |
+| F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Bangalore (Non-SEZ) | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840) | 2026-12-27 | 2026-12-31 |
 | Mindtickle<br><sub>SaaS</sub> | Software Development Engineer -Intern | Pune, Maharashtra | [Apply](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb) | 2026-12-20 | 2026-12-29 |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support | India - Bangalore | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-23 | 2026-12-29 |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program | Pune, Maharashtra, IND, 411014 | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 2026-11-26 | 2026-12-24 |
