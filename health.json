@@ -67,8 +67,8 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-27",
+  "error": null,
+  "last_ok": "2026-12-31",
   "open": 0
  },
  "Anthropic": {
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-31",
   "open": 0
  },
@@ -411,7 +411,7 @@
   "ats": "smartrecruiters",
   "error": null,
   "last_ok": "2026-12-31",
-  "open": 1
+  "open": 0
  },
  "JFrog": {
   "ats": "greenhouse",
@@ -481,7 +481,7 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-31",
   "open": 3
  },
@@ -667,7 +667,7 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-31",
   "open": 0
  },
@@ -823,7 +823,7 @@
  },
  "TransUnion": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-31",
   "open": 0
  },
@@ -907,7 +907,7 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2026-12-31",
   "open": 0
  },

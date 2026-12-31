@@ -1155,7 +1155,7 @@
  },
  "smartrecruiters:Ixigo:744000169097389": {
   "batch": [],
-  "closed": null,
+  "closed": "2026-12-31",
   "company": "Ixigo",
   "first_seen": "2026-12-29",
   "locations": "Gurugram, in",
@@ -2349,13 +2349,22 @@
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
  },
  "workday:S&P Global:332883-1": {
+  "batch": [],
   "closed": null,
   "company": "S&P Global",
   "first_seen": "2026-12-31",
   "locations": "Ahmedabad, Gujarat",
-  "match": 0,
-  "matched": [],
+  "match": 10,
+  "matched": [
+   "Excel"
+  ],
   "posted": "2026-12-31",
+  "skills": [
+   "Excel",
+   "Communication"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "Grade Level (for internal use): The Insurance Client Services Role involves being one of the main client contact in providing them support on maximizing the use of the product for Insurance companies covered in Capital IQ Pro.",
   "tag": "Finance",
   "title": "Apprentice, Insurance Client Services",
   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Insurance-Client-Services_332883-1"
@@ -3510,13 +3519,21 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578293"
  },
  "workday:Target:R0000483032-1": {
+  "batch": [],
   "closed": null,
   "company": "Target",
   "first_seen": "2026-12-30",
   "locations": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India",
-  "match": 50,
-  "matched": [],
+  "match": 60,
+  "matched": [
+   "Algorithms"
+  ],
   "posted": "2026-12-30",
+  "skills": [
+   "Algorithms"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "As a Fortune 50 company with more than 400,000 team members worldwide, Target is an iconic brand and one of America's leading retailers. At Target, we have a timeless purpose and a proven strategy and that hasn’t happened by accident.",
   "tag": "Consumer",
   "title": "Apprentice - Technology",
   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1"
