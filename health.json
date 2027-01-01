@@ -133,8 +133,8 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-31",
+  "error": null,
+  "last_ok": "2027-01-01",
   "open": 0
  },
  "CRED": {
@@ -145,7 +145,7 @@
  },
  "Cadence": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-01",
   "open": 0
  },
@@ -361,7 +361,7 @@
  },
  "HP": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-01",
   "open": 0
  },
@@ -535,7 +535,7 @@
  },
  "Northern Trust": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-01",
   "open": 0
  },
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-01",
   "open": 0
  },
@@ -703,8 +703,8 @@
  },
  "Shell": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-29",
+  "error": null,
+  "last_ok": "2027-01-01",
   "open": 0
  },
  "SigNoz": {
@@ -781,8 +781,8 @@
  },
  "Temenos": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2026-12-30",
+  "error": null,
+  "last_ok": "2027-01-01",
   "open": 0
  },
  "Temporal": {
@@ -829,7 +829,7 @@
  },
  "Trimble": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-01",
   "open": 0
  },

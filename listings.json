@@ -3539,13 +3539,21 @@
   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1"
  },
  "workday:Target:R0000483035": {
+  "batch": [],
   "closed": null,
   "company": "Target",
   "first_seen": "2026-12-30",
   "locations": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India",
-  "match": 0,
-  "matched": [],
+  "match": 10,
+  "matched": [
+   "Algorithms"
+  ],
   "posted": "2026-12-30",
+  "skills": [
+   "Algorithms"
+  ],
+  "stipend": "Not mentioned",
+  "summary": "As a Fortune 50 company with more than 400,000 team members worldwide, Target is an iconic brand and one of America's leading retailers. At Target, we have a timeless purpose and a proven strategy and that hasn’t happened by accident.",
   "tag": "Consumer",
   "title": "Apprentice - Retail Ops",
   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035"
