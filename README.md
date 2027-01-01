@@ -2,7 +2,7 @@
 
 Auto-updated from company career pages.
 
-**9 open** · Updated 2027-01-01 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
+**9 open** · Updated 2027-01-02 (IST) · [Closed](ARCHIVE.md) · [Tracker status](STATUS.md)
 
 | Company | Role | Location | Apply | Posted |
 |---|---|---|---|---|
