@@ -1,19 +1,22 @@
 # Tracker status
 
-**157 companies** · 103 OK · 54 failing · Updated 2027-01-02
+**157 companies** · 96 OK · 61 failing · Updated 2027-01-02
 
 | Company | Platform | Status | Last success | Open |
 |---|---|---|---|---|
 | Abbott | workday | ⚠️ blocked (429) | 2026-12-18 | 0 |
 | Accenture | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Adobe | workday | ⚠️ blocked (429) | 2027-01-02 | 1 |
 | Airbus | workday | ⚠️ blocked (429) | 2026-12-06 | 5 |
 | Ameriprise Financial | workday | ⚠️ blocked (429) | 2026-12-24 | 0 |
+| Analog Devices | workday | ⚠️ blocked (429) | 2027-01-02 | 0 |
 | Applied Materials | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Autodesk | workday | ⚠️ blocked (429) | 2026-12-30 | 1 |
 | BMC Software | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Baxter | workday | ⚠️ blocked (429) | 2026-12-31 | 0 |
 | BlackRock | workday | ⚠️ blocked (429) | 2026-12-23 | 0 |
 | Broadcom | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| BrowserStack | workday | ⚠️ blocked (429) | 2027-01-02 | 0 |
 | Cadence | workday | ⚠️ blocked (429) | 2027-01-01 | 0 |
 | Caterpillar | workday | ⚠️ blocked (429) | 2026-12-28 | 0 |
 | Ciena | workday | ⚠️ blocked (429) | 2026-12-31 | 0 |
@@ -22,6 +25,7 @@
 | Cohesity | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
 | Coursera | greenhouse | ⚠️ HTTPError: HTTP Error 404: Not Found | 2026-12-23 | 0 |
 | Deutsche Bank | workday | ⚠️ blocked (429) | 2026-12-06 | 10 |
+| Equifax | workday | ⚠️ blocked (429) | 2027-01-02 | 0 |
 | F5 | workday | ⚠️ blocked (429) | 2026-12-31 | 0 |
 | Fidelity Investments | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
 | GE HealthCare | workday | ⚠️ blocked (429) | 2026-12-06 | 2 |
@@ -36,15 +40,17 @@
 | Marvell | workday | ⚠️ blocked (429) | 2026-12-29 | 5 |
 | Mastercard | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Micron | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
-| Microsoft | eightfold | ⚠️ blocked (429) | 2027-01-01 | 3 |
 | Motorola Solutions | workday | ⚠️ blocked (429) | 2026-12-24 | 2 |
 | Northern Trust | workday | ⚠️ blocked (429) | 2027-01-01 | 0 |
 | Nvidia | workday | ⚠️ blocked (429) | 2026-12-06 | 1 |
 | PTC | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Palo Alto Networks | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
 | Philips | workday | ⚠️ blocked (429) | 2026-12-06 | 0 |
+| Rockwell Automation | workday | ⚠️ blocked (429) | 2027-01-02 | 0 |
 | S&P Global | workday | ⚠️ blocked (429) | 2026-12-31 | 3 |
+| Sabre | workday | ⚠️ blocked (429) | 2027-01-02 | 0 |
 | Shell | workday | ⚠️ blocked (429) | 2027-01-01 | 0 |
+| Sprinklr | workday | ⚠️ blocked (429) | 2027-01-02 | 0 |
 | State Street | workday | ⚠️ blocked (429) | 2026-12-25 | 0 |
 | Stryker | workday | ⚠️ blocked (429) | 2026-12-28 | 1 |
 | Target | workday | ⚠️ blocked (429) | 2026-12-30 | 2 |
@@ -57,20 +63,18 @@
 | Visa | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | Wells Fargo | workday | ⚠️ blocked (429) | 2026-12-27 | 0 |
 | Wolters Kluwer | workday | ⚠️ blocked (429) | 2026-12-30 | 0 |
+| Workday | workday | ⚠️ blocked (429) | 2027-01-02 | 0 |
 | Zebra Technologies | workday | ⚠️ blocked (429) | 2027-01-01 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Adobe | workday | ✅ OK | 2027-01-02 | 1 |
 | Agoda | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Amplitude | ashby | ✅ OK | 2027-01-02 | 0 |
-| Analog Devices | workday | ✅ OK | 2027-01-02 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Anyscale | ashby | ✅ OK | 2027-01-02 | 0 |
 | Atlan | ashby | ✅ OK | 2027-01-02 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
-| BrowserStack | workday | ✅ OK | 2027-01-02 | 0 |
 | CRED | lever | ✅ OK | 2027-01-02 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-02 | 0 |
 | Citi | eightfold | ✅ OK | 2027-01-02 | 0 |
@@ -85,7 +89,6 @@
 | Duolingo | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Eaton | eightfold | ✅ OK | 2027-01-02 | 3 |
 | Elastic | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Equifax | workday | ✅ OK | 2027-01-02 | 0 |
 | Ericsson | eightfold | ✅ OK | 2027-01-02 | 0 |
 | Figma | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -106,6 +109,7 @@
 | Kong | ashby | ✅ OK | 2027-01-02 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Meesho | lever | ✅ OK | 2027-01-02 | 0 |
+| Microsoft | eightfold | ✅ OK | 2027-01-02 | 3 |
 | Mindtickle | lever | ✅ OK | 2027-01-02 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -127,9 +131,7 @@
 | Qualcomm | eightfold | ✅ OK | 2027-01-02 | 2 |
 | Razorpay | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Roblox | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Rockwell Automation | workday | ✅ OK | 2027-01-02 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2027-01-02 | 3 |
-| Sabre | workday | ✅ OK | 2027-01-02 | 0 |
 | Salesforce | workday | ✅ OK | 2027-01-02 | 0 |
 | Samsara | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2027-01-02 | 1 |
@@ -138,7 +140,6 @@
 | SigNoz | ashby | ✅ OK | 2027-01-02 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Snowflake | ashby | ✅ OK | 2027-01-02 | 0 |
-| Sprinklr | workday | ✅ OK | 2027-01-02 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Stripe | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -154,7 +155,6 @@
 | Uber | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Vercel | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Waymo | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Workday | workday | ✅ OK | 2027-01-02 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Zeta | lever | ✅ OK | 2027-01-02 | 1 |
 | Zeta Global | greenhouse | ✅ OK | 2027-01-02 | 0 |

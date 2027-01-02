@@ -19,7 +19,7 @@
  },
  "Adobe": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-02",
   "open": 1
  },
@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-02",
   "open": 0
  },
@@ -133,7 +133,7 @@
  },
  "BrowserStack": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-02",
   "open": 0
  },
@@ -271,7 +271,7 @@
  },
  "Equifax": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-02",
   "open": 0
  },
@@ -481,8 +481,8 @@
  },
  "Microsoft": {
   "ats": "eightfold",
-  "error": "blocked (429)",
-  "last_ok": "2027-01-01",
+  "error": null,
+  "last_ok": "2027-01-02",
   "open": 3
  },
  "Mindtickle": {
@@ -649,7 +649,7 @@
  },
  "Rockwell Automation": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-02",
   "open": 0
  },
@@ -667,7 +667,7 @@
  },
  "Sabre": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-02",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-02",
   "open": 0
  },
@@ -895,7 +895,7 @@
  },
  "Workday": {
   "ats": "workday",
-  "error": null,
+  "error": "blocked (429)",
   "last_ok": "2027-01-02",
   "open": 0
  },
