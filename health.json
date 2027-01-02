@@ -19,7 +19,7 @@
  },
  "Adobe": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "TimeoutError: The read operation timed out",
   "last_ok": "2027-01-02",
   "open": 1
  },
@@ -37,7 +37,7 @@
  },
  "Airbus": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 5
  },
@@ -55,7 +55,7 @@
  },
  "Ameriprise Financial": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-24",
   "open": 0
  },
@@ -67,7 +67,7 @@
  },
  "Analog Devices": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "HTTPError: HTTP Error 500: Internal Server Error",
   "last_ok": "2027-01-02",
   "open": 0
  },
@@ -85,7 +85,7 @@
  },
  "Applied Materials": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -97,13 +97,13 @@
  },
  "Autodesk": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-30",
   "open": 1
  },
  "BMC Software": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-23",
   "open": 0
  },
@@ -115,7 +115,7 @@
  },
  "BlackRock": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-23",
   "open": 0
  },
@@ -127,7 +127,7 @@
  },
  "Broadcom": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -145,7 +145,7 @@
  },
  "Cadence": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2027-01-01",
   "open": 0
  },
@@ -169,13 +169,13 @@
  },
  "Cigna": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-23",
   "open": 0
  },
  "Cisco": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -193,7 +193,7 @@
  },
  "Cohesity": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -241,7 +241,7 @@
  },
  "Deutsche Bank": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "TimeoutError: The read operation timed out",
   "last_ok": "2026-12-06",
   "open": 10
  },
@@ -397,13 +397,13 @@
  },
  "Intel": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
  "Invesco": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -457,13 +457,13 @@
  },
  "Marvell": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-29",
   "open": 5
  },
  "Mastercard": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -475,7 +475,7 @@
  },
  "Micron": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable",
   "last_ok": "2026-12-06",
   "open": 0
  },
@@ -547,7 +547,7 @@
  },
  "Nvidia": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06",
   "open": 1
  },
@@ -703,7 +703,7 @@
  },
  "Shell": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2027-01-01",
   "open": 0
  },
@@ -727,7 +727,7 @@
  },
  "Sprinklr": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2027-01-02",
   "open": 0
  },
@@ -847,7 +847,7 @@
  },
  "US Bank": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-30",
   "open": 0
  },
@@ -871,7 +871,7 @@
  },
  "Visa": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -883,7 +883,7 @@
  },
  "Wells Fargo": {
   "ats": "workday",
-  "error": "blocked (429)",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-27",
   "open": 0
  },
@@ -907,8 +907,8 @@
  },
  "Zebra Technologies": {
   "ats": "workday",
-  "error": "blocked (429)",
-  "last_ok": "2027-01-01",
+  "error": null,
+  "last_ok": "2027-01-02",
   "open": 0
  },
  "Zeta": {
